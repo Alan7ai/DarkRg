@@ -1,0 +1,10 @@
+{
+  "itemId": "DesignDataItem:Id_Item_AffixCrystal",
+  "stockBuyId": "DesignDataStockBuy:Id_StockBuy_AffixCrystal_01",
+  "stockUniqueId": "37020001",
+  "stockPriceItemId": "DesignDataItem:Id_Item_GoldCoins",
+  "stockPrice": 10,
+  "consumePerEnchant": 1,
+  "maxAdditionalAffixes": 1,
+  "maxCount": 3
+}

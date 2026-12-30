@@ -1,0 +1,11 @@
+{
+  "source": "research/evidence/jeweler-native-restore-20261109/client-restore-r1/native-socket-catalog-017.json",
+  "pools": {
+    "Id_ItemProperty_Secondary_Onehand_Shield": {
+      "DesignDataItemPropertyType:Id_ItemPropertyType_Effect_SpellCastingSpeed": {
+        "min": 17,
+        "max": 28
+      }
+    }
+  }
+}

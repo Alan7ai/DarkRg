@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Adventure</AssemblyName>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableUnsafeBinaryFormatterSerialization>false</EnableUnsafeBinaryFormatterSerialization>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <Nullable>enable</Nullable>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="$(Generated)\*.cs" Condition="'$(Generated)' != ''" />
+    <Compile Include="..\..\portable-release-20261111\OwnedGameStart.cs;..\..\portable-release-20261111\OwnedJob.cs" />
+    <EmbeddedResource Include="..\..\..\candidates\3745-rglike-1\rglike\ui_art\ThreePathsWide.png" LogicalName="ThreePathsWide.png" />
+  </ItemGroup>
+</Project>

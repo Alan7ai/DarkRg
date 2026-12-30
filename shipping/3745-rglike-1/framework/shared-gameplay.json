@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "source": [
+    {
+      "file": "framework/ue/whirlwind.py",
+      "from": "actives/whirlwind.py",
+      "sha256": "5f61e0cde93ad5032c7df149f261e08529daa218b3d851f7c8b236bae4a20b5f"
+    },
+    {
+      "file": "framework/ue/whirlwind_graph.py",
+      "from": "actives/whirlwind_graph.py",
+      "sha256": "79c2afd224f6f5f2a55832b98cfe85983071e1c2dfb68f5a9553bf94e5209721"
+    },
+    {
+      "file": "framework/ue/skill_trace.py",
+      "from": "actives/skill_trace.py",
+      "sha256": "565dcfed3651d1fbe864df6be78d8b81e3769a85d37751f55b0adf4d6ffb69f8"
+    },
+    {
+      "file": "framework/ue/equipment_graph.py",
+      "from": "display/equipment_graph.py",
+      "sha256": "19a9b56af69c0e7982ecdba4809d5f14b3cc4e3fc20acb1bd64fce1dfd334734"
+    },
+    {
+      "file": "framework/ue/guard_spawn_check.py",
+      "from": "display/guard_spawn_check.py",
+      "sha256": "de18aa7c9c0c865bcf651ce008aaeea5ecb931f1137af8f0b631f85607284c8e"
+    },
+    {
+      "file": "framework/ue/spawn_check.py.inc",
+      "from": "display/spawn_check.py.inc",
+      "sha256": "977a5b0e9e07a5384ee0f1caa7e76926802484da6494c70e003d58d055000468"
+    },
+    {
+      "file": "framework/ue/guard_spawn_queue.py",
+      "from": "display/guard_spawn_queue.py",
+      "sha256": "1229930a12f4f7b1d7d34cadd085fd3544fd82e977322b4e7ea73df403d1d54d"
+    },
+    {
+      "file": "framework/ue/treasure_hoard.py",
+      "from": "chests/ue/treasure_hoard.py",
+      "sha256": "07cc77b6ae1b9070ea1bdbd2681f40c931de98759f843258024f617e80608f94"
+    },
+    {
+      "file": "framework/native/HoardStartup3745.cpp",
+      "from": "chests/native/HoardStartup3745.cpp",
+      "sha256": "df4820533a4ca29d233d32c93a8c8fcf2a08d86b8e3e6d067bade0bfc4479151"
+    },
+    {
+      "file": "framework/native/HoardTrace3745.hpp",
+      "from": "chests/native/HoardTrace3745.hpp",
+      "sha256": "ec5ee3c00ed077a6b31feed933732b7b897245c9663d2c1897c19e5256c88821"
+    },
+    {
+      "file": "framework/native/ShrineGroups3745.hpp",
+      "from": "shrines/ShrineGroups3745.hpp",
+      "sha256": "829592f8cdbb8cc7201c62109f73a17ec2d5c08b828f6cc0a11c4a897d43d605"
+    },
+    {
+      "file": "qa/shrine-groups/catalog.cjs",
+      "from": "shrines/catalog.cjs",
+      "sha256": "0bb8a31dc4099322cbc54b1f4e26c9e7300fec55cb834e822cd246e753c50139"
+    },
+    {
+      "file": "framework/ue/shared_runtime/__init__.py",
+      "from": "runtime.py",
+      "sha256": "b2dae3f23ce3c9cd95da83050408ce85198fe279eae69936666d6f111f71121c"
+    },
+    {
+      "file": "framework/ue/shared_runtime/damage/__init__.py",
+      "from": "damage/__init__.py",
+      "sha256": "b977708fc69c4251d304e2f3bbd244d8d3682854155a5b67f3a8c57cb2b2b322"
+    },
+    {
+      "file": "framework/ue/shared_runtime/lantern/__init__.py",
+      "from": "lantern/__init__.py",
+      "sha256": "315d873030a06c6516b40ddeb251aada03845ec684d5b7f2b63b660a96f873a9"
+    },
+    {
+      "file": "framework/ue/shared_runtime/protection/__init__.py",
+      "from": "protection/__init__.py",
+      "sha256": "a021bdd439c877c27522d5a40c2bf269f201ad911119bde68c9a9553c87cd6b1"
+    },
+    {
+      "file": "framework/ue/shared_runtime/web/spider_web.py",
+      "from": "web/spider_web.py",
+      "sha256": "2e5048e936a74f766a65a4d27b722953eb8f23485cec79d33de9d4c51cc17364"
+    },
+    {
+      "file": "framework/ue/shared_runtime/web/monster_web.py",
+      "from": "web/monster_web.py",
+      "sha256": "4424ae738435b49123bf386f75bc5ee450e96483bf1ebb864cf2dd50c6b060ef"
+    },
+    {
+      "file": "framework/ue/shared_runtime/monsters/activity.py",
+      "from": "monsters/activity.py",
+      "sha256": "458f6a3f1bc0ff80091bf2d667048ee6babb450bd51ab1e191e2e6313276cc07"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/door-rules.json",
+      "from": "switches/door-rules.json",
+      "sha256": "29768bbb596c6a6ec8a4a1ec1d715ef7bfb74e22c55ea99397e63731660eccf1"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/modules.json",
+      "from": "switches/modules.json",
+      "sha256": "6aad5867e723e3e58dc1b25f0b4d0edb0294809850483f4ed512986bba72ae84"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/native-links.json",
+      "from": "switches/native-links.json",
+      "sha256": "a488d4e21a8645de3e9b01142d402896a3b2ebe57921e9c5fb082d1ded8ce06e"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/sequence-rules.json",
+      "from": "switches/sequence-rules.json",
+      "sha256": "11f1cd64167029eaeb3e5fb097c3d7c1d815dc781fe3777197579697302039b8"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/ordinary_adapter.py",
+      "from": "switches/ordinary_adapter.py",
+      "sha256": "38174311e085fcdf0b0d9163fa7f60f14d31ce7c8a009c43b6fce30165a768c0"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/ordinary_graph.py",
+      "from": "switches/ordinary_graph.py",
+      "sha256": "eeb2043f9b2e3d71a39c2e713a7a123f5a85bfdd51a15e08e3560f7768b70bc5"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/rgl_secret_adapter.py",
+      "from": "switches/rgl_secret_adapter.py",
+      "sha256": "99e03a079d1efef6339a7c6a07ac753c9bc15fa29ca004cc9133cd1a2a5e7f86"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/rgl_secret_bindings.py",
+      "from": "switches/rgl_secret_bindings.py",
+      "sha256": "4a67e43c1b6fed6f6e93622842b3bb7c17d483dcf932bb415ba57385b9bbc6a6"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/rgl_secret_graph.py",
+      "from": "switches/rgl_secret_graph.py",
+      "sha256": "466a47523ca944b5f5555459b631f05ac8571b8d2d67b6afbadcf8ba4cfcde9e"
+    },
+    {
+      "file": "framework/ue/shared_runtime/switches/rgl_secret_watch.py",
+      "from": "switches/rgl_secret_watch.py",
+      "sha256": "917811fda08cb8c764d0828b356e18cb9aeb017a33a5d7017576f3c9e6094ac7"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-item-materialization.cjs",
+      "from": "supplies/native-item-materialization.cjs",
+      "sha256": "7ca23093b6141560749b055975eedf4249453d75c722aebfd8dcbe100237ccc3"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-supplies.cjs",
+      "from": "supplies/native-supplies.cjs",
+      "sha256": "f2ff7ef20b00769471c2d10c42deadc533f2f04d1560ec2aaedb19f445665340"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/healing-materialization.cjs",
+      "from": "healing/materialization.cjs",
+      "sha256": "45b3eee735c12da2c551443a76953b43b079940388c357c31d30569db13af913"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/passives/index.cjs",
+      "from": "passives/index.cjs",
+      "sha256": "6137ccad5f995293e81a75eac1133675c930bf3d682460db057f9fa3a016a064"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/passives/rules.json",
+      "from": "passives/rules.json",
+      "sha256": "5c05d82b72d896344c58c111f52dab53e48026831e40ce1815ef06b0ee93f60e"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-hands.cjs",
+      "from": "weapons/native-hands.cjs",
+      "sha256": "a5777d29971f8aaa03cf9eb63dd8da43504e7bbe6ed9aa1ec04126088075c354"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-affixes.cjs",
+      "from": "affixes/index.cjs",
+      "sha256": "3a7b4afe61d6194cc96e3e2a4b65f3416c054e23f7a30a53d7baec869ec050c3"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-attributes.json",
+      "from": "affixes/native-attributes.json",
+      "sha256": "669dd336e5328efc4db7086ab224ded3de8f8832e9faa217307db82d0d196324"
+    },
+    {
+      "file": "qa/whirlwind/review-whirlwind.cjs",
+      "from": "diagnostics/review-whirlwind.cjs",
+      "sha256": "a2ae1fcd8fa3c1df29d0cfbcd280e8ceb202d21a1773d4b503c0d6767f7b8d72"
+    },
+    {
+      "file": "framework/verify-shared.cjs",
+      "from": "verify.cjs",
+      "sha256": "82ef34b83470b417f25f37abc314d975826edf71ccbf20915e6b357baedd5286"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-skill-catalog.cjs",
+      "from": "actives/catalog/native-skill-catalog.cjs",
+      "sha256": "ba3a102b919c564d6fb362ffb92dddf41ef61830c45cb14789da6b9dda169c8b"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-class-preparations.cjs",
+      "from": "actives/catalog/native-class-preparations.cjs",
+      "sha256": "bdd81773f528d85337c2e58b507b3220d202a6dbce8dde6d76f8fdd0ca3a9c4f"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-perk-catalog.cjs",
+      "from": "passives/catalog/native-perk-catalog.cjs",
+      "sha256": "37c8822bb2112d1bef86bdf4317825ff1b5482b5fb08b351afc175f17064f8c6"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/loadout-rules.cjs",
+      "from": "passives/catalog/loadout-rules.cjs",
+      "sha256": "b7940321cd1b7b5869e03b09c28825aaf09cbe193ef7b29de8560789c4e243cb"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/app/class-preparations.cjs",
+      "from": "actives/wire/class-preparations.cjs",
+      "sha256": "3a68ae667513ebccb7236cef9c51ac2fb8abb64670e2e25a31eae5773f9a9430"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/jeweler-affixes.cjs",
+      "from": "affixes/production/jeweler-affixes.cjs",
+      "sha256": "8f408316248d6f89fb29c2d0cabb1beda3332bf2434946741c33c94c1d674a40"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/native-item-identity.cjs",
+      "from": "affixes/production/native-item-identity.cjs",
+      "sha256": "7384187a82e9995e2b98c14515eb56ec9f7ab9daee41e628e4c998e53a47c016"
+    },
+    {
+      "file": "runtime/lower-floor-3744/backend/src/store/match-inventory-capture.cjs",
+      "from": "supplies/entry/match-inventory-capture.cjs",
+      "sha256": "bd4551f4fbbce7a55691dd811766d2d8c23035518358543ce7a40a8c77a25d96"
+    },
+    {
+      "file": "framework/ue/health_listener.py",
+      "from": "actives/ue/health_listener.py",
+      "sha256": "bc3b178b848ee35d94019d1cd0807f72a0f2c62bceaa5349aee05103e7958804"
+    },
+    {
+      "file": "framework/ue/death_graph.py",
+      "from": "actives/ue/death_graph.py",
+      "sha256": "46e3a4c608994229f1dba6b0073af406aba31b8144c0d48a40075b971d2168a2"
+    },
+    {
+      "file": "framework/ue/death_view.py",
+      "from": "actives/ue/death_view.py",
+      "sha256": "0f3ae73eb288081ff6537f1e00c5ce384652f6c8f82e175c1fd454a1bb7cfe17"
+    },
+    {
+      "file": "framework/ue/range_graph.py",
+      "from": "monsters/ue/range_graph.py",
+      "sha256": "1340ef87313d97c1dea30b3d8224af80c45cfe5bae05f5577c05bf3cc454a4dd"
+    },
+    {
+      "file": "framework/ue/inferno_population.py",
+      "from": "monsters/ue/inferno_population.py",
+      "sha256": "1a4a9af7c09ce79dbfd17a418dc88fa696bd27689a50f412c363878540fffaa1"
+    },
+    {
+      "file": "framework/ue/crypt_boss.py",
+      "from": "monsters/ue/crypt_boss.py",
+      "sha256": "e4549035a6a4d6ac6311ee9b13f98bed307a68412983128651a810d20b8e65c5"
+    },
+    {
+      "file": "framework/ue/crypt_boss_graph.py",
+      "from": "monsters/ue/crypt_boss_graph.py",
+      "sha256": "83b19c47099bcf81c089780945c36566641eeb66848801c0547ed64419f90e35"
+    },
+    {
+      "file": "framework/ue/actor_observer.py",
+      "from": "display/ue/actor_observer.py",
+      "sha256": "dc9fafc0b8df74117df58126ec991e2d181af57c947c63eb75d5c75b0863767d"
+    },
+    {
+      "file": "framework/ue/boss_reward.py",
+      "from": "chests/rewards/boss_reward.py",
+      "sha256": "fe6a581cc98b4e137a1d45b9340a7bae5a894fe73edf797d49f1de074bc9c61d"
+    },
+    {
+      "file": "framework/ue/boss_graph.py",
+      "from": "chests/rewards/boss_graph.py",
+      "sha256": "f41ed7b6f403b619b7e64c77fd04d62c03dc74098e42da9ed5c0fae93b2bed53"
+    },
+    {
+      "file": "framework/ue/inferno_reward_scene.py",
+      "from": "chests/rewards/inferno_reward_scene.py",
+      "sha256": "4fb645e7b5f01caffc0262fe8dcdd3e380774c786ee9c16354a8239e99b14f84"
+    },
+    {
+      "file": "framework/ue/shrine_author.py",
+      "from": "shrines/ue/shrine_author.py",
+      "sha256": "0659e607117b8779b9865ff529e9bd23e6c54dfc23bd6c944567c5431a655d9d"
+    },
+    {
+      "file": "framework/native/DenseActors3744.hpp",
+      "from": "monsters/registration/DenseActors3744.hpp",
+      "sha256": "ec00dd37813e8f945c75a4649a55200b66271978e16a782b9b5b68f0fe5fd760"
+    },
+    {
+      "file": "framework/native/ClassPreparations3745.cpp",
+      "from": "actives/native/ClassPreparations3745.cpp",
+      "sha256": "865070672eecc4064bfc7c1399010c12bf6c16f8d429342e054fa3311853c294"
+    },
+    {
+      "file": "framework/actors/ActorRegistry.hpp",
+      "from": "monsters/actors/ActorRegistry.hpp",
+      "sha256": "b6ba13eda6c4f160fcaf5028cbcd73eef5ad15c54306441e98139d9472e4a491"
+    },
+    {
+      "file": "framework/actors/NativeActorAdapter.hpp",
+      "from": "monsters/actors/NativeActorAdapter.hpp",
+      "sha256": "bde111572fed1a4c0e6440a082de16d83774e7b7304cfba973e7bbf506875f25"
+    },
+    {
+      "file": "framework/ue/room_adapter.py",
+      "from": "integration/room_adapter.py",
+      "sha256": "439946b8bbbc6025601045173df010b7101f0adae8fc73e5c0c3247d8ccf35fd"
+    }
+  ]
+}

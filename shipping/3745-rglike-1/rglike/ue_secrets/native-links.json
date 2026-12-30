@@ -1,0 +1,4798 @@
+[
+  {
+    "roomId": "Id_DungeonModule_Ruins_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_A",
+    "sourceSha256": "12C6E4DBDC16F79A9368F0E0C371C4C4C61CE80B488C5B5C93D035FBB6BBA454",
+    "childName": "BP_GameSpawner_C_3",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 62,
+    "childRoot": "SceneComponent",
+    "childRootExport": 304,
+    "linkComponentExport": 151,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 273,
+    "relativeTransform": {
+      "location": [
+        -100,
+        -145,
+        150
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_A",
+    "sourceSha256": "12C6E4DBDC16F79A9368F0E0C371C4C4C61CE80B488C5B5C93D035FBB6BBA454",
+    "childName": "BP_LevelSequenceActor_C_0",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 103,
+    "childRoot": "SceneComp",
+    "childRootExport": 274,
+    "linkComponentExport": 171,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 273,
+    "relativeTransform": {
+      "location": [
+        -50,
+        50,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "childName": "BP_GameSpawner_C_3",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 49,
+    "childRoot": "SceneComponent",
+    "childRootExport": 310,
+    "linkComponentExport": 146,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 25,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 276,
+    "relativeTransform": {
+      "location": [
+        -71,
+        125,
+        -80
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -601,
+      295,
+      -80
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "childName": "BP_GameSpawner_C_4",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 54,
+    "childRoot": "SceneComponent",
+    "childRootExport": 315,
+    "linkComponentExport": 151,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 25,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 276,
+    "relativeTransform": {
+      "location": [
+        -71,
+        54,
+        -379
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -601,
+      224,
+      -379
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "childName": "BP_LevelSequenceActor_C_1",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 91,
+    "childRoot": "SceneComp",
+    "childRootExport": 278,
+    "linkComponentExport": 157,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 25,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 276,
+    "relativeTransform": {
+      "location": [
+        450,
+        400,
+        860
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -80,
+      570,
+      860
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "childName": "BP_GameSpawner_C_5",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 55,
+    "childRoot": "SceneComponent",
+    "childRootExport": 316,
+    "linkComponentExport": 152,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 26,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 277,
+    "relativeTransform": {
+      "location": [
+        83.101,
+        -18,
+        96.582
+      ],
+      "rotation": [
+        25,
+        180,
+        -90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -768.899,
+      970,
+      -586.418
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "childName": "BP_LevelSequenceActor_C_2",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 92,
+    "childRoot": "SceneComp",
+    "childRootExport": 279,
+    "linkComponentExport": 158,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 26,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 277,
+    "relativeTransform": {
+      "location": [
+        218,
+        -538,
+        -37
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -634,
+      450,
+      -720
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Cemetery_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Cemetery_01/Ruins_Cemetery_01_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Cemetery_01/Ruins_Cemetery_01_D",
+    "sourceSha256": "4E05CC75A68E33113B6601E155B18485CB352CDEC94459483E3E3351ECA9CBBF",
+    "childName": "BP_GameSpawner_C_33",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 39,
+    "childRoot": "SceneComponent",
+    "childRootExport": 266,
+    "linkComponentExport": 128,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 9,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 230,
+    "relativeTransform": {
+      "location": [
+        15,
+        -242,
+        7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -997,
+      -1003,
+      10
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Cemetery_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Cemetery_01/Ruins_Cemetery_01_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Cemetery_01/Ruins_Cemetery_01_D",
+    "sourceSha256": "4E05CC75A68E33113B6601E155B18485CB352CDEC94459483E3E3351ECA9CBBF",
+    "childName": "BP_GameSpawner_C_5",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 57,
+    "childRoot": "SceneComponent",
+    "childRootExport": 284,
+    "linkComponentExport": 146,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 9,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 230,
+    "relativeTransform": {
+      "location": [
+        17,
+        108,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -995,
+      -653,
+      9
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Chapel",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_A",
+    "sourceSha256": "F3F5701048D699D040C87362145D8BDCF4608234A8ECF8D023D3B4111AF6E0A8",
+    "childName": "BP_GameSpawner_C_26",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 43,
+    "childRoot": "SceneComponent",
+    "childRootExport": 301,
+    "linkComponentExport": 139,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 22,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 273,
+    "relativeTransform": {
+      "location": [
+        -75,
+        15,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      515,
+      0,
+      -100
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Chapel",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_A",
+    "sourceSha256": "F3F5701048D699D040C87362145D8BDCF4608234A8ECF8D023D3B4111AF6E0A8",
+    "childName": "BP_GameSpawner_C_1",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 25,
+    "childRoot": "SceneComponent",
+    "childRootExport": 283,
+    "linkComponentExport": 121,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 23,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 274,
+    "relativeTransform": {
+      "location": [
+        45,
+        -100,
+        580
+      ],
+      "rotation": [
+        0,
+        180,
+        -90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1355,
+      -1500,
+      -20
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Chapel",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_A",
+    "sourceSha256": "F3F5701048D699D040C87362145D8BDCF4608234A8ECF8D023D3B4111AF6E0A8",
+    "childName": "BP_GameSpawner_C_5",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 69,
+    "childRoot": "SceneComponent",
+    "childRootExport": 327,
+    "linkComponentExport": 165,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 23,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 274,
+    "relativeTransform": {
+      "location": [
+        122,
+        -16,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1278,
+      -1416,
+      -600
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_82",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 73,
+    "childRoot": "SceneComponent",
+    "childRootExport": 244,
+    "linkComponentExport": 152,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 1,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 168,
+    "relativeTransform": {
+      "location": [
+        -68,
+        21,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      421,
+      -808,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_83",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 74,
+    "childRoot": "SceneComponent",
+    "childRootExport": 245,
+    "linkComponentExport": 153,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 1,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 168,
+    "relativeTransform": {
+      "location": [
+        -5,
+        -413,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      484,
+      -1242,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_84",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 75,
+    "childRoot": "SceneComponent",
+    "childRootExport": 246,
+    "linkComponentExport": 154,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 1,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 168,
+    "relativeTransform": {
+      "location": [
+        -106,
+        122,
+        100
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      383,
+      -707,
+      100
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_15",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 11,
+    "childRoot": "SceneComponent",
+    "childRootExport": 182,
+    "linkComponentExport": 90,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 2,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 169,
+    "relativeTransform": {
+      "location": [
+        48,
+        -19,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -957,
+      -798,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_48",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 43,
+    "childRoot": "SceneComponent",
+    "childRootExport": 214,
+    "linkComponentExport": 122,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 2,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 169,
+    "relativeTransform": {
+      "location": [
+        6,
+        -260,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -999,
+      -1039,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_49",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 44,
+    "childRoot": "SceneComponent",
+    "childRootExport": 215,
+    "linkComponentExport": 123,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 2,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 169,
+    "relativeTransform": {
+      "location": [
+        82,
+        -124,
+        100
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -923,
+      -903,
+      100
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_29",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 22,
+    "childRoot": "SceneComponent",
+    "childRootExport": 193,
+    "linkComponentExport": 101,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 3,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 170,
+    "relativeTransform": {
+      "location": [
+        -14,
+        -33,
+        0
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -632,
+      989,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_60",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 57,
+    "childRoot": "SceneComponent",
+    "childRootExport": 228,
+    "linkComponentExport": 136,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 3,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 170,
+    "relativeTransform": {
+      "location": [
+        -180,
+        -8,
+        150
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -798,
+      1014,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+    "sourceSha256": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+    "childName": "BP_GameSpawner_C_61",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 58,
+    "childRoot": "SceneComponent",
+    "childRootExport": 229,
+    "linkComponentExport": 137,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 3,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 170,
+    "relativeTransform": {
+      "location": [
+        -180,
+        -57,
+        150
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -798,
+      965,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Refectory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+    "sourceSha256": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+    "childName": "BP_GameSpawner_C_43",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 70,
+    "childRoot": "SceneComponent",
+    "childRootExport": 314,
+    "linkComponentExport": 173,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 31,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 271,
+    "relativeTransform": {
+      "location": [
+        60,
+        170,
+        150
+      ],
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1000,
+      275,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Refectory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+    "sourceSha256": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+    "childName": "BP_Portcullis_C_1",
+    "childClass": "BP_Portcullis_C",
+    "childExport": 118,
+    "childRoot": "RootScene",
+    "childRootExport": 275,
+    "linkComponentExport": 211,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 31,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 271,
+    "relativeTransform": {
+      "location": [
+        85,
+        -105,
+        -5
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -975,
+      0,
+      -5
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Refectory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+    "sourceSha256": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+    "childName": "BP_GameSpawner_C_1",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 34,
+    "childRoot": "SceneComponent",
+    "childRootExport": 278,
+    "linkComponentExport": 137,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 32,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 272,
+    "relativeTransform": {
+      "location": [
+        575,
+        -475,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      875,
+      -475,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Refectory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+    "sourceSha256": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+    "childName": "BP_GameSpawner_C_20",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 46,
+    "childRoot": "SceneComponent",
+    "childRootExport": 290,
+    "linkComponentExport": 149,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 32,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 272,
+    "relativeTransform": {
+      "location": [
+        -76,
+        -125,
+        -400
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      224,
+      -125,
+      -400
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Refectory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+    "sourceSha256": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+    "childName": "BP_LevelSequenceActor_C_1",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 116,
+    "childRoot": "SceneComp",
+    "childRootExport": 273,
+    "linkComponentExport": 210,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 32,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 272,
+    "relativeTransform": {
+      "location": [
+        -100,
+        -50,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      200,
+      -50,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Square_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+    "sourceSha256": "605D4DEE261D27532C26DAA96D9F138802B22DA43DE902DE258991C157EB8FEC",
+    "childName": "BP_Roaster01On_C_6",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 60,
+    "childRoot": "SceneComponent",
+    "childRootExport": 315,
+    "linkComponentExport": 152,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 29,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 270,
+    "relativeTransform": {
+      "location": [
+        -248,
+        -175,
+        -495
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -248,
+      -565,
+      -595
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Square_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+    "sourceSha256": "605D4DEE261D27532C26DAA96D9F138802B22DA43DE902DE258991C157EB8FEC",
+    "childName": "BP_LevelSequenceActor_C_3",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 86,
+    "childRoot": "SceneComp",
+    "childRootExport": 274,
+    "linkComponentExport": 141,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 29,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 270,
+    "relativeTransform": {
+      "location": [
+        -20,
+        60,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -20,
+      -330,
+      -100
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Square_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+    "sourceSha256": "605D4DEE261D27532C26DAA96D9F138802B22DA43DE902DE258991C157EB8FEC",
+    "childName": "BP_Roaster01On_C_24",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 56,
+    "childRoot": "SceneComponent",
+    "childRootExport": 311,
+    "linkComponentExport": 148,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 30,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 271,
+    "relativeTransform": {
+      "location": [
+        202,
+        266,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      272,
+      526,
+      -600
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Square_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+    "sourceSha256": "605D4DEE261D27532C26DAA96D9F138802B22DA43DE902DE258991C157EB8FEC",
+    "childName": "BP_LevelSequenceActor_C_1",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 85,
+    "childRoot": "SceneComp",
+    "childRootExport": 273,
+    "linkComponentExport": 140,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 30,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 271,
+    "relativeTransform": {
+      "location": [
+        -100,
+        80,
+        500
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -30,
+      340,
+      -100
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "childName": "BP_GameSpawner_C_22",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 35,
+    "childRoot": "SceneComponent",
+    "childRootExport": 267,
+    "linkComponentExport": 135,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 20,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 242,
+    "relativeTransform": {
+      "location": [
+        -107,
+        2425,
+        -350
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "childName": "BP_GameSpawner_C_28",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 41,
+    "childRoot": "SceneComponent",
+    "childRootExport": 273,
+    "linkComponentExport": 141,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 20,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 242,
+    "relativeTransform": {
+      "location": [
+        340,
+        -475,
+        -350
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "childName": "BP_LevelSequenceActor_C_1",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 110,
+    "childRoot": "SceneComp",
+    "childRootExport": 245,
+    "linkComponentExport": 178,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 20,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 242,
+    "relativeTransform": {
+      "location": [
+        99,
+        -119,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_62",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 118,
+    "childRoot": "SceneComponent",
+    "childRootExport": 451,
+    "linkComponentExport": 222,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 45,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 369,
+    "relativeTransform": {
+      "location": [
+        -7.895,
+        -152.635,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -151.895,
+      1052.365,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_63",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 119,
+    "childRoot": "SceneComponent",
+    "childRootExport": 452,
+    "linkComponentExport": 223,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 45,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 369,
+    "relativeTransform": {
+      "location": [
+        107.517,
+        -91.145,
+        153.417
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -36.483,
+      1113.855,
+      153.417
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_64",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 120,
+    "childRoot": "SceneComponent",
+    "childRootExport": 453,
+    "linkComponentExport": 224,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 45,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 369,
+    "relativeTransform": {
+      "location": [
+        -150,
+        -190.654,
+        165
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -294,
+      1014.346,
+      165
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_61",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 117,
+    "childRoot": "SceneComponent",
+    "childRootExport": 450,
+    "linkComponentExport": 221,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 46,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 370,
+    "relativeTransform": {
+      "location": [
+        -61,
+        -38,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -158,
+      632,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_65",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 121,
+    "childRoot": "SceneComponent",
+    "childRootExport": 454,
+    "linkComponentExport": 225,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 46,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 370,
+    "relativeTransform": {
+      "location": [
+        108,
+        -96,
+        150
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      11,
+      574,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_66",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 122,
+    "childRoot": "SceneComponent",
+    "childRootExport": 455,
+    "linkComponentExport": 226,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 47,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 371,
+    "relativeTransform": {
+      "location": [
+        42,
+        33,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -158,
+      -634,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_69",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 124,
+    "childRoot": "SceneComponent",
+    "childRootExport": 457,
+    "linkComponentExport": 229,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 47,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 371,
+    "relativeTransform": {
+      "location": [
+        -135,
+        79,
+        150
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -335,
+      -588,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_68",
+    "childClass": "BP_CryptSecretWallDoor02_C",
+    "childExport": 43,
+    "childRoot": "RootScene",
+    "childRootExport": 374,
+    "linkComponentExport": 228,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 48,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 372,
+    "relativeTransform": {
+      "location": [
+        -85.979,
+        -40,
+        -12
+      ],
+      "rotation": [
+        0,
+        90,
+        -90
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -565.979,
+      870,
+      -12
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_67",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 123,
+    "childRoot": "SceneComponent",
+    "childRootExport": 456,
+    "linkComponentExport": 227,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 48,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 372,
+    "relativeTransform": {
+      "location": [
+        -134,
+        -514,
+        -400
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -614,
+      396,
+      -400
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_14",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 74,
+    "childRoot": "SceneComponent",
+    "childRootExport": 407,
+    "linkComponentExport": 178,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 49,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 373,
+    "relativeTransform": {
+      "location": [
+        100,
+        71.56,
+        150
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -32,
+      372.56,
+      -250
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_2",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 80,
+    "childRoot": "SceneComponent",
+    "childRootExport": 413,
+    "linkComponentExport": 184,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 49,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 373,
+    "relativeTransform": {
+      "location": [
+        -18,
+        44,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -150,
+      345,
+      -400
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+    "sourceSha256": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+    "childName": "BP_GameSpawner_C_20",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 81,
+    "childRoot": "SceneComponent",
+    "childRootExport": 414,
+    "linkComponentExport": 185,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 49,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 373,
+    "relativeTransform": {
+      "location": [
+        -184,
+        -2,
+        150
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -316,
+      299,
+      -250
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Barracks",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_A",
+    "sourceSha256": "7897506A682589F0BC305D1E5D8E3E814DAA814356F5C2AE5A34B4CB16F2B1D6",
+    "childName": "BP_Bookshelf_A_A01_C_0",
+    "childClass": "BP_Bookshelf_A_A01_C",
+    "childExport": 13,
+    "childRoot": "RootScene",
+    "childRootExport": 353,
+    "linkComponentExport": 134,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 35,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 367,
+    "relativeTransform": {
+      "location": [
+        -37,
+        46,
+        0
+      ],
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      323,
+      -418,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Barracks",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_A",
+    "sourceSha256": "7897506A682589F0BC305D1E5D8E3E814DAA814356F5C2AE5A34B4CB16F2B1D6",
+    "childName": "BP_GameSpawner_C_48",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 83,
+    "childRoot": "SceneComponent",
+    "childRootExport": 422,
+    "linkComponentExport": 183,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 35,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 367,
+    "relativeTransform": {
+      "location": [
+        -40,
+        -153,
+        150
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      320,
+      -617,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Barracks",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_A",
+    "sourceSha256": "7897506A682589F0BC305D1E5D8E3E814DAA814356F5C2AE5A34B4CB16F2B1D6",
+    "childName": "BP_GameSpawner_C_49",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 84,
+    "childRoot": "SceneComponent",
+    "childRootExport": 423,
+    "linkComponentExport": 184,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 35,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 367,
+    "relativeTransform": {
+      "location": [
+        -81,
+        85,
+        150
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      279,
+      -379,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Barracks",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_A",
+    "sourceSha256": "7897506A682589F0BC305D1E5D8E3E814DAA814356F5C2AE5A34B4CB16F2B1D6",
+    "childName": "BP_Bookshelf_A_A01_C_1",
+    "childClass": "BP_Bookshelf_B_A01_C",
+    "childExport": 14,
+    "childRoot": "RootScene",
+    "childRootExport": 354,
+    "linkComponentExport": 135,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 36,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 368,
+    "relativeTransform": {
+      "location": [
+        -67,
+        57,
+        8
+      ],
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      323,
+      137,
+      8
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Barracks",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_A",
+    "sourceSha256": "7897506A682589F0BC305D1E5D8E3E814DAA814356F5C2AE5A34B4CB16F2B1D6",
+    "childName": "BP_GameSpawner_C_50",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 86,
+    "childRoot": "SceneComponent",
+    "childRootExport": 425,
+    "linkComponentExport": 186,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 36,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 368,
+    "relativeTransform": {
+      "location": [
+        -109,
+        61,
+        112
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      281,
+      141,
+      112
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Catacomb",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_HR_D",
+    "sourceSha256": "33D94247B0948C41BFE8DD7F02894D49E9C2A7FE1CF9EBD609CA5BE407EEC501",
+    "childName": "BP_GameSpawner_C_40",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 36,
+    "childRoot": "SceneComponent",
+    "childRootExport": 173,
+    "linkComponentExport": 101,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 0,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 133,
+    "relativeTransform": {
+      "location": [
+        54,
+        -1,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -944,
+      159,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Catacomb",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_HR_D",
+    "sourceSha256": "33D94247B0948C41BFE8DD7F02894D49E9C2A7FE1CF9EBD609CA5BE407EEC501",
+    "childName": "BP_GameSpawner_C_42",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 38,
+    "childRoot": "SceneComponent",
+    "childRootExport": 175,
+    "linkComponentExport": 103,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 0,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 133,
+    "relativeTransform": {
+      "location": [
+        28,
+        133,
+        121
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -970,
+      293,
+      121
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Catacomb",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_HR_D",
+    "sourceSha256": "33D94247B0948C41BFE8DD7F02894D49E9C2A7FE1CF9EBD609CA5BE407EEC501",
+    "childName": "BP_GameSpawner_C_44",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 40,
+    "childRoot": "SceneComponent",
+    "childRootExport": 177,
+    "linkComponentExport": 105,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 0,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 133,
+    "relativeTransform": {
+      "location": [
+        91,
+        -99,
+        93
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -907,
+      61,
+      93
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_ComplexHall",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_A",
+    "sourceSha256": "921545AFA64D0641816CA9B6D59143654BD4591A7C82C112BEA97D895BE3E6B4",
+    "childName": "BP_GameSpawner_C_60",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 89,
+    "childRoot": "SceneComponent",
+    "childRootExport": 410,
+    "linkComponentExport": 195,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 32,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 343,
+    "relativeTransform": {
+      "location": [
+        50,
+        -60,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      1240,
+      980,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_ComplexHall",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_A",
+    "sourceSha256": "921545AFA64D0641816CA9B6D59143654BD4591A7C82C112BEA97D895BE3E6B4",
+    "childName": "BP_GameSpawner_C_61",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 90,
+    "childRoot": "SceneComponent",
+    "childRootExport": 411,
+    "linkComponentExport": 196,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 32,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 343,
+    "relativeTransform": {
+      "location": [
+        -410,
+        -170,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      780,
+      870,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_ComplexHall",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_A",
+    "sourceSha256": "921545AFA64D0641816CA9B6D59143654BD4591A7C82C112BEA97D895BE3E6B4",
+    "childName": "BP_GameSpawner_C_62",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 91,
+    "childRoot": "SceneComponent",
+    "childRootExport": 412,
+    "linkComponentExport": 197,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 32,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 343,
+    "relativeTransform": {
+      "location": [
+        198,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      1388,
+      1040,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_ComplexHall",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_A",
+    "sourceSha256": "921545AFA64D0641816CA9B6D59143654BD4591A7C82C112BEA97D895BE3E6B4",
+    "childName": "BP_GameSpawner_C_63",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 92,
+    "childRoot": "SceneComponent",
+    "childRootExport": 413,
+    "linkComponentExport": 198,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 33,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 344,
+    "relativeTransform": {
+      "location": [
+        -12,
+        -8,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1257,
+      1003,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_ComplexHall",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_A",
+    "sourceSha256": "921545AFA64D0641816CA9B6D59143654BD4591A7C82C112BEA97D895BE3E6B4",
+    "childName": "BP_GameSpawner_C_64",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 93,
+    "childRoot": "SceneComponent",
+    "childRootExport": 414,
+    "linkComponentExport": 199,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 33,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 344,
+    "relativeTransform": {
+      "location": [
+        -145,
+        -34,
+        101
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1390,
+      977,
+      101
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_ComplexHall",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_A",
+    "sourceSha256": "921545AFA64D0641816CA9B6D59143654BD4591A7C82C112BEA97D895BE3E6B4",
+    "childName": "BP_GameSpawner_C_65",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 94,
+    "childRoot": "SceneComponent",
+    "childRootExport": 415,
+    "linkComponentExport": 200,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 33,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 344,
+    "relativeTransform": {
+      "location": [
+        175,
+        82,
+        100
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1070,
+      1093,
+      100
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Crypt_FourRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_A",
+    "sourceSha256": "CED06DF7CFDE0D9CCFC7798FEFD1E09CEE07C72BEF0D53AF4D9E5140D39417A2",
+    "childName": "BP_GameSpawner_C_24",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 82,
+    "childRoot": "SceneComponent",
+    "childRootExport": 575,
+    "linkComponentExport": 163,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 64,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 545,
+    "relativeTransform": {
+      "location": [
+        -45,
+        120,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -790,
+      -10,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Crypt_FourRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_A",
+    "sourceSha256": "CED06DF7CFDE0D9CCFC7798FEFD1E09CEE07C72BEF0D53AF4D9E5140D39417A2",
+    "childName": "BP_GameSpawner_C_27",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 84,
+    "childRoot": "SceneComponent",
+    "childRootExport": 577,
+    "linkComponentExport": 165,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 64,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 545,
+    "relativeTransform": {
+      "location": [
+        110,
+        355,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -635,
+      225,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Crypt_FourRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_A",
+    "sourceSha256": "CED06DF7CFDE0D9CCFC7798FEFD1E09CEE07C72BEF0D53AF4D9E5140D39417A2",
+    "childName": "BP_GameSpawner_C_28",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 85,
+    "childRoot": "SceneComponent",
+    "childRootExport": 578,
+    "linkComponentExport": 166,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 64,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 545,
+    "relativeTransform": {
+      "location": [
+        -200,
+        -135,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -945,
+      -265,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Crypt_FourRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_A",
+    "sourceSha256": "CED06DF7CFDE0D9CCFC7798FEFD1E09CEE07C72BEF0D53AF4D9E5140D39417A2",
+    "childName": "BP_GameSpawner_C_22",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 80,
+    "childRoot": "SceneComponent",
+    "childRootExport": 573,
+    "linkComponentExport": 161,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 65,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 546,
+    "relativeTransform": {
+      "location": [
+        -45,
+        120,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      800,
+      -10,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Crypt_FourRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_A",
+    "sourceSha256": "CED06DF7CFDE0D9CCFC7798FEFD1E09CEE07C72BEF0D53AF4D9E5140D39417A2",
+    "childName": "BP_GameSpawner_C_23",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 81,
+    "childRoot": "SceneComponent",
+    "childRootExport": 574,
+    "linkComponentExport": 162,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 65,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 546,
+    "relativeTransform": {
+      "location": [
+        -220,
+        -105,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      625,
+      -235,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Crypt_FourRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_A",
+    "sourceSha256": "CED06DF7CFDE0D9CCFC7798FEFD1E09CEE07C72BEF0D53AF4D9E5140D39417A2",
+    "childName": "BP_GameSpawner_C_25",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 83,
+    "childRoot": "SceneComponent",
+    "childRootExport": 576,
+    "linkComponentExport": 164,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 65,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 546,
+    "relativeTransform": {
+      "location": [
+        85,
+        390,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      930,
+      260,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_GuardPost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_A",
+    "sourceSha256": "93597B9F7EF9BF0F6BF76F1450A7BAA4F007E54D63350577C5E4FADFCB11AFDD",
+    "childName": "BP_GameSpawner_C_3",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 162,
+    "childRoot": "SceneComponent",
+    "childRootExport": 527,
+    "linkComponentExport": 273,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 135,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 498,
+    "relativeTransform": {
+      "location": [
+        102,
+        -5,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -931,
+      -693,
+      -220
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_GuardPost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_A",
+    "sourceSha256": "93597B9F7EF9BF0F6BF76F1450A7BAA4F007E54D63350577C5E4FADFCB11AFDD",
+    "childName": "BP_GameSpawner_C_4",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 171,
+    "childRoot": "SceneComponent",
+    "childRootExport": 536,
+    "linkComponentExport": 282,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 135,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 498,
+    "relativeTransform": {
+      "location": [
+        21,
+        184,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1012,
+      -504,
+      -218
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_GuardPost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_A",
+    "sourceSha256": "93597B9F7EF9BF0F6BF76F1450A7BAA4F007E54D63350577C5E4FADFCB11AFDD",
+    "childName": "BP_GameSpawner_C_5",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 172,
+    "childRoot": "SceneComponent",
+    "childRootExport": 537,
+    "linkComponentExport": 283,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 135,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 498,
+    "relativeTransform": {
+      "location": [
+        127,
+        -132,
+        110
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -906,
+      -820,
+      -110
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Storeroom",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_A",
+    "sourceSha256": "E1D27A7C30F6DC14329D363111F6F37FCA8B74DABC8D2FF713D7D02EBFDDCC4F",
+    "childName": "BP_GameSpawner_C_38",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 133,
+    "childRoot": "SceneComponent",
+    "childRootExport": 656,
+    "linkComponentExport": 276,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 114,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 626,
+    "relativeTransform": {
+      "location": [
+        -100,
+        24,
+        -1
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -980,
+      -1306,
+      -51
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Storeroom",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_A",
+    "sourceSha256": "E1D27A7C30F6DC14329D363111F6F37FCA8B74DABC8D2FF713D7D02EBFDDCC4F",
+    "childName": "BP_GameSpawner_C_39",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 134,
+    "childRoot": "SceneComponent",
+    "childRootExport": 657,
+    "linkComponentExport": 277,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 114,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 626,
+    "relativeTransform": {
+      "location": [
+        -73.855,
+        -105.398,
+        120
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -953.855,
+      -1435.398,
+      70
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Storeroom",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_A",
+    "sourceSha256": "E1D27A7C30F6DC14329D363111F6F37FCA8B74DABC8D2FF713D7D02EBFDDCC4F",
+    "childName": "BP_GameSpawner_C_40",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 136,
+    "childRoot": "SceneComponent",
+    "childRootExport": 659,
+    "linkComponentExport": 279,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 115,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 627,
+    "relativeTransform": {
+      "location": [
+        -10,
+        -60,
+        -51
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1325,
+      -980,
+      -51
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Storeroom",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_A",
+    "sourceSha256": "E1D27A7C30F6DC14329D363111F6F37FCA8B74DABC8D2FF713D7D02EBFDDCC4F",
+    "childName": "BP_GameSpawner_C_41",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 137,
+    "childRoot": "SceneComponent",
+    "childRootExport": 660,
+    "linkComponentExport": 280,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 115,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 627,
+    "relativeTransform": {
+      "location": [
+        -148.266,
+        -139,
+        78
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -1463.266,
+      -1059,
+      78
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Batroost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+    "sourceSha256": "FD8E4212D1EA7AF126EF1D74C2B50626FBBF69B17EE6F7FFAD5D3524551F1AC7",
+    "childName": "BP_GameSpawner_C_3",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 24,
+    "childRoot": "SceneComponent",
+    "childRootExport": 212,
+    "linkComponentExport": 102,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 4,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 190,
+    "relativeTransform": {
+      "location": [
+        -170,
+        -40,
+        150
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      500,
+      -850,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Batroost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+    "sourceSha256": "FD8E4212D1EA7AF126EF1D74C2B50626FBBF69B17EE6F7FFAD5D3524551F1AC7",
+    "childName": "BP_LevelSequenceActor_C_1",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 80,
+    "childRoot": "SceneComp",
+    "childRootExport": 192,
+    "linkComponentExport": 154,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 4,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 190,
+    "relativeTransform": {
+      "location": [
+        -115,
+        180,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      555,
+      -630,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Batroost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+    "sourceSha256": "FD8E4212D1EA7AF126EF1D74C2B50626FBBF69B17EE6F7FFAD5D3524551F1AC7",
+    "childName": "BP_GameSpawner_C_7",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 63,
+    "childRoot": "SceneComponent",
+    "childRootExport": 251,
+    "linkComponentExport": 141,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 5,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 191,
+    "relativeTransform": {
+      "location": [
+        -170,
+        -40,
+        150
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Batroost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+    "sourceSha256": "FD8E4212D1EA7AF126EF1D74C2B50626FBBF69B17EE6F7FFAD5D3524551F1AC7",
+    "childName": "BP_LevelSequenceActor_C_3",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 81,
+    "childRoot": "SceneComp",
+    "childRootExport": 193,
+    "linkComponentExport": 155,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 5,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 191,
+    "relativeTransform": {
+      "location": [
+        -115,
+        140,
+        0
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Bloodyfalls",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+    "sourceSha256": "52DFACA71A16FD51C82DFB35876F20C89BC9116282E434E54DBE70D307C5C522",
+    "childName": "BP_LevelSequenceActor_C_0",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 136,
+    "childRoot": "SceneComp",
+    "childRootExport": 367,
+    "linkComponentExport": 241,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 362,
+    "relativeTransform": {
+      "location": [
+        50,
+        100,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      100,
+      50,
+      400
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_DemonDen",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "sourceSha256": "6508E7017816625032F87196A769F4AC0C7FEB4FE082420810AF9054845415D3",
+    "childName": "BP_SecretWalDoor_C_0",
+    "childClass": "BP_InfernoSecretWallDoor_C",
+    "childExport": 70,
+    "childRoot": "RootScene",
+    "childRootExport": 233,
+    "linkComponentExport": 151,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 5,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 230,
+    "relativeTransform": {
+      "location": [
+        79,
+        -25,
+        2
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        0.94,
+        0.9,
+        0.95
+      ]
+    },
+    "roomLocalLocation": [
+      982,
+      -1233,
+      2
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_DemonDen",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "sourceSha256": "6508E7017816625032F87196A769F4AC0C7FEB4FE082420810AF9054845415D3",
+    "childName": "BP_WallLever_C_0",
+    "childClass": "BP_WallLever_C",
+    "childExport": 74,
+    "childRoot": "RootScene",
+    "childRootExport": 238,
+    "linkComponentExport": 153,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 5,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 230,
+    "relativeTransform": {
+      "location": [
+        60,
+        -164,
+        36
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      963,
+      -1372,
+      36
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_DemonDen",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "sourceSha256": "6508E7017816625032F87196A769F4AC0C7FEB4FE082420810AF9054845415D3",
+    "childName": "BP_SecretWalDoor_C_1",
+    "childClass": "BP_InfernoSecretWallDoor_C",
+    "childExport": 71,
+    "childRoot": "RootScene",
+    "childRootExport": 234,
+    "linkComponentExport": 152,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 6,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 231,
+    "relativeTransform": {
+      "location": [
+        67,
+        45,
+        3
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        0.94,
+        0.9,
+        0.95
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_DemonDen",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+    "sourceSha256": "6508E7017816625032F87196A769F4AC0C7FEB4FE082420810AF9054845415D3",
+    "childName": "BP_WallLever_C_1",
+    "childClass": "BP_WallLever_C",
+    "childExport": 75,
+    "childRoot": "RootScene",
+    "childRootExport": 239,
+    "linkComponentExport": 154,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 6,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 231,
+    "relativeTransform": {
+      "location": [
+        -8,
+        172,
+        127
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_0",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 41,
+    "childRoot": "SceneComponent",
+    "childRootExport": 332,
+    "linkComponentExport": 160,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 36,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 320,
+    "relativeTransform": {
+      "location": [
+        -0.447,
+        -1.619,
+        150
+      ],
+      "rotation": [
+        0,
+        -135,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -400.447,
+      -401.619,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_5",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 88,
+    "childRoot": "SceneComponent",
+    "childRootExport": 379,
+    "linkComponentExport": 207,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 36,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 320,
+    "relativeTransform": {
+      "location": [
+        800.263,
+        799.092,
+        150
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      400.263,
+      399.092,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_LevelSequenceActor_C_2",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 137,
+    "childRoot": "SceneComp",
+    "childRootExport": 328,
+    "linkComponentExport": 250,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 36,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 320,
+    "relativeTransform": {
+      "location": [
+        860,
+        850,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      460,
+      450,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_LevelSequenceActor_C_6",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 140,
+    "childRoot": "SceneComp",
+    "childRootExport": 331,
+    "linkComponentExport": 253,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 36,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 320,
+    "relativeTransform": {
+      "location": [
+        -55,
+        -80,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -455,
+      -480,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_7",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 104,
+    "childRoot": "SceneComponent",
+    "childRootExport": 395,
+    "linkComponentExport": 223,
+    "linkerName": "BP_GameObjectLinker_C_5",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 38,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 322,
+    "relativeTransform": {
+      "location": [
+        -125,
+        -30,
+        0
+      ],
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -25,
+      1120,
+      250
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_90",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 122,
+    "childRoot": "SceneComponent",
+    "childRootExport": 413,
+    "linkComponentExport": 241,
+    "linkerName": "BP_GameObjectLinker_C_5",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 38,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 322,
+    "relativeTransform": {
+      "location": [
+        -300,
+        -146,
+        -100
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -200,
+      1004,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_LevelSequenceActor_C_1",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 136,
+    "childRoot": "SceneComp",
+    "childRootExport": 327,
+    "linkComponentExport": 249,
+    "linkerName": "BP_GameObjectLinker_C_5",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 38,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 322,
+    "relativeTransform": {
+      "location": [
+        -50,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      50,
+      1150,
+      250
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_81",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 115,
+    "childRoot": "SceneComponent",
+    "childRootExport": 406,
+    "linkComponentExport": 234,
+    "linkerName": "BP_GameObjectLinker_C_7",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 39,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 323,
+    "relativeTransform": {
+      "location": [
+        275,
+        170,
+        -100
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      200,
+      -1000,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_9",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 121,
+    "childRoot": "SceneComponent",
+    "childRootExport": 412,
+    "linkComponentExport": 240,
+    "linkerName": "BP_GameObjectLinker_C_7",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 39,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 323,
+    "relativeTransform": {
+      "location": [
+        100,
+        50,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      25,
+      -1120,
+      250
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_LevelSequenceActor_C_3",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 138,
+    "childRoot": "SceneComp",
+    "childRootExport": 329,
+    "linkComponentExport": 251,
+    "linkerName": "BP_GameObjectLinker_C_7",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 39,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 323,
+    "relativeTransform": {
+      "location": [
+        -55,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -130,
+      -1170,
+      250
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_1",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 42,
+    "childRoot": "SceneComponent",
+    "childRootExport": 333,
+    "linkComponentExport": 161,
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 324,
+    "relativeTransform": {
+      "location": [
+        72.071,
+        -415,
+        0
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      252.071,
+      -250,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_2",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 70,
+    "childRoot": "SceneComponent",
+    "childRootExport": 361,
+    "linkComponentExport": 189,
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 324,
+    "relativeTransform": {
+      "location": [
+        -427.929,
+        85,
+        0
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -247.929,
+      250,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_3",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 76,
+    "childRoot": "SceneComponent",
+    "childRootExport": 367,
+    "linkComponentExport": 195,
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 324,
+    "relativeTransform": {
+      "location": [
+        222.071,
+        -565,
+        -650
+      ],
+      "rotation": [
+        0,
+        -135,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      402.071,
+      -400,
+      -500
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_GameSpawner_C_4",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 83,
+    "childRoot": "SceneComponent",
+    "childRootExport": 374,
+    "linkComponentExport": 202,
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 324,
+    "relativeTransform": {
+      "location": [
+        -577.929,
+        235,
+        -650
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -397.929,
+      400,
+      -500
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "childName": "BP_LevelSequenceActor_C_5",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 139,
+    "childRoot": "SceneComp",
+    "childRootExport": 330,
+    "linkComponentExport": 252,
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 40,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 324,
+    "relativeTransform": {
+      "location": [
+        45,
+        55,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      225,
+      220,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_GameSpawner_C_0",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 18,
+    "childRoot": "SceneComponent",
+    "childRootExport": 251,
+    "linkComponentExport": 109,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 15,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 241,
+    "relativeTransform": {
+      "location": [
+        -375,
+        -25,
+        100
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_LevelSequenceActor_C_0",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 100,
+    "childRoot": "SceneComp",
+    "childRootExport": 248,
+    "linkComponentExport": 183,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 15,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 241,
+    "relativeTransform": {
+      "location": [
+        25,
+        -25,
+        -50
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": null
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_GameSpawner_C_6",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 54,
+    "childRoot": "SceneComponent",
+    "childRootExport": 287,
+    "linkComponentExport": 145,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 16,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 242,
+    "relativeTransform": {
+      "location": [
+        -375,
+        -25,
+        100
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -350,
+      900,
+      -150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_LevelSequenceActor_C_1",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 101,
+    "childRoot": "SceneComp",
+    "childRootExport": 249,
+    "linkComponentExport": 184,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 16,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 242,
+    "relativeTransform": {
+      "location": [
+        25,
+        -25,
+        -50
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      50,
+      900,
+      -300
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_GameSpawner_C_22",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 43,
+    "childRoot": "SceneComponent",
+    "childRootExport": 276,
+    "linkComponentExport": 134,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 17,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 243,
+    "relativeTransform": {
+      "location": [
+        70,
+        185,
+        -65
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -100,
+      150,
+      -665
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_GameSpawner_C_39",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 44,
+    "childRoot": "SceneComponent",
+    "childRootExport": 277,
+    "linkComponentExport": 135,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 17,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 243,
+    "relativeTransform": {
+      "location": [
+        270,
+        -115,
+        -65
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      100,
+      -150,
+      -665
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_GameSpawner_C_40",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 45,
+    "childRoot": "SceneComponent",
+    "childRootExport": 278,
+    "linkComponentExport": 136,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 17,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 243,
+    "relativeTransform": {
+      "location": [
+        -80,
+        170,
+        -250
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -250,
+      135,
+      -850
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_GameSpawner_C_41",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 46,
+    "childRoot": "SceneComponent",
+    "childRootExport": 279,
+    "linkComponentExport": 137,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 17,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 243,
+    "relativeTransform": {
+      "location": [
+        420,
+        -95,
+        -250
+      ],
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      250,
+      -130,
+      -850
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "childName": "BP_LevelSequenceActor_C_3",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 102,
+    "childRoot": "SceneComp",
+    "childRootExport": 250,
+    "linkComponentExport": 185,
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 17,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 243,
+    "relativeTransform": {
+      "location": [
+        -35,
+        -20,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -205,
+      -55,
+      -600
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_A",
+    "sourceSha256": "A8567C127A5E25AFBC61392F9366EC91BA9E4E0F4F1E7C12A6F3CE51CB6A28A2",
+    "childName": "BP_GameSpawner_C_7",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 38,
+    "childRoot": "SceneComponent",
+    "childRootExport": 244,
+    "linkComponentExport": 110,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 6,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 211,
+    "relativeTransform": {
+      "location": [
+        -30,
+        -15,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -460,
+      -265,
+      200
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_A",
+    "sourceSha256": "A8567C127A5E25AFBC61392F9366EC91BA9E4E0F4F1E7C12A6F3CE51CB6A28A2",
+    "childName": "BP_LevelSequenceActor_C_0",
+    "childClass": "BP_LevelSequenceActor_C",
+    "childExport": 76,
+    "childRoot": "SceneComp",
+    "childRootExport": 212,
+    "linkComponentExport": 116,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 6,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 211,
+    "relativeTransform": {
+      "location": [
+        0,
+        105,
+        70
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -430,
+      -145,
+      270
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "sourceSha256": "76B4E48F2480ACCF9A5540F79E2523F961AF7081868D717B2AED04D9268C238C",
+    "childName": "BP_GameSpawner_C_1",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 28,
+    "childRoot": "SceneComponent",
+    "childRootExport": 334,
+    "linkComponentExport": 151,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 14,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 317,
+    "relativeTransform": {
+      "location": [
+        -105,
+        -759,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.93,
+        0.91,
+        0.94
+      ]
+    },
+    "roomLocalLocation": [
+      1324,
+      669,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "sourceSha256": "76B4E48F2480ACCF9A5540F79E2523F961AF7081868D717B2AED04D9268C238C",
+    "childName": "BP_GameSpawner_C_101",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 30,
+    "childRoot": "SceneComponent",
+    "childRootExport": 336,
+    "linkComponentExport": 153,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 14,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 317,
+    "relativeTransform": {
+      "location": [
+        40,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      1469,
+      1428,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "sourceSha256": "76B4E48F2480ACCF9A5540F79E2523F961AF7081868D717B2AED04D9268C238C",
+    "childName": "BP_GameSpawner_C_102",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 31,
+    "childRoot": "SceneComponent",
+    "childRootExport": 337,
+    "linkComponentExport": 154,
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 14,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 317,
+    "relativeTransform": {
+      "location": [
+        19,
+        -827,
+        80
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      1448,
+      601,
+      80
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "sourceSha256": "76B4E48F2480ACCF9A5540F79E2523F961AF7081868D717B2AED04D9268C238C",
+    "childName": "BP_GameSpawner_C_104",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 33,
+    "childRoot": "SceneComponent",
+    "childRootExport": 339,
+    "linkComponentExport": 156,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 15,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 318,
+    "relativeTransform": {
+      "location": [
+        65,
+        -695,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      1461,
+      -1434,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "sourceSha256": "76B4E48F2480ACCF9A5540F79E2523F961AF7081868D717B2AED04D9268C238C",
+    "childName": "BP_GameSpawner_C_105",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 34,
+    "childRoot": "SceneComponent",
+    "childRootExport": 340,
+    "linkComponentExport": 157,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 15,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 318,
+    "relativeTransform": {
+      "location": [
+        51,
+        138,
+        80
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      1447,
+      -601,
+      80
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "sourceSha256": "76B4E48F2480ACCF9A5540F79E2523F961AF7081868D717B2AED04D9268C238C",
+    "childName": "BP_GameSpawner_C_2",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 61,
+    "childRoot": "SceneComponent",
+    "childRootExport": 367,
+    "linkComponentExport": 184,
+    "linkerName": "BP_GameObjectLinker_C_4",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 15,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 318,
+    "relativeTransform": {
+      "location": [
+        -71,
+        63,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.88,
+        0.91,
+        0.92
+      ]
+    },
+    "roomLocalLocation": [
+      1325,
+      -676,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_A",
+    "sourceSha256": "95117D9224B41E8AD067EBD92F44CCC1D2EA6B0621FCE407A2DD89A2DCE4587D",
+    "childName": "BP_GameSpawner_C_78",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 90,
+    "childRoot": "SceneComponent",
+    "childRootExport": 375,
+    "linkComponentExport": 210,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 11,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 287,
+    "relativeTransform": {
+      "location": [
+        -145,
+        -287,
+        50
+      ],
+      "rotation": [
+        -6.567,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      737,
+      637,
+      50
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_A",
+    "sourceSha256": "95117D9224B41E8AD067EBD92F44CCC1D2EA6B0621FCE407A2DD89A2DCE4587D",
+    "childName": "BP_GameSpawner_C_79",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 91,
+    "childRoot": "SceneComponent",
+    "childRootExport": 376,
+    "linkComponentExport": 211,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 11,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 287,
+    "relativeTransform": {
+      "location": [
+        32,
+        132,
+        115
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      914,
+      1056,
+      115
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_A",
+    "sourceSha256": "95117D9224B41E8AD067EBD92F44CCC1D2EA6B0621FCE407A2DD89A2DCE4587D",
+    "childName": "BP_GameSpawner_C_80",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 93,
+    "childRoot": "SceneComponent",
+    "childRootExport": 378,
+    "linkComponentExport": 213,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 11,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 287,
+    "relativeTransform": {
+      "location": [
+        -70,
+        64,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      812,
+      988,
+      1
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_A",
+    "sourceSha256": "95117D9224B41E8AD067EBD92F44CCC1D2EA6B0621FCE407A2DD89A2DCE4587D",
+    "childName": "BP_Bookshelf_A_A01_C_0",
+    "childClass": "BP_Bookshelf_B_A01_C",
+    "childExport": 8,
+    "childRoot": "RootScene",
+    "childRootExport": 285,
+    "linkComponentExport": 132,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 12,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 288,
+    "relativeTransform": {
+      "location": [
+        -56,
+        34,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      168,
+      1382,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoRooms",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_A",
+    "sourceSha256": "95117D9224B41E8AD067EBD92F44CCC1D2EA6B0621FCE407A2DD89A2DCE4587D",
+    "childName": "BP_GameSpawner_C_81",
+    "childClass": "BP_GameSpawner_C",
+    "childExport": 94,
+    "childRoot": "SceneComponent",
+    "childRootExport": 379,
+    "linkComponentExport": 214,
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 12,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 288,
+    "relativeTransform": {
+      "location": [
+        11,
+        154,
+        150
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      235,
+      1502,
+      150
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Skull",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_HR_D",
+    "sourceSha256": "A375F8A99ACF806F457576D8ACCA5C971D018E095496395A348CA834E7BC2183",
+    "childName": "BP_FloorLever_C_0",
+    "childClass": "BP_FloorLever_C",
+    "childExport": 71,
+    "childRoot": "RootScene",
+    "childRootExport": 428,
+    "linkComponentExport": 198,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 95,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 452,
+    "relativeTransform": {
+      "location": [
+        170,
+        -160,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      190,
+      -90,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Skull",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_HR_D",
+    "sourceSha256": "A375F8A99ACF806F457576D8ACCA5C971D018E095496395A348CA834E7BC2183",
+    "childName": "BP_FloorLever_C_1",
+    "childClass": "BP_FloorLever_C",
+    "childExport": 72,
+    "childRoot": "RootScene",
+    "childRootExport": 429,
+    "linkComponentExport": 199,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 95,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 452,
+    "relativeTransform": {
+      "location": [
+        -168,
+        2,
+        0
+      ],
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      -148,
+      72,
+      0
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Skull",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_HR_D",
+    "layer": "D",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_HR_D",
+    "sourceSha256": "A375F8A99ACF806F457576D8ACCA5C971D018E095496395A348CA834E7BC2183",
+    "childName": "BP_Portcullis_C_0",
+    "childClass": "BP_Portcullis_C",
+    "childExport": 142,
+    "childRoot": "RootScene",
+    "childRootExport": 453,
+    "linkComponentExport": 228,
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "linkerClass": "BP_GameObjectLinker_C",
+    "linkerExport": 95,
+    "linkerRoot": "DefaultSceneRoot",
+    "linkerRootExport": 452,
+    "relativeTransform": {
+      "location": [
+        -20,
+        -80,
+        30
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "roomLocalLocation": [
+      0,
+      -10,
+      30
+    ]
+  }
+]

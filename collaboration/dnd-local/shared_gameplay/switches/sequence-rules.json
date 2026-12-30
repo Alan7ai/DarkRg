@@ -1,0 +1,4957 @@
+[
+  {
+    "roomId": "Id_DungeonModule_Ruins_Armory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_A",
+    "sourceSha256": "12C6E4DBDC16F79A9368F0E0C371C4C4C61CE80B488C5B5C93D035FBB6BBA454",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_3",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_0",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_01_LevelSequence_HiddenStair",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_01_LevelSequence_HiddenStair.Ruins_Armory_01_LevelSequence_HiddenStair",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "StaticMeshActor_174",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_A",
+        "guid": [
+          "3e9a72bb",
+          "457bd204",
+          "2ed92b98",
+          "a47695f2"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 445,
+            "name": "StaticMeshActor_174",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_3",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_LevelSequence_HiddenDoor",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_LevelSequence_HiddenDoor.Ruins_Bath_LevelSequence_HiddenDoor",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "0d8cef67",
+          "4d4f49ac",
+          "fe94db94",
+          "e023a7eb"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 354,
+            "name": "Blockout_Box_C_1",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_S",
+        "guid": [
+          "977fd66b",
+          "4c7807e1",
+          "9d338698",
+          "4955d2e8"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 62,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -730.743,
+              27.934,
+              -226.006
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_4",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_LevelSequence_HiddenDoor",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_LevelSequence_HiddenDoor.Ruins_Bath_LevelSequence_HiddenDoor",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "0d8cef67",
+          "4d4f49ac",
+          "fe94db94",
+          "e023a7eb"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 354,
+            "name": "Blockout_Box_C_1",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_S",
+        "guid": [
+          "977fd66b",
+          "4c7807e1",
+          "9d338698",
+          "4955d2e8"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 62,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -730.743,
+              27.934,
+              -226.006
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Bath",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+    "sourceSha256": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "sourceActor": "BP_GameSpawner_C_5",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_2",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_LevelSequence_HiddenStair",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_LevelSequence_HiddenStair.Ruins_Bath_LevelSequence_HiddenStair",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_9",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "075ff2b9",
+          "497458bb",
+          "3d7dcdad",
+          "b73c8306"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 362,
+            "name": "Blockout_Box_C_9",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_3",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "16cd299d",
+          "476be27d",
+          "e70c0394",
+          "bdf169f2"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 356,
+            "name": "Blockout_Box_C_3",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_5",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "46c1dcc5",
+          "4c834540",
+          "0ed632ae",
+          "614c7639"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 358,
+            "name": "Blockout_Box_C_5",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_4",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "6e21b35a",
+          "47a1b117",
+          "86816db0",
+          "47c3d2e8"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 357,
+            "name": "Blockout_Box_C_4",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "8d26f909",
+          "417d5f07",
+          "26649fa0",
+          "37a264be"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 355,
+            "name": "Blockout_Box_C_2",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_7",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "aa4cf146",
+          "4c4c67dc",
+          "ada723a5",
+          "a6faed13"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 360,
+            "name": "Blockout_Box_C_7",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_8",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "cb62908a",
+          "4b178974",
+          "b7da6c8a",
+          "54a22c68"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 361,
+            "name": "Blockout_Box_C_8",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_6",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+        "guid": [
+          "edbf2b83",
+          "4dadd3f7",
+          "07b594a2",
+          "48b3b537"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 359,
+            "name": "Blockout_Box_C_6",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Refectory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+    "sourceSha256": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "sourceActor": "BP_GameSpawner_C_1",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refevtory_Floor",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refevtory_Floor.Ruins_Refevtory_Floor",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_27",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+        "guid": [
+          "6e2a2c7e",
+          "474d4a0c",
+          "f3a08287",
+          "c408774f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 12,
+            "name": "Blockout_Box_C_27",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              350,
+              -150,
+              -450
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+        "guid": [
+          "e4fb562a",
+          "49cfe2d9",
+          "da5c2f8a",
+          "ef07f902"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 117,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": [
+              501.658,
+              0.37,
+              -29.226
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_S",
+        "guid": [
+          "e81c77b4",
+          "40a459fb",
+          "5015938f",
+          "94ded684"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 118,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              489.861,
+              -19.067,
+              -5.774
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Refectory",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+    "sourceSha256": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "sourceActor": "BP_GameSpawner_C_20",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refevtory_Floor",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refevtory_Floor.Ruins_Refevtory_Floor",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_27",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+        "guid": [
+          "6e2a2c7e",
+          "474d4a0c",
+          "f3a08287",
+          "c408774f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 12,
+            "name": "Blockout_Box_C_27",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              350,
+              -150,
+              -450
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+        "guid": [
+          "e4fb562a",
+          "49cfe2d9",
+          "da5c2f8a",
+          "ef07f902"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 117,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": [
+              501.658,
+              0.37,
+              -29.226
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_S",
+        "guid": [
+          "e81c77b4",
+          "40a459fb",
+          "5015938f",
+          "94ded684"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 118,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              489.861,
+              -19.067,
+              -5.774
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Square_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+    "sourceSha256": "605D4DEE261D27532C26DAA96D9F138802B22DA43DE902DE258991C157EB8FEC",
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "sourceActor": "BP_Roaster01On_C_6",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_DownStone02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_DownStone02.Ruins_Square_01_DownStone02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "StaticMeshActor_1017",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+        "guid": [
+          "74e0812f",
+          "4308bd74",
+          "b84da1a2",
+          "d8170702"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 457,
+            "name": "StaticMeshActor_1017",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_3",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_S",
+        "guid": [
+          "d8f30001",
+          "4fe7f59d",
+          "36b83cb9",
+          "7cabdb8d"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 40,
+            "name": "BP_DCAkPortalSync_C_3",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -38.21,
+              -403.542,
+              -99.72
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+        "guid": [
+          "e060c7a9",
+          "4e17b517",
+          "f14b0bae",
+          "46381ee5"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 87,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": [
+              16,
+              -434,
+              -327
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Square_01",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+    "sourceSha256": "605D4DEE261D27532C26DAA96D9F138802B22DA43DE902DE258991C157EB8FEC",
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "sourceActor": "BP_Roaster01On_C_24",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_DownStone01",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_DownStone01.Ruins_Square_01_DownStone01",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_S",
+        "guid": [
+          "49d1efc3",
+          "4e4c8da6",
+          "60664a9d",
+          "bcee00a6"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 39,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -38.21,
+              421.857,
+              -99.72
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_1016",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+        "guid": [
+          "775863c0",
+          "429fe515",
+          "583109ba",
+          "37ca5b96"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 456,
+            "name": "StaticMeshActor_1016",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+        "guid": [
+          "f1da8bde",
+          "4bf63acd",
+          "e1f3d5bf",
+          "48836b87"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 88,
+            "name": "BP_LevelSequenceSoundActor_C_2",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": [
+              2,
+              365,
+              -342
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_22",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02.LevelSequence_Stables_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "ae2b1bd8",
+          "4bc713b3",
+          "30d9e49c",
+          "4db778b7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 67,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              988.477,
+              389.718,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "c7359910",
+          "41d8546f",
+          "99ab598d",
+          "1f1fb3ae"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 68,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -1350.777,
+              -411.818,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_694",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "e312d491",
+          "47337aca",
+          "268bd18b",
+          "74063f64"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1005,
+            "name": "StaticMeshActor_694",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_693",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "f3f4f73f",
+          "45960af0",
+          "d2f23daf",
+          "ccaf3f65"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1004,
+            "name": "StaticMeshActor_693",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_28",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02.LevelSequence_Stables_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "ae2b1bd8",
+          "4bc713b3",
+          "30d9e49c",
+          "4db778b7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 67,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              988.477,
+              389.718,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "c7359910",
+          "41d8546f",
+          "99ab598d",
+          "1f1fb3ae"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 68,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -1350.777,
+              -411.818,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_694",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "e312d491",
+          "47337aca",
+          "268bd18b",
+          "74063f64"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1005,
+            "name": "StaticMeshActor_694",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_693",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "f3f4f73f",
+          "45960af0",
+          "d2f23daf",
+          "ccaf3f65"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1004,
+            "name": "StaticMeshActor_693",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Batroost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+    "sourceSha256": "FD8E4212D1EA7AF126EF1D74C2B50626FBBF69B17EE6F7FFAD5D3524551F1AC7",
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "sourceActor": "BP_GameSpawner_C_3",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever_OnlyActivate",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever_OnlyActivate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": null,
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_ConceptTest_Sequence",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_ConceptTest_Sequence.Inferno_ConceptTest_Sequence",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_170",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+        "guid": [
+          "c37ddda3",
+          "47bda8ed",
+          "90164784",
+          "eddb2b6b"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1,
+            "name": "Blockout_Box_C_170",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              410,
+              -750,
+              0
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_S",
+        "guid": [
+          "ea29efef",
+          "42f560c8",
+          "0f411cb8",
+          "624d6dad"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 81,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              392.469,
+              -614.204,
+              113.028
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Batroost",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+    "sourceSha256": "FD8E4212D1EA7AF126EF1D74C2B50626FBBF69B17EE6F7FFAD5D3524551F1AC7",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_7",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever_OnlyActivate",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever_OnlyActivate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": null,
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_ConceptTest_Sequence1",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_ConceptTest_Sequence1.Inferno_ConceptTest_Sequence1",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_S",
+        "guid": [
+          "29f145b1",
+          "4e49149e",
+          "46afa4ab",
+          "c09af747"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 80,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -405.003,
+              567.893,
+              113.028
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_168",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+        "guid": [
+          "c2f1c06c",
+          "47655170",
+          "c6aa26b5",
+          "63dace5b"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 0,
+            "name": "Blockout_Box_C_168",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_0",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever_OnlyActivate",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever_OnlyActivate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": null,
+    "targetActor": "BP_LevelSequenceActor_C_2",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence4",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence4.Inferno_ConceptTest_Sequence4",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_4",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "65a7a000",
+          "451f249f",
+          "c93a5cbe",
+          "0ba237b4"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 16,
+            "name": "Blockout_Box_C_4",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              100,
+              -375,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_5",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "a693508f",
+          "41b54245",
+          "1d85fda5",
+          "738e3785"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 19,
+            "name": "Blockout_Box_C_5",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -375,
+              -105,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_3",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "dfc8ca5d",
+          "435e4e9c",
+          "c86e849f",
+          "31772a45"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 110,
+            "name": "BP_DCAkPortalSync_C_3",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              0,
+              40.476,
+              389.807
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_5",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever_OnlyActivate",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever_OnlyActivate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": null,
+    "targetActor": "BP_LevelSequenceActor_C_2",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence4",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence4.Inferno_ConceptTest_Sequence4",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_4",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "65a7a000",
+          "451f249f",
+          "c93a5cbe",
+          "0ba237b4"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 16,
+            "name": "Blockout_Box_C_4",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              100,
+              -375,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_5",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "a693508f",
+          "41b54245",
+          "1d85fda5",
+          "738e3785"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 19,
+            "name": "Blockout_Box_C_5",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -375,
+              -105,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_3",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "dfc8ca5d",
+          "435e4e9c",
+          "c86e849f",
+          "31772a45"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 110,
+            "name": "BP_DCAkPortalSync_C_3",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              0,
+              40.476,
+              389.807
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_0",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever_OnlyActivate",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever_OnlyActivate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": null,
+    "targetActor": "BP_LevelSequenceActor_C_6",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence3",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence3.Inferno_ConceptTest_Sequence3",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "316fb906",
+          "4e19c421",
+          "0c7625bc",
+          "12d9695a"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 14,
+            "name": "Blockout_Box_C_1",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -100,
+              375,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_3",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "75a1f7f8",
+          "409ca8e3",
+          "435e5287",
+          "292ae1c1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 15,
+            "name": "Blockout_Box_C_3",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              375,
+              100,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "96160711",
+          "48cc4c0b",
+          "9c31bdb2",
+          "362a8903"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 107,
+            "name": "BP_DCAkPortalSync_C_0",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              0,
+              0,
+              389.807
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_5",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever_OnlyActivate",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever_OnlyActivate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": null,
+    "targetActor": "BP_LevelSequenceActor_C_6",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence3",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence3.Inferno_ConceptTest_Sequence3",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "316fb906",
+          "4e19c421",
+          "0c7625bc",
+          "12d9695a"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 14,
+            "name": "Blockout_Box_C_1",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -100,
+              375,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_3",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "75a1f7f8",
+          "409ca8e3",
+          "435e5287",
+          "292ae1c1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 15,
+            "name": "Blockout_Box_C_3",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              375,
+              100,
+              150
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "96160711",
+          "48cc4c0b",
+          "9c31bdb2",
+          "362a8903"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 107,
+            "name": "BP_DCAkPortalSync_C_0",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              0,
+              0,
+              389.807
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_5",
+    "sourceActor": "BP_GameSpawner_C_7",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence.Inferno_ConceptTest_Sequence",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "3acf16b3",
+          "4b8e8f6a",
+          "cfedf083",
+          "102c2724"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 109,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              49.117,
+              1132.563,
+              404.127
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_41",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "d9797069",
+          "43b249a1",
+          "8770009d",
+          "e39737fd"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 17,
+            "name": "Blockout_Box_C_41",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -50,
+              1010,
+              325
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_5",
+    "sourceActor": "BP_GameSpawner_C_90",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence.Inferno_ConceptTest_Sequence",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "3acf16b3",
+          "4b8e8f6a",
+          "cfedf083",
+          "102c2724"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 109,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              49.117,
+              1132.563,
+              404.127
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_41",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "d9797069",
+          "43b249a1",
+          "8770009d",
+          "e39737fd"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 17,
+            "name": "Blockout_Box_C_41",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -50,
+              1010,
+              325
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_7",
+    "sourceActor": "BP_GameSpawner_C_81",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence1",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence1.Inferno_ConceptTest_Sequence1",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_46",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "c443f6a5",
+          "4b387e63",
+          "505f2eb4",
+          "19aac38f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 18,
+            "name": "Blockout_Box_C_46",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              50,
+              -1010,
+              325
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "fc6796ef",
+          "4bcfb1da",
+          "e794ce89",
+          "1f24e3cd"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 108,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -84.307,
+              -1090.115,
+              404.127
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_7",
+    "sourceActor": "BP_GameSpawner_C_9",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence1",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence1.Inferno_ConceptTest_Sequence1",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_46",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "c443f6a5",
+          "4b387e63",
+          "505f2eb4",
+          "19aac38f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 18,
+            "name": "Blockout_Box_C_46",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              50,
+              -1010,
+              325
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "fc6796ef",
+          "4bcfb1da",
+          "e794ce89",
+          "1f24e3cd"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 108,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -84.307,
+              -1090.115,
+              404.127
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "sourceActor": "BP_GameSpawner_C_1",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_5",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2.Inferno_ConceptTest_Sequence2",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "491b5858",
+          "4298b748",
+          "0588e2ac",
+          "7fd9c349"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 141,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_60",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "bc06d1d3",
+          "4dff219b",
+          "c497af98",
+          "8d476fe1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 20,
+            "name": "Blockout_Box_C_60",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              150,
+              150,
+              -555
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_4",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "c92dacf4",
+          "4ffd8384",
+          "6942a4bf",
+          "47223a38"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 111,
+            "name": "BP_DCAkPortalSync_C_4",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -84.307,
+              -41.543,
+              239.155
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "sourceActor": "BP_GameSpawner_C_2",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_5",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2.Inferno_ConceptTest_Sequence2",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "491b5858",
+          "4298b748",
+          "0588e2ac",
+          "7fd9c349"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 141,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_60",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "bc06d1d3",
+          "4dff219b",
+          "c497af98",
+          "8d476fe1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 20,
+            "name": "Blockout_Box_C_60",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              150,
+              150,
+              -555
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_4",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "c92dacf4",
+          "4ffd8384",
+          "6942a4bf",
+          "47223a38"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 111,
+            "name": "BP_DCAkPortalSync_C_4",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -84.307,
+              -41.543,
+              239.155
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "sourceActor": "BP_GameSpawner_C_3",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_5",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2.Inferno_ConceptTest_Sequence2",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "491b5858",
+          "4298b748",
+          "0588e2ac",
+          "7fd9c349"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 141,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_60",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "bc06d1d3",
+          "4dff219b",
+          "c497af98",
+          "8d476fe1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 20,
+            "name": "Blockout_Box_C_60",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              150,
+              150,
+              -555
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_4",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "c92dacf4",
+          "4ffd8384",
+          "6942a4bf",
+          "47223a38"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 111,
+            "name": "BP_DCAkPortalSync_C_4",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -84.307,
+              -41.543,
+              239.155
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Doomcage",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+    "sourceSha256": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+    "linkerName": "BP_GameObjectLinker_C_8",
+    "sourceActor": "BP_GameSpawner_C_4",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_5",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_ConceptTest_Sequence2.Inferno_ConceptTest_Sequence2",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "491b5858",
+          "4298b748",
+          "0588e2ac",
+          "7fd9c349"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 141,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_60",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+        "guid": [
+          "bc06d1d3",
+          "4dff219b",
+          "c497af98",
+          "8d476fe1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 20,
+            "name": "Blockout_Box_C_60",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              150,
+              150,
+              -555
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_4",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S",
+        "guid": [
+          "c92dacf4",
+          "4ffd8384",
+          "6942a4bf",
+          "47223a38"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 111,
+            "name": "BP_DCAkPortalSync_C_4",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -84.307,
+              -41.543,
+              239.155
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "sourceActor": "BP_GameSpawner_C_0",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_0",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_02.Inferno_Drain_Sequence_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_LevelSequenceSoundActor_C_0",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_S",
+        "guid": [
+          "0e063cb4",
+          "416f6b8b",
+          "b31676b0",
+          "b3cd37af"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 93,
+            "name": "BP_LevelSequenceSoundActor_C_0",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "S",
+            "location": [
+              15.511,
+              -526.055,
+              -357.687
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_101",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "e878bb21",
+          "4d15d987",
+          "a6b5fe83",
+          "2b4d6308"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 6,
+            "name": "Blockout_Box_C_101",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_6",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_01",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_01.Inferno_Drain_Sequence_01",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_99",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "a0590aa7",
+          "41393307",
+          "d4d17a8d",
+          "ff9ea875"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 10,
+            "name": "Blockout_Box_C_99",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              100,
+              800,
+              -340
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_S",
+        "guid": [
+          "dacd892b",
+          "4e31768e",
+          "f6c3d598",
+          "76ebf1b1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 94,
+            "name": "BP_LevelSequenceSoundActor_C_1",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "S",
+            "location": [
+              15.511,
+              543.175,
+              -357.687
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "sourceActor": "BP_GameSpawner_C_22",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03.Inferno_Drain_Sequence_03",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_8",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "24a6eac0",
+          "4db08e91",
+          "74756c9e",
+          "e60bed25"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_8",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -800
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_74",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "3ed273f2",
+          "4f81c698",
+          "a641519d",
+          "ad7b2af7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 884,
+            "name": "StaticMeshActor_74",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_7",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "510fcebd",
+          "47df502b",
+          "66977bb5",
+          "8e755483"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_7",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -850
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_11",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "ab187e24",
+          "45eb42a6",
+          "db69999b",
+          "62df808f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 7,
+            "name": "Blockout_Box_C_11",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              140,
+              465,
+              -900
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_54",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "f0289cf7",
+          "45747c11",
+          "68d6e6b0",
+          "56cfd4cb"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 814,
+            "name": "StaticMeshActor_54",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_S",
+        "guid": [
+          "fecdadf7",
+          "4d9a2c72",
+          "0a813c93",
+          "e2fc22b5"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 95,
+            "name": "BP_LevelSequenceSoundActor_C_2",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "S",
+            "location": [
+              1.858,
+              6.533,
+              -702.137
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "sourceActor": "BP_GameSpawner_C_39",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_WallLever",
+    "propsClass": "BP_WallLever_C",
+    "propsId": "Id_Props_WallLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03.Inferno_Drain_Sequence_03",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_8",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "24a6eac0",
+          "4db08e91",
+          "74756c9e",
+          "e60bed25"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_8",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -800
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_74",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "3ed273f2",
+          "4f81c698",
+          "a641519d",
+          "ad7b2af7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 884,
+            "name": "StaticMeshActor_74",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_7",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "510fcebd",
+          "47df502b",
+          "66977bb5",
+          "8e755483"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_7",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -850
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_11",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "ab187e24",
+          "45eb42a6",
+          "db69999b",
+          "62df808f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 7,
+            "name": "Blockout_Box_C_11",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              140,
+              465,
+              -900
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_54",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "f0289cf7",
+          "45747c11",
+          "68d6e6b0",
+          "56cfd4cb"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 814,
+            "name": "StaticMeshActor_54",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_S",
+        "guid": [
+          "fecdadf7",
+          "4d9a2c72",
+          "0a813c93",
+          "e2fc22b5"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 95,
+            "name": "BP_LevelSequenceSoundActor_C_2",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "S",
+            "location": [
+              1.858,
+              6.533,
+              -702.137
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "sourceActor": "BP_GameSpawner_C_40",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03.Inferno_Drain_Sequence_03",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_8",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "24a6eac0",
+          "4db08e91",
+          "74756c9e",
+          "e60bed25"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_8",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -800
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_74",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "3ed273f2",
+          "4f81c698",
+          "a641519d",
+          "ad7b2af7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 884,
+            "name": "StaticMeshActor_74",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_7",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "510fcebd",
+          "47df502b",
+          "66977bb5",
+          "8e755483"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_7",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -850
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_11",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "ab187e24",
+          "45eb42a6",
+          "db69999b",
+          "62df808f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 7,
+            "name": "Blockout_Box_C_11",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              140,
+              465,
+              -900
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_54",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "f0289cf7",
+          "45747c11",
+          "68d6e6b0",
+          "56cfd4cb"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 814,
+            "name": "StaticMeshActor_54",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_S",
+        "guid": [
+          "fecdadf7",
+          "4d9a2c72",
+          "0a813c93",
+          "e2fc22b5"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 95,
+            "name": "BP_LevelSequenceSoundActor_C_2",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "S",
+            "location": [
+              1.858,
+              6.533,
+              -702.137
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Drain",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+    "sourceSha256": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+    "linkerName": "BP_GameObjectLinker_C_3",
+    "sourceActor": "BP_GameSpawner_C_41",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_3",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_Sequence_03.Inferno_Drain_Sequence_03",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_8",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "24a6eac0",
+          "4db08e91",
+          "74756c9e",
+          "e60bed25"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_8",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -800
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_74",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "3ed273f2",
+          "4f81c698",
+          "a641519d",
+          "ad7b2af7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 884,
+            "name": "StaticMeshActor_74",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_7",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "510fcebd",
+          "47df502b",
+          "66977bb5",
+          "8e755483"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_7",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              550,
+              150,
+              -850
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_11",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "ab187e24",
+          "45eb42a6",
+          "db69999b",
+          "62df808f"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 7,
+            "name": "Blockout_Box_C_11",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              140,
+              465,
+              -900
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_54",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+        "guid": [
+          "f0289cf7",
+          "45747c11",
+          "68d6e6b0",
+          "56cfd4cb"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 814,
+            "name": "StaticMeshActor_54",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "BP_LevelSequenceSoundActor_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_S",
+        "guid": [
+          "fecdadf7",
+          "4d9a2c72",
+          "0a813c93",
+          "e2fc22b5"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 95,
+            "name": "BP_LevelSequenceSoundActor_C_2",
+            "cls": "BP_LevelSequenceSoundActor_C",
+            "layer": "S",
+            "location": [
+              1.858,
+              6.533,
+              -702.137
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_InfernoGate",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_A",
+    "sourceSha256": "A8567C127A5E25AFBC61392F9366EC91BA9E4E0F4F1E7C12A6F3CE51CB6A28A2",
+    "linkerName": "BP_GameObjectLinker_C_0",
+    "sourceActor": "BP_GameSpawner_C_7",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_FloorLever_OnlyActivate",
+    "propsClass": "BP_FloorLever_C",
+    "propsId": "Id_Props_FloorLever_OnlyActivate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": null,
+    "targetActor": "BP_LevelSequenceActor_C_0",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_SecretPlate",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_SecretPlate.InfernoGate_SecretPlate",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      }
+    ],
+    "mode": "once",
+    "bindings": [
+      {
+        "name": "StaticMeshActor_223",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_A",
+        "guid": [
+          "9925caa4",
+          "4709f23e",
+          "dbc17eaf",
+          "54b83d6d"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 421,
+            "name": "StaticMeshActor_223",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_396",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_A",
+        "guid": [
+          "c5a193ee",
+          "4fca6c9c",
+          "e7124da7",
+          "6eadc565"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 612,
+            "name": "StaticMeshActor_396",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "roomId": "Id_DungeonModule_Bloodyfalls",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+    "sourceSha256": "52DFACA71A16FD51C82DFB35876F20C89BC9116282E434E54DBE70D307C5C522",
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "sourceActor": "BP_GameSpawner_C_0",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_StatueLever",
+    "propsClass": "BP_StatueLever_C",
+    "propsId": "Id_Props_StatueLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_0",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence.Inferno_Bloodyfalls_Sequence",
+    "mode": "reversible",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_100",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "27a3a9ab",
+          "4c05e7dd",
+          "70fe9aa6",
+          "365890c0"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_100",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -650,
+              -770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_98",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "41421a10",
+          "4b3af512",
+          "3e91559a",
+          "c21124e7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 12,
+            "name": "Blockout_Box_C_98",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              520,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_102",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "90e537e0",
+          "475a19a7",
+          "db10d6b4",
+          "f2737ae1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 10,
+            "name": "Blockout_Box_C_102",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -25,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_101",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "ad3d1708",
+          "4bb33687",
+          "8917aa99",
+          "6f83810d"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_101",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -530,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_99",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "d42e5481",
+          "410f5ba9",
+          "e174cab2",
+          "70c0f938"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 13,
+            "name": "Blockout_Box_C_99",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              25,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_73",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "fe9eeb55",
+          "4000103b",
+          "1ab7de8a",
+          "63f25dbf"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 11,
+            "name": "Blockout_Box_C_73",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              650,
+              770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_1",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 363,
+      "parentRootIndex": 363,
+      "parentParentIndex": 362,
+      "linkerRootIndex": 362
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Bloodyfalls",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+    "sourceSha256": "52DFACA71A16FD51C82DFB35876F20C89BC9116282E434E54DBE70D307C5C522",
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "sourceActor": "BP_GameSpawner_C_10",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_StatueLever",
+    "propsClass": "BP_StatueLever_C",
+    "propsId": "Id_Props_StatueLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_0",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence.Inferno_Bloodyfalls_Sequence",
+    "mode": "reversible",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_100",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "27a3a9ab",
+          "4c05e7dd",
+          "70fe9aa6",
+          "365890c0"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_100",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -650,
+              -770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_98",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "41421a10",
+          "4b3af512",
+          "3e91559a",
+          "c21124e7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 12,
+            "name": "Blockout_Box_C_98",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              520,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_102",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "90e537e0",
+          "475a19a7",
+          "db10d6b4",
+          "f2737ae1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 10,
+            "name": "Blockout_Box_C_102",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -25,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_101",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "ad3d1708",
+          "4bb33687",
+          "8917aa99",
+          "6f83810d"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_101",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -530,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_99",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "d42e5481",
+          "410f5ba9",
+          "e174cab2",
+          "70c0f938"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 13,
+            "name": "Blockout_Box_C_99",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              25,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_73",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "fe9eeb55",
+          "4000103b",
+          "1ab7de8a",
+          "63f25dbf"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 11,
+            "name": "Blockout_Box_C_73",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              650,
+              770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_1",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 363,
+      "parentRootIndex": 363,
+      "parentParentIndex": 362,
+      "linkerRootIndex": 362
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Bloodyfalls",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+    "sourceSha256": "52DFACA71A16FD51C82DFB35876F20C89BC9116282E434E54DBE70D307C5C522",
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "sourceActor": "BP_GameSpawner_C_8",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_StatueLever",
+    "propsClass": "BP_StatueLever_C",
+    "propsId": "Id_Props_StatueLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_0",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence.Inferno_Bloodyfalls_Sequence",
+    "mode": "reversible",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_100",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "27a3a9ab",
+          "4c05e7dd",
+          "70fe9aa6",
+          "365890c0"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_100",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -650,
+              -770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_98",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "41421a10",
+          "4b3af512",
+          "3e91559a",
+          "c21124e7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 12,
+            "name": "Blockout_Box_C_98",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              520,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_102",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "90e537e0",
+          "475a19a7",
+          "db10d6b4",
+          "f2737ae1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 10,
+            "name": "Blockout_Box_C_102",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -25,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_101",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "ad3d1708",
+          "4bb33687",
+          "8917aa99",
+          "6f83810d"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_101",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -530,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_99",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "d42e5481",
+          "410f5ba9",
+          "e174cab2",
+          "70c0f938"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 13,
+            "name": "Blockout_Box_C_99",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              25,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_73",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "fe9eeb55",
+          "4000103b",
+          "1ab7de8a",
+          "63f25dbf"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 11,
+            "name": "Blockout_Box_C_73",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              650,
+              770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_1",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 363,
+      "parentRootIndex": 363,
+      "parentParentIndex": 362,
+      "linkerRootIndex": 362
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Bloodyfalls",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_HR_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+    "sourceSha256": "52DFACA71A16FD51C82DFB35876F20C89BC9116282E434E54DBE70D307C5C522",
+    "linkerName": "BP_GameObjectLinker_C_2",
+    "sourceActor": "BP_GameSpawner_C_9",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_StatueLever",
+    "propsClass": "BP_StatueLever_C",
+    "propsId": "Id_Props_StatueLever",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_0",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_Sequence.Inferno_Bloodyfalls_Sequence",
+    "mode": "reversible",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "bindings": [
+      {
+        "name": "Blockout_Box_C_100",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "27a3a9ab",
+          "4c05e7dd",
+          "70fe9aa6",
+          "365890c0"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 8,
+            "name": "Blockout_Box_C_100",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -650,
+              -770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_98",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "41421a10",
+          "4b3af512",
+          "3e91559a",
+          "c21124e7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 12,
+            "name": "Blockout_Box_C_98",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              520,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_102",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "90e537e0",
+          "475a19a7",
+          "db10d6b4",
+          "f2737ae1"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 10,
+            "name": "Blockout_Box_C_102",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -25,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_101",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "ad3d1708",
+          "4bb33687",
+          "8917aa99",
+          "6f83810d"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 9,
+            "name": "Blockout_Box_C_101",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              -530,
+              -570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_99",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "d42e5481",
+          "410f5ba9",
+          "e174cab2",
+          "70c0f938"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 13,
+            "name": "Blockout_Box_C_99",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              25,
+              570,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "Blockout_Box_C_73",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+        "guid": [
+          "fe9eeb55",
+          "4000103b",
+          "1ab7de8a",
+          "63f25dbf"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 11,
+            "name": "Blockout_Box_C_73",
+            "cls": "Blockout_Box_C",
+            "layer": "A",
+            "location": [
+              650,
+              770,
+              -200
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_1",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 363,
+      "parentRootIndex": 363,
+      "parentParentIndex": 362,
+      "linkerRootIndex": 362
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_23",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_PressurePlate",
+    "propsClass": "BP_PressurePlate_C",
+    "propsId": "Id_Props_PressurePlate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02.LevelSequence_Stables_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "ae2b1bd8",
+          "4bc713b3",
+          "30d9e49c",
+          "4db778b7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 67,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              988.477,
+              389.718,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "c7359910",
+          "41d8546f",
+          "99ab598d",
+          "1f1fb3ae"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 68,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -1350.777,
+              -411.818,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_694",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "e312d491",
+          "47337aca",
+          "268bd18b",
+          "74063f64"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1005,
+            "name": "StaticMeshActor_694",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_693",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "f3f4f73f",
+          "45960af0",
+          "d2f23daf",
+          "ccaf3f65"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1004,
+            "name": "StaticMeshActor_693",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_2",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 244,
+      "parentRootIndex": 244,
+      "parentParentIndex": 242,
+      "linkerRootIndex": 242
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_24",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_PressurePlate",
+    "propsClass": "BP_PressurePlate_C",
+    "propsId": "Id_Props_PressurePlate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02.LevelSequence_Stables_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "ae2b1bd8",
+          "4bc713b3",
+          "30d9e49c",
+          "4db778b7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 67,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              988.477,
+              389.718,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "c7359910",
+          "41d8546f",
+          "99ab598d",
+          "1f1fb3ae"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 68,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -1350.777,
+              -411.818,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_694",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "e312d491",
+          "47337aca",
+          "268bd18b",
+          "74063f64"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1005,
+            "name": "StaticMeshActor_694",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_693",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "f3f4f73f",
+          "45960af0",
+          "d2f23daf",
+          "ccaf3f65"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1004,
+            "name": "StaticMeshActor_693",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_2",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 244,
+      "parentRootIndex": 244,
+      "parentParentIndex": 242,
+      "linkerRootIndex": 242
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_25",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_PressurePlate",
+    "propsClass": "BP_PressurePlate_C",
+    "propsId": "Id_Props_PressurePlate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02.LevelSequence_Stables_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "ae2b1bd8",
+          "4bc713b3",
+          "30d9e49c",
+          "4db778b7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 67,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              988.477,
+              389.718,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "c7359910",
+          "41d8546f",
+          "99ab598d",
+          "1f1fb3ae"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 68,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -1350.777,
+              -411.818,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_694",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "e312d491",
+          "47337aca",
+          "268bd18b",
+          "74063f64"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1005,
+            "name": "StaticMeshActor_694",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_693",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "f3f4f73f",
+          "45960af0",
+          "d2f23daf",
+          "ccaf3f65"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1004,
+            "name": "StaticMeshActor_693",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_2",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 244,
+      "parentRootIndex": 244,
+      "parentParentIndex": 242,
+      "linkerRootIndex": 242
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_26",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_PressurePlate",
+    "propsClass": "BP_PressurePlate_C",
+    "propsId": "Id_Props_PressurePlate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02.LevelSequence_Stables_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "ae2b1bd8",
+          "4bc713b3",
+          "30d9e49c",
+          "4db778b7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 67,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              988.477,
+              389.718,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "c7359910",
+          "41d8546f",
+          "99ab598d",
+          "1f1fb3ae"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 68,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -1350.777,
+              -411.818,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_694",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "e312d491",
+          "47337aca",
+          "268bd18b",
+          "74063f64"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1005,
+            "name": "StaticMeshActor_694",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_693",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "f3f4f73f",
+          "45960af0",
+          "d2f23daf",
+          "ccaf3f65"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1004,
+            "name": "StaticMeshActor_693",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_2",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 244,
+      "parentRootIndex": 244,
+      "parentParentIndex": 242,
+      "linkerRootIndex": 242
+    }
+  },
+  {
+    "roomId": "Id_DungeonModule_Ruins_Stables_02",
+    "roomD": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+    "layer": "A",
+    "sourcePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+    "sourceSha256": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+    "linkerName": "BP_GameObjectLinker_C_1",
+    "sourceActor": "BP_GameSpawner_C_27",
+    "sourceActorClass": "BP_GameSpawner_C",
+    "sourceRoot": "SceneComponent",
+    "spawnerId": "Id_Spawner_New_Props_PressurePlate",
+    "propsClass": "BP_PressurePlate_C",
+    "propsId": "Id_Props_PressurePlate",
+    "activateState": "State.Interactable.Activated",
+    "deactivateState": "State.Interactable.Deactivated",
+    "targetActor": "BP_LevelSequenceActor_C_1",
+    "targetActorClass": "BP_LevelSequenceActor_C",
+    "targetRoot": "SceneComp",
+    "sequencePackage": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02",
+    "sequenceAsset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/LevelSequence_Stables_02.LevelSequence_Stables_02",
+    "events": [
+      {
+        "name": "Event.ObjectLink.Activate",
+        "direction": "forward"
+      },
+      {
+        "name": "Event.ObjectLink.Deactivate",
+        "direction": "reverse"
+      }
+    ],
+    "mode": "reversible",
+    "bindings": [
+      {
+        "name": "BP_DCAkPortalSync_C_1",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "ae2b1bd8",
+          "4bc713b3",
+          "30d9e49c",
+          "4db778b7"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 67,
+            "name": "BP_DCAkPortalSync_C_1",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              988.477,
+              389.718,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "BP_DCAkPortalSync_C_2",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S",
+        "guid": [
+          "c7359910",
+          "41d8546f",
+          "99ab598d",
+          "1f1fb3ae"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "S",
+        "matches": [
+          {
+            "index": 68,
+            "name": "BP_DCAkPortalSync_C_2",
+            "cls": "BP_DCAkPortalSync_C",
+            "layer": "S",
+            "location": [
+              -1350.777,
+              -411.818,
+              0.314
+            ],
+            "perimeter": "interior-point"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_694",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "e312d491",
+          "47337aca",
+          "268bd18b",
+          "74063f64"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1005,
+            "name": "StaticMeshActor_694",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      },
+      {
+        "name": "StaticMeshActor_693",
+        "world": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+        "guid": [
+          "f3f4f73f",
+          "45960af0",
+          "d2f23daf",
+          "ccaf3f65"
+        ],
+        "scope": "same-room",
+        "referencedLayer": "A",
+        "matches": [
+          {
+            "index": 1004,
+            "name": "StaticMeshActor_693",
+            "cls": "StaticMeshActor",
+            "layer": "A",
+            "location": null,
+            "perimeter": "unresolved"
+          }
+        ]
+      }
+    ],
+    "sourceParent": {
+      "name": "BP_GameSpawnerGroup_C_2",
+      "cls": "BP_GameSpawnerGroup_C",
+      "root": "DefaultSceneRoot",
+      "sourceParentIndex": 244,
+      "parentRootIndex": 244,
+      "parentParentIndex": 242,
+      "linkerRootIndex": 242
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Description": "Local dungeon idle AI simulation candidate",
+  "Plugins": [
+    { "Name": "PythonScriptPlugin", "Enabled": true },
+    { "Name": "EditorScriptingUtilities", "Enabled": true },
+    { "Name": "StudioTelemetry", "Enabled": false },
+    { "Name": "AndroidFileServer", "Enabled": false }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1, "entry": "ruins",
+  "defaults": {"grid": [5, 5], "stairSeconds": 60, "transitSeconds": 30},
+  "floors": [
+    {
+      "id": "ruins", "source": "ruins",
+      "transit": {
+        "id": "transit1",
+        "asset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Crypt_DownRooms",
+        "target": "crypt"
+      }
+    },
+    {
+      "id": "crypt", "source": "crypt",
+      "transit": {
+        "id": "transit2",
+        "asset": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Inferno_DownRooms",
+        "target": "inferno"
+      }
+    },
+    {"id": "inferno", "source": "inferno", "transit": null}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "ruins": {"monster":"highest","boss":"highest","loot":"highest"},
+  "crypt": {"monster":"highest","boss":"highest","loot":"highest"},
+  "inferno": {"monster":"highest","boss":"highest","loot":"highest"}
+}

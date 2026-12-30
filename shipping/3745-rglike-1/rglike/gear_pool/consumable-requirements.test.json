@@ -1,0 +1,247 @@
+[
+ {
+  "id": "Id_ItemRequirement_SurgicalKit_2001",
+  "sha256": "c900d2e401d6238a9e275b4cf00eb01a722e07c750894d35c206758387002dd5",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_SurgicalKit_3001",
+  "sha256": "cda2736fdceb0889efa00050aa2339d912c7db690a5e24b999933f53838186ba",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_SurgicalKit_4001",
+  "sha256": "fd67a141a3fcd186d8971c7275a593e45e2ab229b2730b3356ab70fb9bf792e2",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_SurgicalKit_5001",
+  "sha256": "22990911a6d37c98f54b5e7c9c2986beaf925423cb1573f2ebd533d7c5d3420f",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_SurgicalKit_6001",
+  "sha256": "923db158714c4c595b2bf5cbebd6d014fdc2d1dac96bf396953e83fc2c486be3",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_CampfireKit_2001",
+  "sha256": "4fb207bbf955c52c0c7da4a55cc29e76fa926e8e92180c83d4961b99138ce98a",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_CampfireKit_3001",
+  "sha256": "926ebc2c1de88c9c23192cae0973ee3fa6c319c93989a22b642db2bd52350cf2",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_CampfireKit_4001",
+  "sha256": "101474bfc9312860e42bc440dc85de68d634ba05c61ac2c0652b2f24453b2b5e",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_CampfireKit_5001",
+  "sha256": "46fc3954e823fd6b113299a23f29ecbb7755e337f3be302efee4a77896fdf6c8",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_CampfireKit_6001",
+  "sha256": "2f5afbaeb455bb763e3f240e010d2bbd62dee6d52353473d7926e80f963963c7",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ExplosiveBottle_2001",
+  "sha256": "44c4e470626bb8b388e2c0ec64cb8b4d1815681f984f237fd6245c4776358e34",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ExplosiveBottle_3001",
+  "sha256": "3a466721bec344311338ccda7e2d6ce9041789d61166baee8f1ee9cb627615b9",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ExplosiveBottle_4001",
+  "sha256": "3ec57366cc39c63dab0e2b671e0f380be4dc38a359988894cd5cdd661edd971c",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ExplosiveBottle_5001",
+  "sha256": "58c942c48f24497cf795d9906165ef8d3ad7d914e902c71c241a6ff8f41f2549",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ExplosiveBottle_6001",
+  "sha256": "e695065e98a019511c969aa16914e81b57f667975493745c3137663a960b5064",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_HealingPotion_2001",
+  "sha256": "980dca2f6f5696d9cd3f0c50752142878dd352e88a1a4adff5aee16550ef19b3",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_HealingPotion_3001",
+  "sha256": "8c76a751d132bbfdea3c21fbb9dae2a7924ed9c3e429c18e431bb694edcb5fe2",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_HealingPotion_4001",
+  "sha256": "a9dbac661ad37ac27012c178ca48ce95a53b3a2ab03221aaa88b4dc85145bbd9",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_HealingPotion_5001",
+  "sha256": "864e35b9f3c1fa5d1cedc4d3ecbd1ba9ae1354fdf698a5ee7ca79e82a47eabca",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_HealingPotion_6001",
+  "sha256": "9046f1484c70dd5be46edd8a0239f0aa2b8861864e11b7ec1facc39b22fb3143",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_Bandage_2001",
+  "sha256": "4f6fa69046b0f160483fd2a2bcc34ab5a51620a08d091e17b9ee9596451e62d2",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_Bandage_3001",
+  "sha256": "591476ca154b2fec4ae37152b2d5f6d2355bcad8407b8a0ca4453e483d752f08",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_Bandage_4001",
+  "sha256": "24bff550dae0edd7e322af1a05206ccb8a47878214e5b3b51739e8712f7fd2fc",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_Bandage_5001",
+  "sha256": "bc8f5f2ec57c7cbb2098947c7bc517d6d0a7ecf235eb39dcf050d0eb75cc8906",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_Bandage_6001",
+  "sha256": "82d404eda74c55508bada9a745812b174bb778dae9830a1935a6d2dd1ab8f17f",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ProtectionPotion_2001",
+  "sha256": "643bfffdaf3ce58a913da7399a090fa5413b4e4cda6be71e53162d1f211845c7",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ProtectionPotion_3001",
+  "sha256": "9659d9a36122441e8e7efe7ee09ac99bb74e613a6024075e5b6000dba65a4c98",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ProtectionPotion_4001",
+  "sha256": "27abf09af3d2ab00205aa98666ae2037c847d211f4776f2af0bc10df0ba970af",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ProtectionPotion_5001",
+  "sha256": "28bdf07ae7b3dd8f85d1fe598fba71c2928fc1f0954715ae651459fb0b9de04e",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_ProtectionPotion_6001",
+  "sha256": "492b2c8cfa3eee4f91c387aa94590c348bb12f174fe2a365d074cf2cc419c64f",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_MagicProtectionPotion_2001",
+  "sha256": "2826f3eb5af1a2ec0bc35b06fceb49602048edbacb8022bd8d6672ac6d95e9fa",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_MagicProtectionPotion_3001",
+  "sha256": "c3b12c88bfbe5db86386de48f7d804335cfd84a85bc23f1cf943df73012a63d0",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_MagicProtectionPotion_4001",
+  "sha256": "b93aaf3945bbb94cf7c9dd45dd0daa2cc2c4fc96ba2360cbf17022902ee257b2",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_MagicProtectionPotion_5001",
+  "sha256": "6461d714fceece914f9e5bf76a369de4937fd0a0b4b13713b645bd87ccc34619",
+  "fields": [
+   "V1Data"
+  ]
+ },
+ {
+  "id": "Id_ItemRequirement_MagicProtectionPotion_6001",
+  "sha256": "a220d8105cb09889788df6320b672d7c65bf27f2fff401786290172230b92051",
+  "fields": [
+   "V1Data"
+  ]
+ }
+]

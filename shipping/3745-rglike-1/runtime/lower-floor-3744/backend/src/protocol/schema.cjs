@@ -1,0 +1,14 @@
+﻿'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const {parseWire}=require('./wire.cjs');
+function str(fields,n){const f=fields.find(f=>f.number===n&&f.wire===2);return f?f.value.toString('utf8'):'';}
+function num(fields,n,otherwise=0){const f=fields.find(f=>f.number===n&&f.wire===0);return f?Number(f.value):otherwise;}
+function collect(fields,n){return fields.filter(f=>f.number===n&&f.wire===2).map(f=>parseWire(f.value));}
+function loadSchema(directory){const messages={},enums={},files=[];
+ function addEnum(fields,prefix){const name=prefix+str(fields,1),values={};for(const v of collect(fields,2))values[str(v,1)]=Number(BigInt.asIntN(32,(v.find(f=>f.number===2&&f.wire===0)||{value:0n}).value));if(enums[name])throw new Error('Duplicate enum '+name);enums[name]={name,values};}
+ function addMessage(fields,prefix,file){const name=prefix+str(fields,1),oneofs=collect(fields,8).map(f=>str(f,1));if(messages[name])throw new Error('Duplicate message '+name);const definitions=collect(fields,2).map(f=>{const options=f.find(x=>x.number===8&&x.wire===2);const opts=options?parseWire(options.value):[];return{name:str(f,1),jsonName:str(f,10)||str(f,1).replace(/_([a-z])/g,(_,c)=>c.toUpperCase()),number:num(f,3),label:num(f,4),type:num(f,5),typeName:str(f,6).replace(/^\./,''),oneof:num(f,9,null),proto3Optional:num(f,17)===1,packed:num(opts,2,null)};});const numbers=new Set();for(const f of definitions){if(numbers.has(f.number))throw new Error('Duplicate field');numbers.add(f.number);}messages[name]={name,file,fields:definitions,oneofs};for(const child of collect(fields,3))addMessage(child,name+'.',file);for(const e of collect(fields,4))addEnum(e,name+'.');}
+ for(const name of fs.readdirSync(directory).filter(n=>n.endsWith('.descriptor.bin')).sort()){const bytes=fs.readFileSync(path.join(directory,name)),fields=parseWire(bytes),file=str(fields,1),pkg=str(fields,2);if(pkg!=='DC.Packet'||str(fields,12)!=='proto3')throw new Error('Unexpected descriptor package or syntax');files.push({name:file,sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length,dependencies:fields.filter(f=>f.number===3).map(f=>f.value.toString('utf8'))});for(const m of collect(fields,4))addMessage(m,pkg+'.',file);for(const e of collect(fields,5))addEnum(e,pkg+'.');}
+ for(const f of files)for(const dependency of f.dependencies)if(!files.some(f=>f.name===dependency))throw new Error('Missing dependency '+dependency);
+ for(const m of Object.values(messages))for(const f of m.fields){if(f.type===11&&!messages[f.typeName])throw new Error('Missing message '+f.typeName);if(f.type===14&&!enums[f.typeName])throw new Error('Missing enum '+f.typeName);}
+ return{clientVersion:'0.18.157.10335',sourceExeSHA256:'73AC816300D11821406B0C00663AD8683D778145F8ED9D4583D11AD2A3651DB4',evidence:'Embedded FileDescriptorProto; no live client acceptance claimed',files,messages,enums};}
+module.exports={loadSchema};

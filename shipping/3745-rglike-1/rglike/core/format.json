@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "mode": "DND3744.RGL1",
+  "magic": "DNDRGL3745.3",
+  "name": "DNDRglPlan3745",
+  "slots": 3,
+  "rewardBanks": 6,
+  "stages": 15,
+  "header": [
+    "magic",
+    "matchKey",
+    "generation",
+    "planDigest",
+    "deckDigest",
+    "stages"
+  ],
+  "stage": [
+    "nonce",
+    "index",
+    "floor",
+    "kind",
+    "title",
+    "originX",
+    "originY"
+  ],
+  "room": [
+    "id",
+    "label",
+    "detail",
+    "pathA",
+    "pathD",
+    "pathS",
+    "pathNav",
+    "namesA",
+    "namesD",
+    "namesS",
+    "usePoint",
+    "x",
+    "y",
+    "z",
+    "boon",
+    "boonLabel",
+    "boonText"
+  ],
+  "reward": [
+    "kind",
+    "id",
+    "label",
+    "detail",
+    "build"
+  ]
+}

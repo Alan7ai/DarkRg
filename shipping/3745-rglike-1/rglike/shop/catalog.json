@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "featuredBuy": [
+    "Id_Item_HealingPotion_2001",
+    "Id_Item_Bandage_2001",
+    "Id_Item_ProtectionPotion_2001"
+  ],
+  "relatedSales": {
+    "merchants": ["Alchemist", "Armourer", "Leathersmith", "Surgeon", "Tailor", "Weaponsmith", "Wood", "Woodsman"],
+    "maximumRowId": 5000,
+    "expectedRows": 4097
+  }
+}

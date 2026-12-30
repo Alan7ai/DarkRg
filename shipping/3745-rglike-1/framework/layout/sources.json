@@ -1,0 +1,22 @@
+{
+  "ruins": {
+    "pitch": 3200, "gridYaw": 90, "yaw": [0, 270, 180, 90], "tolerance": 100,
+    "grades": [2021, 3021], "bosses": ["SpectralKnight", "Banshee"], "navigation": []
+  },
+  "crypt": {
+    "pitch": 3200, "gridYaw": 0, "yaw": [0, 90, 180, 270], "tolerance": 0.1,
+    "grades": [2022, 3022], "bosses": ["GhostKing", "Lich", "SkeletonWarlord"],
+    "navigation": [
+      {
+        "aLayerSuffix": "/Hallways_A",
+        "level": "/Game/DNDLocal/LowerFloor/L_CryptHallwayNav3742",
+        "endpoints": [[-832.718, -706.031, -390], [-1428, -765.385, 10]],
+        "twoWay": true
+      }
+    ]
+  },
+  "inferno": {
+    "pitch": 3200, "gridYaw": 0, "yaw": [0, 90, 180, 270], "tolerance": 0.1,
+    "grades": [2023, 3023], "bosses": ["DemonOverseer"], "navigation": []
+  }
+}

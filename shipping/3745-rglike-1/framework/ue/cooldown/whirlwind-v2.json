@@ -1,0 +1,25 @@
+{
+  "source": "V2 3745, research/ww-lab-effect-20261228/Verify.ps1",
+  "skillEffectSha256": "4f3e9673f5fe53b71853799c42af5feb44681c9265ec69dc07c55c40bfaeaaa2",
+  "effectClassSha256": "5e7571a13c3a180f5323007c673fdd159a0f5e2a5078fe008ade03bdef875015",
+  "durationTag": "Data.SetByCaller.Duration",
+  "Id_Skill_Whirlwind": {
+    "SkillCooldownTag[17]": "State.Character.Skill.Cooldown.Whirlwind",
+    "SkillCooldownEffect[18]": "/Game/DungeonCrawler/Data/Generated/V2/Skill/SkillEffect/Id_SkillEffect_Whirlwind_Cooldown",
+    "Abilities[22]": [
+      "/Game/DungeonCrawler/Data/Generated/V2/Skill/SkillAbility/Id_SkillAbility_Whirlwind"
+    ]
+  },
+  "Id_SkillEffect_Whirlwind_Cooldown": {
+    "EffectClass[1]": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Duration/GE_Dur_TagOnly.GE_Dur_TagOnly_C",
+    "EventTag[2]": "Event.Skill.Active.On",
+    "Duration[4]": 32000,
+    "GrantedTags[179]": [
+      "State.Character.Skill.Cooldown.Whirlwind"
+    ],
+    "AssetTags[180]": [
+      "Type.Effect.Cooldown"
+    ],
+    "V1Data": "/Game/DungeonCrawler/Data/Generated/DT_Skill/SkillEffect/Id_SkillEffect_Whirlwind_Cooldown.Id_SkillEffect_Whirlwind_Cooldown"
+  }
+}

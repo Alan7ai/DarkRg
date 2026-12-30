@@ -1,0 +1,2847 @@
+{
+ "version": "DarkRg-20261229",
+ "runtime": "24.24.0",
+ "client": [
+  {
+   "path": "Client/DungeonCrawler/Binaries/Win64/D3D12/x64/D3D12Core.dll",
+   "sha256": "560f9574372a52ab66ad95ee1222f1eb4c9f6161d8f6b7b025d89f684b07246c",
+   "bytes": 4821064
+  },
+  {
+   "path": "Client/DungeonCrawler/Binaries/Win64/D3D12/x64/d3d12SDKLayers.dll",
+   "sha256": "bcec9e1315fb4dbc767371926fb5eb8281de1b3ab1fb530a636b3c193a9a2bbd",
+   "bytes": 4932640
+  },
+  {
+   "path": "Client/DungeonCrawler/Binaries/Win64/gmesdk.dll",
+   "sha256": "0567ed91e3ed1d91bff5658027faf572db19528d80da5e95aa9b4803c4de3dd5",
+   "bytes": 3886568
+  },
+  {
+   "path": "Client/DungeonCrawler/Binaries/Win64/tbb12.dll",
+   "sha256": "0982c63e4abc5850bd28f2ebdd5c1854aaf716d3d22b196e4521c52fcf93bbce",
+   "bytes": 342504
+  },
+  {
+   "path": "Client/DungeonCrawler/Binaries/Win64/tbbmalloc.dll",
+   "sha256": "8d2dafbc14cee9b5493dfedfb4fa1c6da18bd153840c71f89fb6b6870557c8c6",
+   "bytes": 117224
+  },
+  {
+   "path": "Client/DungeonCrawler/Binaries/Win64/TencentGME.dll",
+   "sha256": "0ece2a2f05e06a867e3f785393af1f3e67cda5d3fc64ed9cb5bf1f00a1b89abf",
+   "bytes": 237416
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Movies/NamePlate/MC_NamePlate_GoldenHoard.mp4",
+   "sha256": "f50dab674d0c99f1c9a1e653b878b61046aa0bed0f0e0f97bf7d793ba2e13c44",
+   "bytes": 4320533
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Movies/NamePlate/MC_NamePlate_InfernoBreath.mp4",
+   "sha256": "52fabdbbdc8b538d3965d4d7e61b1b953e77b4a65c85e978c2af6dea7ed9c1fa",
+   "bytes": 10640169
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Movies/NamePlate/MC_NamePlate_Ruins.mp4",
+   "sha256": "5adccaf8481f078f6f8592366a2d454e2797fca3beb344adee9409af4ed3af49",
+   "bytes": 8720915
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/global.ucas",
+   "sha256": "a34f0d601cff689ba46440805784cd63df67e10b47b02bd04aa05e0616d91cdb",
+   "bytes": 4309312
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/global.utoc",
+   "sha256": "e3b31cfe9c7e9100fd0c22a926f10b3a631793730940796b3ceda7dc8884331e",
+   "bytes": 986
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk0-Windows_0_P.pak",
+   "sha256": "d01a38a28f7f6ae1dbd3013cba89b491413dc53fb7a19abd93cdaf4bceedd1fc",
+   "bytes": 21319122
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk0-Windows_0_P.ucas",
+   "sha256": "5fc99e462992ef01e7c636fb5b8af14396c0a6434a5313d5f6f497b6f2fabd16",
+   "bytes": 5791952
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk0-Windows_0_P.utoc",
+   "sha256": "d046bdbd5bf237153f74bc8afb7aefb959366886d895c75c8b5da067d8b5e57e",
+   "bytes": 5103
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk0-Windows.pak",
+   "sha256": "eb48abee89656054f6d245a12d8c7fff55e1735e6660554b518d292fe2692c41",
+   "bytes": 1112653099
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk0-Windows.ucas",
+   "sha256": "9ac8c0a6a7eb3cdf1ca706473cea9e659cf01af5f3554b4a4cec71457136f0f4",
+   "bytes": 894918800
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk0-Windows.utoc",
+   "sha256": "809b4288a3e2d8e1c5699834f10d9352d7cc655932eab15ed94213acac85f795",
+   "bytes": 772570
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk100-Windows_0_P.pak",
+   "sha256": "ec967e955d3717d1e1f0aea6a78af8496265b8f6b38c456e7f29d6538753d7d8",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk100-Windows_0_P.ucas",
+   "sha256": "89f9bb86411f69b2a699d4838b4ae9dbc8c71bb5ae17cf17d64223466c3c113b",
+   "bytes": 57520
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk100-Windows_0_P.utoc",
+   "sha256": "91ad3a02388a27652603dbd6cf38ee92ee2a160df4563dd9c701e6551c6c3ef1",
+   "bytes": 1349
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk100-Windows.pak",
+   "sha256": "d317c5634c6f3ca1e34d814931a8011a9c01e6ee66a84a05ab1f54bdd452380c",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk100-Windows.ucas",
+   "sha256": "d6cb2ba60ce19861cfd02584f50d1169cf1308727c8994dff0ebdcafa246b5e5",
+   "bytes": 1230928
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk100-Windows.utoc",
+   "sha256": "e47344ff3eda00b7287cc5646b096157d0def113eee05ad619120387be5c8d90",
+   "bytes": 167240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1000-Windows_0_P.pak",
+   "sha256": "b198bbaf2eea2cf50fac907e430142aac9bfd9a481c482d0c7f0b883211997f9",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1000-Windows_0_P.ucas",
+   "sha256": "21cff9c9a91744a548a163a18b0be8d444ccb98fea85d6c0014adc5e3d2d6e60",
+   "bytes": 6592
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1000-Windows_0_P.utoc",
+   "sha256": "d51bb0718b029a04f065343a9167ccfa52c2ac04a7063320662b0d2e836805cf",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1000-Windows.pak",
+   "sha256": "2916b2359dbab53270fe4d89860db843b30fedffd0c37748217d1bda4262b69a",
+   "bytes": 4415
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1000-Windows.ucas",
+   "sha256": "ca58eb5289b4847e441afd4a684dfc35897d6dcb98c1199f416a7b44686b4f38",
+   "bytes": 44306864
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1000-Windows.utoc",
+   "sha256": "000b2c1262b4186ca38dc487fe2a5e11091aeb040fc05d98bf08e5b96eadd588",
+   "bytes": 44773
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1400-Windows_0_P.pak",
+   "sha256": "d0050256629d85c9a88c7574f4ddccb0b3daf6256882f2e4a37ee5506d221bca",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1400-Windows_0_P.ucas",
+   "sha256": "6d5e2ae72644d5d3bb4ff341c831fe1b792c9e28ddd6445f8de4c6dfa71d6f02",
+   "bytes": 314464
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1400-Windows_0_P.utoc",
+   "sha256": "75bed3744dcf6d779699a9bbf9ee6429462d130fd1e6ea339fd82f3472aba31e",
+   "bytes": 3761
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1400-Windows.pak",
+   "sha256": "8fd527e5fadc3c1cb94d24268dc00e2ff7efbcb9bc9acc2931e247e6e6571cd1",
+   "bytes": 8790
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1400-Windows.ucas",
+   "sha256": "d2584133cf917617444263b57938f0c8feee68018b501d357db9e3ab67cc773c",
+   "bytes": 995317008
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1400-Windows.utoc",
+   "sha256": "2a3ca1b9ef44242b8fcfd616d5f438351fd882a171c69549c92e164561a84dd1",
+   "bytes": 723967
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1700-Windows_0_P.pak",
+   "sha256": "0225bd52292af5dd3db7900663fdfca046af34084f55efb468f9a9570b4f4445",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1700-Windows_0_P.ucas",
+   "sha256": "45d19c56b4ad2d5859cd669d57485e27efb9f0a045b36f7845afaa3ace002373",
+   "bytes": 24951504
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1700-Windows_0_P.utoc",
+   "sha256": "8f8ab2d7803a8d95341f186ab8090d996901f32900ea8f3418611c1c4dda22a5",
+   "bytes": 133401
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1700-Windows.pak",
+   "sha256": "817aa45342e0a709dd692342791445f14719ecea673a91356713bb0d6409a54f",
+   "bytes": 29214503
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1700-Windows.ucas",
+   "sha256": "300f09365b38a0eee5dc9bf90373503cabd11e0dc3f09ac9f7f750304de481fb",
+   "bytes": 379337200
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1700-Windows.utoc",
+   "sha256": "142c7d277a30bbd129e9f9ac577ee16e5bde5bc96291620e63768f3b06339df9",
+   "bytes": 681172
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1800-Windows_0_P.pak",
+   "sha256": "f25ee87da48ac16a353e982dac68844ea07c05d690d2e8c811e42261cdf006e5",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1800-Windows_0_P.ucas",
+   "sha256": "7df459334589bbc69ed9322a487681a19df42fb8b4f8e7e3d46836bacfd4cbfa",
+   "bytes": 245536
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1800-Windows_0_P.utoc",
+   "sha256": "b3d25de20777293ec4dafe69117f80951cc625c2578d472f6b2ebcac4c873e43",
+   "bytes": 11607
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1800-Windows.pak",
+   "sha256": "3cdb9e5f736881237097ca47a5742baf1c86d1b5fa363becf28cf203f0c4f651",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1800-Windows.ucas",
+   "sha256": "16e71b1d2eec8123433e5c6d788f3a4d985ce9e05a4e151b8f4837c6d3fba3a3",
+   "bytes": 4525776
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk1800-Windows.utoc",
+   "sha256": "9b869d468d4a8f22ec09f2d24784f663a9ff96ef329793aec8045314ccf7006a",
+   "bytes": 506398
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk200-Windows_0_P.pak",
+   "sha256": "db067a1ce395db89c87ef3d82f2420aa5bafa9ca0bdf627814bed5aa2f4d2518",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk200-Windows_0_P.ucas",
+   "sha256": "78ce19c119f1b94ea127c29d20665796679f9722c03179a3db12276525ae8ea2",
+   "bytes": 15760
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk200-Windows_0_P.utoc",
+   "sha256": "1e03d5e658601d74fa9568e653d35d516c1db3597fa8ed8e12ddc293f4b7156b",
+   "bytes": 572
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk200-Windows.pak",
+   "sha256": "9ded5877149ccc079594d9192a1e256b96e52c7ceadf9c3d8a2c3788a9942b22",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk200-Windows.ucas",
+   "sha256": "186fdcada3f0f453faacc228ee1b845f6c4ce12d4a9db7d15f9b11bac91ebec1",
+   "bytes": 439696
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk200-Windows.utoc",
+   "sha256": "49b5268483f03c1fb505ba75529d2306125007b0d317a5359f6dd110770a79c4",
+   "bytes": 20876
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2001-Windows_0_P.pak",
+   "sha256": "06b768345cc8b8f4812570795056aa5a99ade632d9c3d0604d6e2af2ffa1df37",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2001-Windows_0_P.ucas",
+   "sha256": "927afc609cac9ce90ebcd01b7b503412e99109371782cd7309bbdfb860f46f4f",
+   "bytes": 84864
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2001-Windows_0_P.utoc",
+   "sha256": "06aa2a568f647d5975f07fc2756de909b69633f1d04922f3909a782ed1e404e7",
+   "bytes": 501
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2001-Windows.pak",
+   "sha256": "077b3aa7cdcc9250a564cec4e22282b72f9e8686f5a77f6828ec51d46a68c5dd",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2001-Windows.ucas",
+   "sha256": "2017f5b5de2ab2bd5f07c32b55d5770ea8ec47dc3ad9373dc502aa8fef885f57",
+   "bytes": 83678080
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2001-Windows.utoc",
+   "sha256": "89a4fa22e2e096aa38718ff155308e6c3d4c5602426bbdac1b1ce4622e73f7ab",
+   "bytes": 53978
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2002-Windows_0_P.pak",
+   "sha256": "a2c359e3c8cb51c5968598a3b0b68fe2e7e551854962deb26681606a0b66bf29",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2002-Windows_0_P.ucas",
+   "sha256": "67de830ca51a1196b60a95067199686e42cab72501534d67e042810154ddd15e",
+   "bytes": 143584
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2002-Windows_0_P.utoc",
+   "sha256": "17bbdf9803c2c249082edd5d8b947b6a2d9d246d58cf9ec3f1b1a942928c24f1",
+   "bytes": 747
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2002-Windows.pak",
+   "sha256": "584a17033fdcb34222d39c3c13de57ebcb587ba8b25ba7dcd8f6aeb0ebdab025",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2002-Windows.ucas",
+   "sha256": "7064ab04af740a0836044f07bbc1c4d10bbe9a05190599efbdcc1620b366f206",
+   "bytes": 64884960
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2002-Windows.utoc",
+   "sha256": "34996d8d87975fca9685ddc4e8a782e0dd7761640fac3351b077b496ff619f5e",
+   "bytes": 30264
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2004-Windows_0_P.pak",
+   "sha256": "943d92dab91275ec8d20ac7bbc7dea722c40550e3f65ffd0c566d9c9b0799515",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2004-Windows_0_P.ucas",
+   "sha256": "a03427cc3111500c7c02549b7965b73101672eb0cca944a3cf1c486376cf6420",
+   "bytes": 4528
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2004-Windows_0_P.utoc",
+   "sha256": "c743bead702017e983e3c50fc5f6f8704eab36dd9ab4f662e496ed139ca65cea",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2004-Windows.pak",
+   "sha256": "28b26dec51c50883247211d1b739b9bad703db63928b812bfc60fba47a7a79e2",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2004-Windows.ucas",
+   "sha256": "40cdd7c1f30cfb5cb298b5a4bc2f64244f63c6d85959392399016dbed574863e",
+   "bytes": 3905968
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2004-Windows.utoc",
+   "sha256": "705e8832c6ea8c878cf0e9cb10a799290827a88e7d74487db597b93da2f842c7",
+   "bytes": 2785
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2200-Windows_0_P.pak",
+   "sha256": "022d39859d8e82a62df33ebf0be5524ac85eadd094f85da285afa0ac5530c60f",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2200-Windows_0_P.ucas",
+   "sha256": "b1488239de06671acfadbd96fb3963c07850bf66e2fc1e0123994e68423755af",
+   "bytes": 1600
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2200-Windows_0_P.utoc",
+   "sha256": "2600960322b866de46355325b1f77eb0ab6f4dccb41b4fff2803b9faeed239e9",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2200-Windows.pak",
+   "sha256": "6aa5df4dea0335585de7f6c00d2040f0f9efe8b4335c5e994134742f88536cc0",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2200-Windows.ucas",
+   "sha256": "132e3f473b2e81a21cfcb012da278a2c1da3622e77786992785659aae3aa99b8",
+   "bytes": 2108992
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2200-Windows.utoc",
+   "sha256": "49879d6b2f91eb0626b8e2cd6aee1c37b11cde12d1eb3afaf832924162007c04",
+   "bytes": 2538
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2201-Windows_0_P.pak",
+   "sha256": "09b02d796a67ef6d95b8278c69d9c1ebdc98a34b6268d02a71153a44c56c5ad2",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2201-Windows_0_P.ucas",
+   "sha256": "9ec9f96f7027f4b594bc1a2c12dd613de78c7871db17f0ea1fb2de2bead83f90",
+   "bytes": 128
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2201-Windows_0_P.utoc",
+   "sha256": "109def925ad51749315cce79103ac98d871f7711703a9f8f9ddd2d073047b567",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2201-Windows.pak",
+   "sha256": "acd8132c381f12d53153cad625d840ff9c422a820b7747f24c79981b158125d5",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2201-Windows.ucas",
+   "sha256": "410ebfc588b70c19cdb3d9c1bc23be9c19b280d4e5798b6157b8163bde938fd5",
+   "bytes": 35856
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2201-Windows.utoc",
+   "sha256": "ba682253b8f9341bbb9e1c00c0fbf5feebdbeb1340f5e45590240b9500c36382",
+   "bytes": 1707
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2202-Windows_0_P.pak",
+   "sha256": "da10f603587aabdb462227b47d484bca7774278b6030befbda20bbb7ed2d7988",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2202-Windows_0_P.ucas",
+   "sha256": "bc2c17873b17e4a7d07d9ca9f9163ce97da377b8ee1be2719b8a3d3573f7e4d8",
+   "bytes": 128
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2202-Windows_0_P.utoc",
+   "sha256": "793ca5acf54bc749e1cd20424ed7f9df27fb696d773f8cac6d6c5b9a0430cbd2",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2202-Windows.pak",
+   "sha256": "c8642725b73aa113d21ed8e561bb951cf91033b64c508d949c2c29cb6e6bf7f8",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2202-Windows.ucas",
+   "sha256": "0976db5698c950142c47a0036c80634f32e3a53d714d1babd910a7fe7de242e1",
+   "bytes": 1342976
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2202-Windows.utoc",
+   "sha256": "458ccc15729170041e969a99a32806a0cc7a4e00ba7e53e27de872caacf8a133",
+   "bytes": 1334
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2203-Windows_0_P.pak",
+   "sha256": "4be9678fb4bc83be6c819fe759059fc96e2b0a7d28ec29478a842b3a489a2d24",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2203-Windows_0_P.ucas",
+   "sha256": "f1ef45dc81e5b2abfa2a2277d170c8fe81d13b5c8ce342b0683ca7b0f78cf955",
+   "bytes": 128
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2203-Windows_0_P.utoc",
+   "sha256": "f66ac88198cd8789e835fe8842e392d0c3d64c11ee8e4fe9a091ba8ba94a53fa",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2203-Windows.pak",
+   "sha256": "decbf89bc0eeb4b19cbe550b6d9f92d976ef920756414dfffeefdfc5220987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2203-Windows.ucas",
+   "sha256": "4302c246dc3231c673b5609dce167bf313c9db9c8a1b96552f23bcb02c2a5583",
+   "bytes": 1328
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2203-Windows.utoc",
+   "sha256": "cb5a84e0e81eacda39d7fefb1110f7690c4cfef2b7ba68b546fd57ab4a0df741",
+   "bytes": 561
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2205-Windows_0_P.pak",
+   "sha256": "322d9a0453cf0f7d447ced2992f542817df81395c4e92492d117f5e897e34b03",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2205-Windows_0_P.ucas",
+   "sha256": "edaf30b305248756dcb8e0598fd90bcafe374f884bc16d20b1885b0d388a46f6",
+   "bytes": 128
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2205-Windows_0_P.utoc",
+   "sha256": "41ef4357a7cb6a2432a7be4df131cc03d87bc2e1796ee874071b339dbae67088",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2205-Windows.pak",
+   "sha256": "f4dacf7116c9c2883036671bcdce9c0586988b65140e556c4656101381e95506",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2205-Windows.ucas",
+   "sha256": "ae7ec1399daa64d3aa6ae50b7e7e7d40b4676b58fca4fcd53573aec7234a12cf",
+   "bytes": 1291680
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2205-Windows.utoc",
+   "sha256": "ce56001b1945a93995f6435906d7cab3bb37a8c78253bda743db630b578c3b6d",
+   "bytes": 1137
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2800-Windows_0_P.pak",
+   "sha256": "fc09f9508b92a51e0a75971ee3171b96d0cc2c15b136343d934c13de300373bb",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2800-Windows_0_P.ucas",
+   "sha256": "66f62eb55c863c8fee1ba7a4d0974148dfc5a541d936f7713a28f0de6c3e4e5e",
+   "bytes": 1568
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2800-Windows_0_P.utoc",
+   "sha256": "bea953066fb120b38cd22627db97114f612f52ddcf77caa734a5c4a2b4b51992",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2800-Windows.pak",
+   "sha256": "87dd5e20117babdf82535339ed99f7b3df752b74da4ffdc8cd180f5ff74250cc",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2800-Windows.ucas",
+   "sha256": "11e210808f97ce829c6132fefd49213691abfadf8834e3db3c10de75152a5db9",
+   "bytes": 280320
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2800-Windows.utoc",
+   "sha256": "065bcc43da3da643867ba9cde6ed25e6df4ac7c0443202bd5adbd0a546f84bdd",
+   "bytes": 1181
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2801-Windows_0_P.pak",
+   "sha256": "5f87112b6777b2a337f364be26b5a0d6c239e40f06135d949c7ff7587aaa3523",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2801-Windows_0_P.ucas",
+   "sha256": "15f1ab27aaf51875faa6bf4045313ce42d5ae086fa6360a4c4fe4f08be8a8d1c",
+   "bytes": 798384
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2801-Windows_0_P.utoc",
+   "sha256": "7ed96960bf85a7d38fc8deeca40c1c1f1b0547e5fdd7edc5bca918aeb2fff7be",
+   "bytes": 3510
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2801-Windows.pak",
+   "sha256": "4ea132895244e2d867f1023d83d3dd7aad9f8619c6629982038b6ad28fb60eda",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2801-Windows.ucas",
+   "sha256": "df60177feaf9abc7403b9d4936b20374febb1de0fea30ff09083c01a8bf810a9",
+   "bytes": 5447264
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2801-Windows.utoc",
+   "sha256": "630b4ce3929dd2707672e686ec1c23a43f68ebf3da6b11edd1f6d327bf7fb35c",
+   "bytes": 18834
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2802-Windows_0_P.pak",
+   "sha256": "90eaf383ed98fe855c5577660a443b6a0796f43098f47fd7d8402f9136d4cbd2",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2802-Windows_0_P.ucas",
+   "sha256": "9e9eedbd1bb5eef66f29fb094d3adb473a6bc3f87d674302493a0b5ea20d9925",
+   "bytes": 2571296
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2802-Windows_0_P.utoc",
+   "sha256": "ce356665a2af0c59d60c5eb2fefd9da473be5d53ad8818546005811075ed3e85",
+   "bytes": 7621
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2802-Windows.pak",
+   "sha256": "978d62ce976c916a2ad8eafbe14c40cda72169f2eb9aea57599808cf21335cee",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2802-Windows.ucas",
+   "sha256": "723950846f226906d7fc3d5f07ac2e453104f8f2b303d0ce484c86a82824a88e",
+   "bytes": 11897680
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2802-Windows.utoc",
+   "sha256": "374dca0ebd2c33eb20a029317b3ffc1bfced7a4c183e8f51bce494e0a1a2a6ab",
+   "bytes": 35073
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2804-Windows_0_P.pak",
+   "sha256": "bcd0407d1b18ad1e683c588c7efd12c7986ff9d59cd16de5f53ae4cef5f6d9b1",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2804-Windows_0_P.ucas",
+   "sha256": "238c993492ebcaf2187f22261debf1758585b0f1e3155f061497880c891322d5",
+   "bytes": 17728
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2804-Windows_0_P.utoc",
+   "sha256": "a4f1e9ff35f65730f0429f9fe39ad771ec2c14a7fa394e69cb7302af8d1930ea",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2804-Windows.pak",
+   "sha256": "cdd1e46c9b566d660499d64ba55461d88df5145c3180db59515f8e3d0db131df",
+   "bytes": 2043
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2804-Windows.ucas",
+   "sha256": "110cb86ae001ce358643859705739c0015588ecc82a7c9e3d8362b8b5959ef6a",
+   "bytes": 139390272
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2804-Windows.utoc",
+   "sha256": "311404d399b2530592f244237a43079398801288513a9c3c019cea35b8cb01f4",
+   "bytes": 56897
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2805-Windows_0_P.pak",
+   "sha256": "8853f082b319b90bcf7fab2cb4ea3711eaa5c0aa6688786abb581c228285a306",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2805-Windows_0_P.ucas",
+   "sha256": "c7660a5fbd6f890be2fced63be4ffada0aa5162285b252da24255a1563241ed9",
+   "bytes": 2639904
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2805-Windows_0_P.utoc",
+   "sha256": "949b38ec264b1605a9dd44b9295bd6e083822881635b7d6f07e465fb81a0f6b1",
+   "bytes": 9707
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2805-Windows.pak",
+   "sha256": "365a5d4216a2a78a460710a3bab55c2221b79c7d0a133f7bc32c4e177a03c0e6",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2805-Windows.ucas",
+   "sha256": "c5872c6a592b0c5369d16ebbd1079a31f2ca00693a6571de6845888f46d81514",
+   "bytes": 5484368
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2805-Windows.utoc",
+   "sha256": "97f7678617de835414d67a877755e90f1e19e1394548d96297daebf9bd76435b",
+   "bytes": 19413
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2806-Windows_0_P.pak",
+   "sha256": "111e589e1dd095d0af43d7331a5f8fe1ece65b8c94821398d11c9196c3f25e91",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2806-Windows_0_P.ucas",
+   "sha256": "6c40d6f3ffc98f20ebf57b6f9b0338913dc78a34fb7fcd8d382c886bd10cbbf7",
+   "bytes": 1716272
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2806-Windows_0_P.utoc",
+   "sha256": "09b31f8b3893942c7d0695cbf7791d0e353cd22aae82f519f5a08ec350a0368d",
+   "bytes": 5918
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2806-Windows.pak",
+   "sha256": "a2351816c4cc5428610b839994c969649d8a9c2f011a7997d9b51132545dba7c",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2806-Windows.ucas",
+   "sha256": "7beef9cb206e70d0caf163689b8030978516e6bfcd4a2a4b59a120623ae4de0f",
+   "bytes": 5750624
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2806-Windows.utoc",
+   "sha256": "0491d0bc9bc49299fdf33ce72a811e001d62db914d899b8deb7343b4843ca2ab",
+   "bytes": 17225
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2807-Windows_0_P.pak",
+   "sha256": "9624fd60afd6d316d445611de866311ccc5064f36fdb46a11783f2a96e9af1ca",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2807-Windows_0_P.ucas",
+   "sha256": "97575e578ffa8dcf30e20656e8e194a72bf6ee9de48b3e01a27f68f10cde2eb1",
+   "bytes": 210784
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2807-Windows_0_P.utoc",
+   "sha256": "fb1900e8f38b15ac29ec09e61a61ca30bf5e990a25c26c43bf2c6e1a4db13e07",
+   "bytes": 3071
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2807-Windows.pak",
+   "sha256": "46e9f5645ba033752a71247702bd29a8d5873490652c6eb56b1589fbefa97c1f",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2807-Windows.ucas",
+   "sha256": "960dba81b2bea1b65f5291c23c248416b48e8e826e79de2e399ae43a0b92250c",
+   "bytes": 4792016
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2807-Windows.utoc",
+   "sha256": "4866725731fa5ca3515fbf8d5c57635a27a7b0ec57cb8ade218a7c5ee7475885",
+   "bytes": 16723
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2808-Windows_0_P.pak",
+   "sha256": "5c04282ee405eb0fb40f030978f7d86955076c21362aab764ef95136fc829a3c",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2808-Windows_0_P.ucas",
+   "sha256": "61dee21255395087a5dfce4b2d9c87f9efef64ab84bd0b398d8cc3de8615dcff",
+   "bytes": 2775632
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2808-Windows_0_P.utoc",
+   "sha256": "a74b95fdd2535b56cf1e9181b7fc3d6d693cc221ccea521252aab5e8ccab2989",
+   "bytes": 6321
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2808-Windows.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2808-Windows.ucas",
+   "sha256": "330997cdebd9839ba8e581523fd5bfffe63575e04039519d4aedb5d4245a919c",
+   "bytes": 11442496
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2808-Windows.utoc",
+   "sha256": "26a57c48f744c619d6d34202fdc89e4a6a44e8e0a61278429aa80e8ee0213920",
+   "bytes": 31464
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2809-Windows_0_P.pak",
+   "sha256": "e4b1aca1093922b93174cd2c42fdbca55144eaf6ede137ab87ec0220a34934fd",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2809-Windows_0_P.ucas",
+   "sha256": "27d397eb64bab28cccf5443102dd644833f2bb111a8fe978f14519d5469e2bd8",
+   "bytes": 159312
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2809-Windows_0_P.utoc",
+   "sha256": "e48f346d64774c1e950b2385df3efbb3a4d575ad8442f774b79e62075f6dfaa0",
+   "bytes": 1154
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2809-Windows.pak",
+   "sha256": "8f259f2f5a8c69da381ea254ab5d85e16bf1af2f2d57faf1b9778054cd8c28f8",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2809-Windows.ucas",
+   "sha256": "5aaf00bb1ea838a3bda226b45c05e59dd64e5c3cd26083120803f9fc85fb08a4",
+   "bytes": 9844304
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2809-Windows.utoc",
+   "sha256": "e7f584f0d83f476c44a628c9777a1727588b5be8bb69021370dbf2502b5b185a",
+   "bytes": 19900
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2810-Windows_0_P.pak",
+   "sha256": "fccc706aed59a78ca02dfeb3f2d4151c573fc76c782b189f15052b05cbcfca00",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2810-Windows_0_P.ucas",
+   "sha256": "5ea0012f85570713b957923ca3fa6f6e280b268a8e79dd8a41e57361482691b1",
+   "bytes": 1280
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2810-Windows_0_P.utoc",
+   "sha256": "914647c224183853cdeced781c79461dff3040b0414f682739f4a8396ed02f15",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2810-Windows.pak",
+   "sha256": "e1604f719b66f7ec2a646c1232ea9b76f06cfbf5e0fb655db3212023670eb510",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk300-Windows_0_P.pak",
+   "sha256": "64e46d5af558ac2f5d3fd766ce1ebe30355edc9bdbd72b94819a272951173179",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk300-Windows_0_P.ucas",
+   "sha256": "18833bcc11e62dad01ede750eb54a93e4e751a4e5a13e2d46ec1292400baf916",
+   "bytes": 38912
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk300-Windows_0_P.utoc",
+   "sha256": "e7c0eb7b69be1281000ffd2820f315257d2e83d9969adeed08f601495e2c3ea6",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk300-Windows.pak",
+   "sha256": "b1d46e9febc55bfdca99d990f86c13890cc1f28649da7d1ea7c5c9b4c43be382",
+   "bytes": 3742
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk300-Windows.ucas",
+   "sha256": "95c49fad8700e26765c68bc973def991c3bb6916c2d4791e8da37861af7bf24f",
+   "bytes": 161968128
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk300-Windows.utoc",
+   "sha256": "6cdd9a5a1a2c4ed1ee62fc32a311b4e1da94c00d1b6aa79afb7790b99e640fab",
+   "bytes": 133362
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk301-Windows_0_P.pak",
+   "sha256": "1823768356d68647efa9d5f136771970d9e8fd075da9612193ae12517dece15a",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk301-Windows_0_P.ucas",
+   "sha256": "668b79a181c14c078fca6d83d98c90765ac6d58756de19a6eaf30b366b0294ca",
+   "bytes": 12168288
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk301-Windows_0_P.utoc",
+   "sha256": "d4dd2b370e489620f7c8fe45aa333e2fda5cc5401c01b72cb0d6ea89bc2c1d31",
+   "bytes": 65729
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk301-Windows.pak",
+   "sha256": "be7ce2abf481c3875b8dbb71410ea02edcd34191e66ff405d199096958758e1b",
+   "bytes": 17182
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk301-Windows.ucas",
+   "sha256": "a44bddc734a74e78a2c6040e1ea15e9b0f65656c2c419891838c236ede6e5610",
+   "bytes": 1954673920
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk301-Windows.utoc",
+   "sha256": "570785b4decaee47a0ef77b9ec5a8bfc035624d393d7bca657bc5b29c857a4a5",
+   "bytes": 1793660
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk302-Windows_0_P.pak",
+   "sha256": "338a371541d19a20ac847e25afbcf3a3e4efdafb416ae36eb3f104db0fd41c48",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk302-Windows_0_P.ucas",
+   "sha256": "f7df7a27bd0f7ce13b6bcf99ae4cb608be0b01f13ca5a826b2e01ee9e1051540",
+   "bytes": 37680
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk302-Windows_0_P.utoc",
+   "sha256": "24eba163deabe4fc8eb697994809d36632916dda1ebbb662130e6b86265f687a",
+   "bytes": 817
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk302-Windows.pak",
+   "sha256": "3165e9f89c00e611864b3a9b01d5f428d1e762cdee1a261e65bcf605bf0975e2",
+   "bytes": 3984
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk302-Windows.ucas",
+   "sha256": "adb256ce3edf19ca4980c9869f255f9b7b76efda30b2d5bd82ec1c8f9cef0fca",
+   "bytes": 81335088
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk302-Windows.utoc",
+   "sha256": "4e652e00421e8cb417409e9b372039198e40143da12d39c697be3fa52599794c",
+   "bytes": 56670
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk303-Windows_0_P.pak",
+   "sha256": "9e625a61b7a5cae5eb29755c2904a5886d561ee6f212bd7bb5a472071b050ab2",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk303-Windows_0_P.ucas",
+   "sha256": "c198ceace409eecbf798a5ec7ff784176cb5ff9683ebf1d4863bb5e82148a66e",
+   "bytes": 215328
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk303-Windows_0_P.utoc",
+   "sha256": "acdbc6d32b4f9455f339c960512c8f993420f034ec6836124f8f29bb06798020",
+   "bytes": 1568
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk303-Windows.pak",
+   "sha256": "8cd481a955e9ab7f32ca695887803b9503d24379d8f27120206c99acd06aca85",
+   "bytes": 4539
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk303-Windows.ucas",
+   "sha256": "cdc9b24409cb77c1978c80c8bd2cf577d87a79f9a13c57d022b0bcc99aeaefd1",
+   "bytes": 291193120
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk303-Windows.utoc",
+   "sha256": "d6313f8e981e2f1736c5d136c22c4791ad9424c73c18f36c5f0cc2d137593699",
+   "bytes": 239982
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk304-Windows_0_P.pak",
+   "sha256": "958ff8e273ccffa4dd521f5b50677bfd080ad2044e51fa473a0db81f58605b10",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk304-Windows_0_P.ucas",
+   "sha256": "ec7055e0efe27a49cf2bb77a3d801b633544355351522a0b22d22d0923a39bf6",
+   "bytes": 368
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk304-Windows_0_P.utoc",
+   "sha256": "2e70641f5801a4decd5bc8892e87a8d5b60813fc727bf9987097a6677de40088",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk304-Windows.pak",
+   "sha256": "1ff16ee2da7b58abae96107270fca1f09d944624961a08c8dcc4c472f316a4f1",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk304-Windows.ucas",
+   "sha256": "76a34ebbfe555e3b8da6fc9a934c41c0ab39018a54df10e8d8e22815a0c2e8ba",
+   "bytes": 39280
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk304-Windows.utoc",
+   "sha256": "58ab7e466accc9a42e0b6b600cded971e670f426259198ac72f1ba770e70c6f0",
+   "bytes": 693
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk305-Windows_0_P.pak",
+   "sha256": "a735bdef33a461f7f8e49d3263e35a14bfdcdda374c9989c1d90baec8204e2c0",
+   "bytes": 7794
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk305-Windows_0_P.ucas",
+   "sha256": "493f185d4b6d22f52b1571a5bd68c1eb21714d0c99ab01e4c83f86ea6f519b14",
+   "bytes": 786192
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk305-Windows_0_P.utoc",
+   "sha256": "f1208c2b69da3939b11b1a9cf96bb8e564428d5f9152ff51ee631f4c01c61f16",
+   "bytes": 1713
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk305-Windows.pak",
+   "sha256": "9f87298d1a8c8abdd0a5ab2227e26e1ea1fe7be89a12b03be18cfbeafaf308ff",
+   "bytes": 7766
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk305-Windows.ucas",
+   "sha256": "0c676d7f511f03ac4b7d21dc8d093b8e039ed1662b8e3b1688bd85a366c5b51a",
+   "bytes": 657595840
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk305-Windows.utoc",
+   "sha256": "cd86ea1a19b3c86b1a6d89d978d71acf0dfc7ed76146f2dc4d3e61f955485c58",
+   "bytes": 339834
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk306-Windows_0_P.pak",
+   "sha256": "446c8210cf1cac661f3f4b60881075ec7079fb4394a5ebc7c4f65582c84acdaf",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk306-Windows_0_P.ucas",
+   "sha256": "e216ff1fb8e41562519bdb3c847962883d7ed00dbe58fe0cb3da0963e191a5bf",
+   "bytes": 97232
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk306-Windows_0_P.utoc",
+   "sha256": "9f60d8e7c286b82416f15f2659110c4aaa0d590d9c74b9cb2a15fee3f80074a4",
+   "bytes": 1685
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk306-Windows.pak",
+   "sha256": "3cd00fa457d6926f561a5ee5b8388c4e8449ed88167e924849e10e4c94660e6a",
+   "bytes": 2440
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk306-Windows.ucas",
+   "sha256": "0aac8e2f572d68481720269466113b745d62a7791a2fcff8d3529b770c079ef6",
+   "bytes": 74951632
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk306-Windows.utoc",
+   "sha256": "272964b74ac4fcc361ee7e207c53d83e1e4ff8f91ded0f4b56a45b6460efdf17",
+   "bytes": 61067
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk400-Windows_0_P.pak",
+   "sha256": "1c52058e5fce987130034a2c8c02f738e4136fd39ede939cc7788e66c6755b65",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk400-Windows_0_P.ucas",
+   "sha256": "d20efda08a98a27ff1aa9cc41daad9a7ff5b5e719facdf4d04a510eb0a601cb2",
+   "bytes": 56320
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk400-Windows_0_P.utoc",
+   "sha256": "c5d7ed20fde76cdfaebd8479e3006546f0bfc057af23fb12952ef00809288f84",
+   "bytes": 1056
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk400-Windows.pak",
+   "sha256": "a50d7ee7c7e59bdf9d616cc0388711d1b6ac0f1558195f37127ec746be8ea344",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk400-Windows.ucas",
+   "sha256": "e2429a4b8adeda22f1868547d0da5fb02d24e4f4b65dd2612e3560fbf31f60ed",
+   "bytes": 674768
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk400-Windows.utoc",
+   "sha256": "f317cd24710464dfaa582549b29f4c02b465a1439358c0f7355c0825414701a2",
+   "bytes": 52001
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk500-Windows_0_P.pak",
+   "sha256": "886d73fff0f04be7467ced182f0392bde3fcd54b79c5d15f698ed672c61fd5f6",
+   "bytes": 16528
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk500-Windows_0_P.ucas",
+   "sha256": "96bc1be985f35cb2fd2c81743d5ab3e5e4cd0608082265fed003cb59336e6d16",
+   "bytes": 28070432
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk500-Windows_0_P.utoc",
+   "sha256": "8a349fee7a5b048ef1b0241589cde4c2e90daf4c150673f762a643d80ea236b5",
+   "bytes": 393712
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk500-Windows.pak",
+   "sha256": "78efbc3f256dd319d653b42f591afedd88670cb93de50ad26b10d09feffeace4",
+   "bytes": 29229403
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk500-Windows.ucas",
+   "sha256": "981af36b272339c9c9dc5b608625ad3d005157de9773f7a6a26af9f72128fdcb",
+   "bytes": 2125712320
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk500-Windows.utoc",
+   "sha256": "83c44bcbc6c1ac9361d129dee8bb1e6685c5d74d2587468b587ce9a203416d7d",
+   "bytes": 6753973
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk600-Windows_0_P.pak",
+   "sha256": "239c46b8da097ddf4212802818a5a7fbac68f9386501a9b928410c725ee84e3e",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk600-Windows_0_P.ucas",
+   "sha256": "03c98ca26a63cb22d34f4c4e43fa900417d8832d13edad4398ed568979f0a042",
+   "bytes": 21712
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk600-Windows_0_P.utoc",
+   "sha256": "9b0ac13dab81e960cc364390c19e929bb55fd2bea6949702f783dea6731256f9",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk600-Windows.pak",
+   "sha256": "c38fb85cbd69cc700e89ad736769484d770ca0f14d4016272ff91c98972d711b",
+   "bytes": 2214
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk600-Windows.ucas",
+   "sha256": "220735b28689382dee9df650df61821bb1535bbdf341906d216c180dd445d6bd",
+   "bytes": 483462352
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk600-Windows.utoc",
+   "sha256": "c4bcac65475146f6aeb36ec6173c403cb581f60d69ff7ff57284eb45e6e2474d",
+   "bytes": 240628
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk601-Windows_0_P.pak",
+   "sha256": "e0069b85bee74f69eae66dda860a31c3000c31f6e9d7018a7bf95b5f880fc38e",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk601-Windows_0_P.ucas",
+   "sha256": "480a220a3cc1e74febda8dfd0c2cf9eb01b2701a2bbadb364c4ff91bad7b308d",
+   "bytes": 31536
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk601-Windows_0_P.utoc",
+   "sha256": "7230207d9ade095c4a594116036dccdca4a464e10212687d49d1ef97b47f8aee",
+   "bytes": 611
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk601-Windows.pak",
+   "sha256": "a3cc34648a9cef4e6f39388bba159d55706d027b579d87c016e38408b3254a1d",
+   "bytes": 7085
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk601-Windows.ucas",
+   "sha256": "632cf74dfc39b1f0cd3a8621e6beb6a59c71d0f507d8fd2dad0f16bbb0860926",
+   "bytes": 220119856
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk601-Windows.utoc",
+   "sha256": "bb8d07123c62ff8f9473fb7e7536bf6725f10daa4e229651f354d911c9ccfd98",
+   "bytes": 109918
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk602-Windows_0_P.pak",
+   "sha256": "db87fc38101658ca3a148785b914137edb0a761d2b28869583338803b04fddf5",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk602-Windows_0_P.ucas",
+   "sha256": "0ffe9758c26e22e89ae0dc334bc68f3d3781b10dd64ba6fbbf47973aed10d493",
+   "bytes": 71536
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk602-Windows_0_P.utoc",
+   "sha256": "0b6ca929c405ffe62639568c06909415335a73a97311da28951238411022566f",
+   "bytes": 252
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk602-Windows.pak",
+   "sha256": "99b6ad9bacdc21eb5b242ebc0f0e39917166b4e5d63226e229521ea845503c5c",
+   "bytes": 4416
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk602-Windows.ucas",
+   "sha256": "c1dcd184bab43a216b331e2ca71e94956c93892e74cffee001d0a640656ec634",
+   "bytes": 1362800496
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk602-Windows.utoc",
+   "sha256": "0d387dfadac9e6c44401a71a7418dc3ede52ce7fdc0e1242d51d8d12e8f23d06",
+   "bytes": 719628
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk603-Windows_0_P.pak",
+   "sha256": "93b494027f004facd4e06d04aa62aae2b109d752c5e015928f0be5b28f62d418",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk603-Windows_0_P.ucas",
+   "sha256": "d952e964b96af31d4fd7ca4dd41861318edb8e082dd55302a412a6f3035ba889",
+   "bytes": 16624
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk603-Windows_0_P.utoc",
+   "sha256": "11697e833c2f81bdf1ee1eb24389d1ed8d68073135051ebb3572d040dda3d9d6",
+   "bytes": 464
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk603-Windows.pak",
+   "sha256": "e61b39e937ba7c302283532c4666d33c5e81969cf156a57c04fc250dbc60cf54",
+   "bytes": 4486
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk603-Windows.ucas",
+   "sha256": "71777fbae637e9a88520074d2efb250f18909e3cf31347020d037d5777b3c810",
+   "bytes": 63324400
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk603-Windows.utoc",
+   "sha256": "b723c630c720246a6c72a0ed99425ea76308328a07c2564db3e0ea94541115b0",
+   "bytes": 72096
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk604-Windows_0_P.pak",
+   "sha256": "08ea38d59e216d556672e29933811f2e724d1d236dcce6f9e6f213a6dfe2f586",
+   "bytes": 4034
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk604-Windows_0_P.ucas",
+   "sha256": "5b61599234efebe1724ab869fb3c716d907da8e04dedf1f77befb6a11d49c657",
+   "bytes": 34630800
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk604-Windows_0_P.utoc",
+   "sha256": "c32ad05550db8711a242ef129e46b8bec9247a641deeca7683ba321e182bb0a3",
+   "bytes": 13024
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk604-Windows.pak",
+   "sha256": "25e0bc24715227bd79bd4ece234ca24b5788e197820f16b93fd5b9b6e14d5fc2",
+   "bytes": 4015
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk604-Windows.ucas",
+   "sha256": "11368cb6f55645dd9d2bd26c7ad5908a89771c822d5867e1f9afb4315064641c",
+   "bytes": 339162016
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk604-Windows.utoc",
+   "sha256": "7a911cb913e4c9a733371e008772e0112f7644a53b6792ad9c4dc9a183ad3d49",
+   "bytes": 166576
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk605-Windows_0_P.pak",
+   "sha256": "e4bbbbb6962777fa459ce1051a918e230fab289cb2393f78bfc9b94f4d11f4f3",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk605-Windows_0_P.ucas",
+   "sha256": "f0a8d73dcf59536e0566df1b704fefc1dce3dd290661f563e056d60e1fe3095c",
+   "bytes": 21312
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk605-Windows_0_P.utoc",
+   "sha256": "5ea9f3dc97325bb4f890ae2158d4c28b369953a0abdc8420d187dfb48dcbc952",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk605-Windows.pak",
+   "sha256": "10b9d83e6cba6fc6eda2aca4275b8c37012653ef5100e361b918f57c683a154b",
+   "bytes": 3843
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk605-Windows.ucas",
+   "sha256": "e102e34364b862dce2f3cd4ce968efaf1ea64fe264a11c986ea0108c4f765981",
+   "bytes": 222905152
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk605-Windows.utoc",
+   "sha256": "90a00a74f47592470f0ea508d98834125f70fba787101adab038a79ebf9fbc1c",
+   "bytes": 173457
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk606-Windows_0_P.pak",
+   "sha256": "9c92f74d47d71b16d80842308c8ef6bc395536f2ef7771b64e3e0a8c74f18582",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk606-Windows_0_P.ucas",
+   "sha256": "e8e1c74769e47c94203a4d979d8e692ae7ca947a11102ff1850f3a84e0add98c",
+   "bytes": 26864
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk606-Windows_0_P.utoc",
+   "sha256": "15fa3cf8230b4376389cdcd20303a65abcfd14ab68d7cf8c26cff2c4c76f483d",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk606-Windows.pak",
+   "sha256": "11628bdaca4732242d727e01bb1d9a414b8332feb8eb6005fe64d3784af45866",
+   "bytes": 7615
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk606-Windows.ucas",
+   "sha256": "5c92c94ab597df55e6ab701624e5546b33a93381ecd3c0e7e6b2deb354426787",
+   "bytes": 560666864
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk606-Windows.utoc",
+   "sha256": "7a1e9b9af7c250c070ead3bd65bf151ce210e15387f83cf79b93de4cce2d8b22",
+   "bytes": 284649
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk607-Windows_0_P.pak",
+   "sha256": "0b9e4848f5b4311c0cd465d9d2488f4f2fd9f473881e93cebfc432c2ec0aea65",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk607-Windows_0_P.ucas",
+   "sha256": "3e0affbc69fbfb0fb8cec09b5bdd5b21a5ba6b46c2ae0d0d31e7d47cb200ad03",
+   "bytes": 23136
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk607-Windows_0_P.utoc",
+   "sha256": "e167dc412493d5ef6da2396fb99e54598e4755481897c7cd40b001e4ecbe0bed",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk607-Windows.pak",
+   "sha256": "6595036b044b4a57c22c862f5b699eeef4f1f8dc368170cd1f1213cb9498cb4d",
+   "bytes": 4706
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk607-Windows.ucas",
+   "sha256": "bd23c01a2fc5b605849c1cb1680da91c309606570ad42bed3798dd316e878015",
+   "bytes": 349889120
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk607-Windows.utoc",
+   "sha256": "c0f324aaf07fab9b87819f0781a32f192c0dcec5d7b026fcfc4da4c7f3372951",
+   "bytes": 218967
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk608-Windows_0_P.pak",
+   "sha256": "67a1bcddc5ee64cb3084cbb14328edb6077d14ac6e4367cdfbbaf3a12038d3f8",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk608-Windows_0_P.ucas",
+   "sha256": "5f8561486e5df0216b09723e9a6028bf630a47adebd5b150d9bc072c6711f761",
+   "bytes": 26736
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk608-Windows_0_P.utoc",
+   "sha256": "6c326ab031d7ecc41f0620f6475c7c23f477b634fdb049f81b8df22173cc0aff",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk608-Windows.pak",
+   "sha256": "64cfcc763d45ccd154aad448463ca9863f176757d080e17945c64efb14e2cb0f",
+   "bytes": 4144
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk608-Windows.ucas",
+   "sha256": "fa0232417357d5d4296e046ef346d2c514ffec020b5af3ab415cdf4f6fea13d6",
+   "bytes": 536043632
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk608-Windows.utoc",
+   "sha256": "d8ba09e40c0d5f0fd336d20a0b11d4da7a3f302817f28a5016a29b289c20cf1b",
+   "bytes": 245852
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk700-Windows_0_P.pak",
+   "sha256": "fd4c9561147b7fbb16f0d9ddc522d1247e51e9c6645838621489ccccf31ebcce",
+   "bytes": 59240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk700-Windows_0_P.ucas",
+   "sha256": "071870e7e305f2fe546eaf230f3b1d7cff0f454649e6f0b7f22c509736bef5e9",
+   "bytes": 3374384
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk700-Windows_0_P.utoc",
+   "sha256": "63c08effe689095bacbf3211a5aec20b7b287363bd013ca2b49578277137ee5e",
+   "bytes": 6094
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk700-Windows.pak",
+   "sha256": "62a17d31d8998bf4d9c295a6852db31cc3848b7e7b39b61d2c1b38db3aa94ae9",
+   "bytes": 59186
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk700-Windows.ucas",
+   "sha256": "d62f0cf4928fb79c45b8372eb9c2b69a2be32aca1070e824db0105279e89df26",
+   "bytes": 540885504
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk700-Windows.utoc",
+   "sha256": "a0562515dfae2b193d148eb71a394e36f8e521088167cb4ed89b5145f8abc0d7",
+   "bytes": 1527018
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk800-Windows_0_P.pak",
+   "sha256": "57d910cbede3618328912e49d2d8bea6ab48dbcaf7d64fc7c7bab80188e507f8",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk800-Windows_0_P.ucas",
+   "sha256": "b5b89fbbcb7ac1da08719facab31fe1559e2ce4783aa21219f04f12f0cf9a293",
+   "bytes": 12514656
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk800-Windows_0_P.utoc",
+   "sha256": "d5c5dad959a66003e0f325eb40ffb6d504b03eb5e5c1bc7a7425983686523ca8",
+   "bytes": 57440
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk800-Windows.pak",
+   "sha256": "539941e61d8318afd794cf84496c57317e233d26bf51027afc36702bb791ce43",
+   "bytes": 21424
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk800-Windows.ucas",
+   "sha256": "ffea7506ad0bf46d0dc7ae5f1e64c31ce6118dbd23564f14ca6fb5d64cdbb3e6",
+   "bytes": 3938208096
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk800-Windows.utoc",
+   "sha256": "366e979cda5640d08b7f45b3bed5898413117e001e68bb9fb5bd64d591df2d31",
+   "bytes": 3327212
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk900-Windows_0_P.pak",
+   "sha256": "50b0aa841e9f10f5cd84d34d147f88a4cffa5134435a940c1ed0cc347fe2f1cd",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk900-Windows_0_P.ucas",
+   "sha256": "ac215dc7ce4540254b9b2bca9a492a03ee7b63caf03203c7fa1d27ccf79322dc",
+   "bytes": 8992
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk900-Windows_0_P.utoc",
+   "sha256": "de4ef09668aba42a25d9efa5b231f7dc6afad7e525b9204612ec00c6953117ae",
+   "bytes": 240
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk900-Windows.pak",
+   "sha256": "af9667ef921d1c8c70583554c463c1c81e9455ddf4ec7e28562eaf2c4c10261d",
+   "bytes": 2447
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk900-Windows.ucas",
+   "sha256": "21ebf952652db37ba2a09c51b5524970c21b91855b34d819a900004a2483d426",
+   "bytes": 42167072
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk900-Windows.utoc",
+   "sha256": "6e99800860d3aeb1cbcb55cf9e4294d288bf9c0963ea3b306ebe93b78e33aa9b",
+   "bytes": 48504
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/DLSS/Binaries/ThirdParty/Win64/nvngx_dlss.dll",
+   "sha256": "e88a27b9629c1cd3a51bf25c605def1798c44d038267c520830e23d5959c985b",
+   "bytes": 29981808
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/DLSS/Binaries/ThirdParty/Win64/nvngx_dlssd.dll",
+   "sha256": "6795a75b878daf319ff55e29b1609492bf93d4da7879a8927f6de88604aefcdf",
+   "bytes": 28548208
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/sentry-unreal/Binaries/Win64/crashpad_handler.exe",
+   "sha256": "8bb834bd0a16b94bf230c43e147546dabda5549e3704d7ec32de3403ee9e731f",
+   "bytes": 1105896
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/sentry-unreal/Binaries/Win64/crashpad_wer.dll",
+   "sha256": "8cd681921c451bb6e78a2ab55cfff44c85c22e37ea78671280796b9ebe11b17b",
+   "bytes": 48616
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/sentry-unreal/Binaries/Win64/sentry.dll",
+   "sha256": "a8a6cee7e76447df9e040b96ae3a30bd7c713855a497af1c681da836a22adaa7",
+   "bytes": 553960
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/SteamAudio/Source/SteamAudioSDK/lib/windows-x64/GPUUtilities.dll",
+   "sha256": "5087fdd97d1b604019865338cb3be8ca37be57b3ca0a1c96e4b3ae7b586980d8",
+   "bytes": 82920
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/SteamAudio/Source/SteamAudioSDK/lib/windows-x64/phonon.dll",
+   "sha256": "3b3d8bb8dd3f9426fa63325dd343cee615dc02b5033bc3959bd8a52c3d15d1a6",
+   "bytes": 52949480
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/SteamAudio/Source/SteamAudioSDK/lib/windows-x64/TrueAudioNext.dll",
+   "sha256": "ff5ea539648dde1192d6e5a6b2d39ccdf73f595c86ebf65a7ffc183979cbce09",
+   "bytes": 1782760
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/Ak3DAudioBedMixer.dll",
+   "sha256": "7b9b6e597a9a66eb5dcc97d701dcf4dde115a028a91e7b816703f4a9e625d0d8",
+   "bytes": 1216808
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkAudioInput.dll",
+   "sha256": "c47766eb0d8c0ca8bca13037ccfe5fab532ee55955f78ffdd72381188231a524",
+   "bytes": 1223464
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkCompressor.dll",
+   "sha256": "64affa0df5e12e6e617aae08c8d03f056d4aee0d0823e96a31d6ce37bf358603",
+   "bytes": 1247016
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkConvolutionReverb.dll",
+   "sha256": "e9cf60b5755e7d3f7c661114c06e60ad839b51033d28b1976f88166a953f906c",
+   "bytes": 1379112
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkDelay.dll",
+   "sha256": "8a130c46ac9bc5a3400c3a85f17cd26b43efd0d3f2915ea9e605a74e0a1fb521",
+   "bytes": 1227048
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkExpander.dll",
+   "sha256": "ce1340170b69bad0ee1d90c1f8b4341994b98203cf7e38c70ca0bdb2692d1afc",
+   "bytes": 1247016
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkFlanger.dll",
+   "sha256": "8a104bdf0d6fc70f8b9fc3ddaa293f2e5e3e09edd6e7e628214aba0e9fe9073d",
+   "bytes": 1262896
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkGain.dll",
+   "sha256": "d33646e6233298dd2510a0fb564ed2ffb07eca59410a3043c31f92e5b7b4602b",
+   "bytes": 1220912
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkGuitarDistortion.dll",
+   "sha256": "c5a3cff57d61a09ce3ddeb91e9e77582e0622988fbe902118d1a0f9491bc1d4d",
+   "bytes": 1276712
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkHarmonizer.dll",
+   "sha256": "0a790fc36f6de4f94ee941d13e7d838101745147f08e46196e641ef99a63b88e",
+   "bytes": 1379624
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkImpacter.dll",
+   "sha256": "dbd7318d4f3725ce4a27443e88d391b8f74a89ca85d1291187ce5a3871b0b463",
+   "bytes": 1326384
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkMatrixReverb.dll",
+   "sha256": "4371fbb7c04141c293e3c16cf9ec37f99017b22e2877a9903841d6d703972e39",
+   "bytes": 1303344
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkParametricEQ.dll",
+   "sha256": "4ff4a9c0415b6b17dede0b83b2c6737a6c9a5f3e915bf1a65bdbabb4d1b0e136",
+   "bytes": 1259304
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkPeakLimiter.dll",
+   "sha256": "10457a8c2c2dff26089028e9bff8cb9df5f6df2c90f9ca135124923c979ca0c7",
+   "bytes": 1232688
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkPitchShifter.dll",
+   "sha256": "73a14865a873cfcab075b7cb0da1a7932e305325e3979b5b7736e45647df7c61",
+   "bytes": 1270568
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkRecorder.dll",
+   "sha256": "b398432ece50e60240c6936e75b5bb256a8f29d676e5422391831f07fb9ea4e7",
+   "bytes": 1229616
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkRoomVerb.dll",
+   "sha256": "9ccb886c04ea228f18ed2295fb68edef3e0be6c5b2c73d6cad4eba06b035bfa8",
+   "bytes": 1379624
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkSilenceGenerator.dll",
+   "sha256": "03ec3cbf838c35488249bbf8b6d8e45572b46f8e4f392fdddb056ef1f0c2c9e8",
+   "bytes": 1210664
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkSineTone.dll",
+   "sha256": "76a8a8b402feaf22b94f02ac5172833f9570a8ce02d0ea47a0bbbf59bf879c1e",
+   "bytes": 1221928
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkSoundEngineDLL.dll",
+   "sha256": "9fa9087f261087f46f337b4ddaef6d3f8164180c5c77f4b49b5ab79204c7d73f",
+   "bytes": 7071024
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkStereoDelay.dll",
+   "sha256": "af05f0e8b5b704097c0617b9bbfcb72a53f18139c6774e98426bb8c65aa919c5",
+   "bytes": 1282856
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkSynthOne.dll",
+   "sha256": "8382c3a68f61ca7bae536566c4ec6c4078c2572c523b681502c1e05ab7518d89",
+   "bytes": 1292584
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkTimeStretch.dll",
+   "sha256": "0dca1d51c2567c2c7747e85690edb651981f5ee622e24acad03a42d88d1d083e",
+   "bytes": 1392424
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkToneGen.dll",
+   "sha256": "5ff87a2f69d1043428adfea9223086e726dc4a007648549037f8658bde84259e",
+   "bytes": 1254704
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/AkTremolo.dll",
+   "sha256": "03fea5e2935b0682c537241f8ec7906e1643e32413954f17ef588f6ffc75d9a9",
+   "bytes": 1257256
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/gmesdk.dll",
+   "sha256": "8ffd9e2885cb7d2a6bc8edc598b6b39e020a3e4fc8f6576b9964b3b23cb694d7",
+   "bytes": 3918848
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/MasteringSuite.dll",
+   "sha256": "0a97aece7621bf6db8d0ea1cc26d48b2f4beab0edc01bd25cb64f088a5010ffb",
+   "bytes": 1371440
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/MetaXRAudioWwise.dll",
+   "sha256": "33843973a2f6a2d7e05a46a3e8c2ad525940f24ed642d76c4311908d9250e2fd",
+   "bytes": 14927848
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/SteamAudioWwise.dll",
+   "sha256": "e33a592c5412b6342ba4bc9402106596270a2d34c85185d9fa35edd704ce7934",
+   "bytes": 1389056
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/TencentGME.dll",
+   "sha256": "11b9523da98b37854e141f5a76559c4239aa54761ff63e7bfd321914e7604b81",
+   "bytes": 1416496
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Debug/bin/WwiseProjectDatabase.dll",
+   "sha256": "539fb1a9d3395462ab10474e0f6e9b0c023608808ffa3df0d7da446a02862764",
+   "bytes": 5801256
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/Ak3DAudioBedMixer.dll",
+   "sha256": "88d99c62b6b5974e41dc737f9b71d2655641274a78e0587336190266fbacd0b0",
+   "bytes": 127784
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkAudioInput.dll",
+   "sha256": "bbff17e1c57694e8f21d798d2c80c7b23461fbee0193e9c14ace5aad4ade9f41",
+   "bytes": 132904
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkCompressor.dll",
+   "sha256": "45f316fe276516f35d49d76bef8030fefc2e38421c9fb8a31aefd2f8b2e999c1",
+   "bytes": 152360
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkConvolutionReverb.dll",
+   "sha256": "1d1693a8c7d8bec0e0bc1c80f82a75acbf47f4b5775494848c57ea99e7b2446f",
+   "bytes": 262440
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkDelay.dll",
+   "sha256": "f880dc9fc9227f04af6b6c7679827919b9c58d945b44e1498da1ece709de1eb0",
+   "bytes": 138024
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkExpander.dll",
+   "sha256": "2e0c0f2ccec31b8f346a9be51ab226f5672fc21cea4245988b8320f66d9280e0",
+   "bytes": 152872
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkFlanger.dll",
+   "sha256": "972f4eb91c71313504c6173c659020732d0e690a9b5fdee932899e3fc8f908a9",
+   "bytes": 160040
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkGain.dll",
+   "sha256": "3a98d543ee0bf0d64a437a14fce6e7b374b8a4e86ed64814033b8bf673e1c9d5",
+   "bytes": 132904
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkGuitarDistortion.dll",
+   "sha256": "a46f687512fcaf7d8809000f241ae958e1146c41daefc7f9f6d55e60575add62",
+   "bytes": 172840
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkHarmonizer.dll",
+   "sha256": "51f77420fd1652a0ca98ed8382c9e3f542941f79522898166c6b0ccb9b58fa70",
+   "bytes": 238888
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkImpacter.dll",
+   "sha256": "75c2907a581a82be7b099b0a2aaaf62d8b4dfdde579c8eba0fd78e7bf6943613",
+   "bytes": 234280
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkMatrixReverb.dll",
+   "sha256": "d29bc40b05a8e73b3193bbdc4559f356a3e8717702b71af6f80469d8097c3260",
+   "bytes": 197416
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkParametricEQ.dll",
+   "sha256": "d4aa650897ec1f1d7e3e85a0559c816faa6320b8282134c97cc3f84ddedcfd38",
+   "bytes": 160552
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkPeakLimiter.dll",
+   "sha256": "1da584e874f8e9d57eb4460430aa7c523fa7433a4710576b24cdbcfdbb50ce66",
+   "bytes": 141096
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkPitchShifter.dll",
+   "sha256": "21065e63e1b970642fc68a1da2e82a88158dd6845022afd9d17c3413f5e9da0a",
+   "bytes": 167728
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkRecorder.dll",
+   "sha256": "314e2a21ef8596926beb9c43f12c97c36fabcc7ad8bd49c28e7c6e8426b22bfb",
+   "bytes": 135464
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkRoomVerb.dll",
+   "sha256": "42404a7365e95210bd2bdb823c5d14bcfdce3cadb68f3eb3db76056df5c73d04",
+   "bytes": 250664
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkSilenceGenerator.dll",
+   "sha256": "edd799b06757f825872a4e10da21f592ed60a7cc9cf349e1f4ab6e50b722928b",
+   "bytes": 124208
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkSineTone.dll",
+   "sha256": "f6395c0b429b87d00042344c846292842533b1f087eb1e6c88a093af282b69a6",
+   "bytes": 132904
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkSoundEngineDLL.dll",
+   "sha256": "6cbcb49441e88d2ead648f5173c5e17c54524d7c9f5c2bb9a944ebe8ff078dfe",
+   "bytes": 2459944
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkStereoDelay.dll",
+   "sha256": "bdd4372ed39c0b2d563afae2e3966295608bf812081bbdcc57f71a4dfb6144af",
+   "bytes": 174376
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkSynthOne.dll",
+   "sha256": "f2c19392f222793a7694433778e0d0758c8fb880f3e73979fd36ea77672cb9fa",
+   "bytes": 178472
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkTimeStretch.dll",
+   "sha256": "7ff05c99d8fe812247f17c1c10f7bbe32b10551c42a9e1b3f842c12e68bc274f",
+   "bytes": 247080
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkToneGen.dll",
+   "sha256": "032480309138fd84dfd8ee313e2b81ec2ef93ddc9a68137ef5d4e0af204d18a6",
+   "bytes": 153896
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/AkTremolo.dll",
+   "sha256": "b5b8fc60a4c776061f67fc5fd534db234f8939a597d9015a2952f00d35dee302",
+   "bytes": 157480
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/gmesdk.dll",
+   "sha256": "8ffd9e2885cb7d2a6bc8edc598b6b39e020a3e4fc8f6576b9964b3b23cb694d7",
+   "bytes": 3918848
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/MasteringSuite.dll",
+   "sha256": "830a744cd6d369005efee64f0807abca42b254a82ee6f0ab76b9261fdf6391fe",
+   "bytes": 268072
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/MetaXRAudioWwise.dll",
+   "sha256": "bbfa6dc95f2e460d1210d5088b0fde4beb25a8c757b761037ed08abf13980cf9",
+   "bytes": 4718056
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/SteamAudioWwise.dll",
+   "sha256": "6e865f96d17459d38ed55b7a7db61e99bec02588124fcdbb24be12371c96f0a9",
+   "bytes": 154624
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/TencentGME.dll",
+   "sha256": "800749ee16cc9ddc321fe7cf22a69ebadf306c962a1e55bd8ae0d461e01bce3e",
+   "bytes": 249128
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Profile/bin/WwiseProjectDatabase.dll",
+   "sha256": "859a238e87ca69d3875a9803164cae26e507ce6ae61a0edce5927209fc3fdcf7",
+   "bytes": 955688
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/Ak3DAudioBedMixer.dll",
+   "sha256": "188689a368ce732d06f3818b8cc4b6ad1a8b161b5a5bd8d150bd3522145bc42f",
+   "bytes": 127784
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkAudioInput.dll",
+   "sha256": "4e4da8b20c4688fcc8219f9f154796e8472dc12680fef9af4d1b0781b1e9bdfe",
+   "bytes": 132904
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkCompressor.dll",
+   "sha256": "b4c853fcbf127d0cf48e54334ade5c5e196f8ad961ceee3e016367104b83c4df",
+   "bytes": 150824
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkConvolutionReverb.dll",
+   "sha256": "f7840eebb288af71267c0ce853da40a03745bef45b0ef5d05f6dc5d68f67f84a",
+   "bytes": 236336
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkDelay.dll",
+   "sha256": "6c99ea3e411ba49381f9d4b0a524e577970cad35f15842725e1d9a1471bd8f9e",
+   "bytes": 138024
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkExpander.dll",
+   "sha256": "df1b74de813b21717caeeb433b23428615758e596a7d4912e9e88afdea4dcd89",
+   "bytes": 150824
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkFlanger.dll",
+   "sha256": "3f9328737082b97a47ed89156b8de8ba8c429c847e2aa09f251cf342600c4643",
+   "bytes": 160040
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkGain.dll",
+   "sha256": "a6a62ce683ce441cb9233ad84b7307f6559634b716de0c96cee20697ad095c4d",
+   "bytes": 132904
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkGuitarDistortion.dll",
+   "sha256": "4b90c97c296c7098250c8091e81aea62e6f8f4015c0b32e9ee5517810dab3ea0",
+   "bytes": 172848
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkHarmonizer.dll",
+   "sha256": "a2bb1e02515c48304bfb6af6988a820855a30cd0339199ad9f9c85f6437bd695",
+   "bytes": 238896
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkImpacter.dll",
+   "sha256": "8b5e2c95267389bee5e71469e8a7ca44024a82cfdb3016bb9a6648ef646c3d72",
+   "bytes": 233768
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkMatrixReverb.dll",
+   "sha256": "268e2e8c42e4f00154bdbea96e46ea923c251b915baba112df34832bc356b3f8",
+   "bytes": 197416
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkParametricEQ.dll",
+   "sha256": "4530c5187db218cec770c5bce86ed44ebd533d39739055cdd3be7fbb14b81aa3",
+   "bytes": 160552
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkPeakLimiter.dll",
+   "sha256": "418f85fe3d3a0539e06f83082a38c9a1e56e561ff17ef58c6577f53a4a1983d4",
+   "bytes": 140584
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkPitchShifter.dll",
+   "sha256": "e812e7cbb58c2e7bd3e9b7b0ab38346e1b61e4066e948ee2816b1428e594a5b8",
+   "bytes": 167728
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkRecorder.dll",
+   "sha256": "c7a65706e63fb5c590410cbf0b5cadf1cac39e1751815657b8802b9a96be6c04",
+   "bytes": 135472
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkRoomVerb.dll",
+   "sha256": "fd2896f51355f0d39b9f2ba46c68322c53c8fc2391d0f72231f3a3e14abb65f7",
+   "bytes": 250664
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSilenceGenerator.dll",
+   "sha256": "8e205df8ac4e3879f49f70b365fbe481515bfdf2a55d1b84acba583c2239ef41",
+   "bytes": 124200
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSineTone.dll",
+   "sha256": "6772df3171e4576d5245c01b04a1292f5ea518569690f1cb15e917edbc6c4703",
+   "bytes": 132904
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSoundEngineDLL.dll",
+   "sha256": "dac2040e4890ea71580935078a5e98664f5f09ebb38c0ebfde32a24b4cbe57d4",
+   "bytes": 1862952
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkStereoDelay.dll",
+   "sha256": "073d1f174cd8ac0e05bea8d6aa8693aa8bb189e50a218ac7f63af849e92acebd",
+   "bytes": 174384
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkSynthOne.dll",
+   "sha256": "c068e2d11ca93d51af10411f44a0a3f9dad09be62a64c099051d50c24fbaaa10",
+   "bytes": 178472
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkTimeStretch.dll",
+   "sha256": "21ae01ced7688dc206d317b27c42a54251a6eb1e5c8404894eb6a411402a08d3",
+   "bytes": 247080
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkToneGen.dll",
+   "sha256": "c5eb77cc4e5d60e38ccfa6264710b1f4d140c9df7eb1c9c9020ea0e0c9a7987e",
+   "bytes": 153904
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/AkTremolo.dll",
+   "sha256": "61627e503323c5e12e66e078794eb8ded9f92b388437aa83773ca8009f68bd61",
+   "bytes": 157480
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/gmesdk.dll",
+   "sha256": "ba8b403fa23376b44386cc61952aaa9a24c1f1d69432b348f35289b4fdcb9c37",
+   "bytes": 3929576
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/MasteringSuite.dll",
+   "sha256": "004a570cd16bca2db06d782f0729c214b202d01d2c4620370dafe1ee649410c5",
+   "bytes": 260400
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/MetaXRAudioWwise.dll",
+   "sha256": "20e93f1c86eb350732904a2a3eb42c4ace113c74b202e9cc67ea64f4c6798488",
+   "bytes": 4717192
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/phonon.dll",
+   "sha256": "ca3dbc01dbc24492717011e80f6a51404ca143ae344ca660971d2c983f1e058d",
+   "bytes": 52950168
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/SteamAudioWwise.dll",
+   "sha256": "9c80a890f363f7830a8c380d30126b7ab856c7670dfd15a8716c8c645f2f6edc",
+   "bytes": 165352
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/TencentGME.dll",
+   "sha256": "1e4bf6f75b021db27ac7dc1a116cd2f69d55e0d39675d4437e86440343a39763",
+   "bytes": 239408
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/WwiseSoundEngine/ThirdParty/x64_vc170/Release/bin/WwiseProjectDatabase.dll",
+   "sha256": "14fd082895a6f1a9485a9b9216e72d00dcec7669ad2fa42e5d006dbd06de3245",
+   "bytes": 955688
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/XeSS/Binaries/ThirdParty/Win64/libxell.dll",
+   "sha256": "5ce63652eee5720203e0e41cc97eb45ee541c499c8a51d4bdb1e8fe4eaef4890",
+   "bytes": 359792
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/XeSS/Binaries/ThirdParty/Win64/libxess_dx11.dll",
+   "sha256": "249c87dea58aa9d6f6b5309d5acaf6b95e77bb8055735a3f162e3d24af086733",
+   "bytes": 156024
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/XeSS/Binaries/ThirdParty/Win64/libxess_fg.dll",
+   "sha256": "7fa2116e987a6fcc621e7be791461ca49988490ee3a4bc008ebb9796a057e1db",
+   "bytes": 45541752
+  },
+  {
+   "path": "Client/DungeonCrawler/Plugins/XeSS/Binaries/ThirdParty/Win64/libxess.dll",
+   "sha256": "a49f487f15a815c1242b659182cc9365b6aff2d94051d25d5379316bdb11a2dd",
+   "bytes": 77788528
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/chrome_100_percent.pak",
+   "sha256": "3f665b02bbe58d6423c2e86211bd8f074d8a36726438e639541ad695f8430b9b",
+   "bytes": 695026
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/chrome_200_percent.pak",
+   "sha256": "8152796c92c3481a546564be8f0b2ca90bf50d1bf4a141db166c90377239794d",
+   "bytes": 1094579
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/chrome_elf.dll",
+   "sha256": "82dbb5f567f8709ad64fa3a43801b8ca5d79b1e6b798bc5d9a844eabb3b5d944",
+   "bytes": 1370600
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/d3dcompiler_47.dll",
+   "sha256": "a05d04a270f68c8c6d6ea2d23bebf8cd1d5453b26b5442fa54965f90f1c62082",
+   "bytes": 4916840
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/dxcompiler.dll",
+   "sha256": "6ae4d40576b7dcfc9946d1a52e615c2c7d09646ec84e1c96e32e6a41bb722603",
+   "bytes": 20817896
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/dxil.dll",
+   "sha256": "6c37738cd2fb4d659b0f49dead8311ae75c93b8c6602b991c00e070f7be20bc1",
+   "bytes": 1508472
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/icudtl.dat",
+   "sha256": "9ae98c06cbb0ea43c5cd6b5725310c008c65e46072421a1118cb88e1de9a8b92",
+   "bytes": 10468208
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/libcef.dll",
+   "sha256": "e48e96deaeec289b394f681c6103c75dd4409185212f252fd8508c350fd4b882",
+   "bytes": 239993832
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/libEGL.dll",
+   "sha256": "8dacc789916be536471ef8d6bce3ed1a1b39d1bb9f69b4743613121f67385679",
+   "bytes": 536552
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/libGLESv2.dll",
+   "sha256": "87732683d7330b55b2c455b898d376639273fbfb42bb5e0f1884d1ca4ccde040",
+   "bytes": 8959464
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/resources.pak",
+   "sha256": "aa8d203d593ed170696eec09137e2421882f46273337a00d16c6b23e91de675e",
+   "bytes": 8683856
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/af.pak",
+   "sha256": "c514fe813e56c4767e9b190acca7a44d6f0f6d7c03dec6c4afb6586f0c89ebb7",
+   "bytes": 538998
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/am.pak",
+   "sha256": "fd641fb8513ea2b93a5f34f45a9a8af3596e73dd738207bcc07ecfbd398f4285",
+   "bytes": 866444
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ar.pak",
+   "sha256": "1d11e3b7cae4762d0c35dc83c331813f49a7f9bc492eb63cada01954af8a7d2a",
+   "bytes": 953918
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/bg.pak",
+   "sha256": "d2fa3f3e66113fbd7efe891eef6f66915e04dfa8aedbb162cebe27ee7db4d248",
+   "bytes": 987762
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/bn.pak",
+   "sha256": "a3f81cf087eb69c505243db32d36fce0f4266d074f22dd6e1742a1311cc8d5c5",
+   "bytes": 1269605
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ca.pak",
+   "sha256": "bc32492cbaa82d9de625548c79f03173ec4db4d3e25d2e5d3099a7d7231f8ff1",
+   "bytes": 612377
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/cs.pak",
+   "sha256": "3223737e45b3f06acd90d2ea6b923c99ef3a988f072234328f5cd337d428a219",
+   "bytes": 622919
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/da.pak",
+   "sha256": "a2960a7b635fc8a100e325b5ebe0bd696cccaa0af5d77ec1ea2ef3a7ad77471c",
+   "bytes": 567958
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/de.pak",
+   "sha256": "d7a8385e3e1bedd61d102be6b19d5e8cf09c814528cfd782c1d3bf62812690b8",
+   "bytes": 609935
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/el.pak",
+   "sha256": "889501de74431bc33ca326df8711c46e3def70cd82b1124a44524ee2829167c2",
+   "bytes": 1080416
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/en-GB.pak",
+   "sha256": "86c1766ba2e7b86f111445a1f57c5120e1be78a4b6e7b2e124dcd31116c7ccdb",
+   "bytes": 492124
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/en-US.pak",
+   "sha256": "fc44badc0f1ee3daa57d905a9e39ae3ee6dbd38049cbd944905630409038ff2b",
+   "bytes": 497015
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/es-419.pak",
+   "sha256": "d7088cd07d220af16275befc09c56c2524d4b63a424876ce2f7f5442f56dcaa3",
+   "bytes": 598355
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/es.pak",
+   "sha256": "270147cc81547477f181b5c6b75dd8cf46eb124de802de8eb2bc6855d2ef8fe8",
+   "bytes": 596806
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/et.pak",
+   "sha256": "21046ded9f9aab82bbc7ff1579fbc80b94bd6da09a3e4817188391d4af1c24be",
+   "bytes": 544221
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/fa.pak",
+   "sha256": "af1dd21b0aa302cbebc56d39abd8bcfda981734e04c7ab8040e905cbbbaa193c",
+   "bytes": 879421
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/fi.pak",
+   "sha256": "48a5e49251723e3e191c8502ff1b6dedf39e168ac252fcf535b36ad52e9ea8fd",
+   "bytes": 552657
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/fil.pak",
+   "sha256": "7117986303e4954ac39bb144ac76bacb450f7be68ae1fde970ee639ad39bd9d8",
+   "bytes": 624599
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/fr.pak",
+   "sha256": "4dee926b878d106a3599c1c884bb84dcdd7785836032384420f5fd0c76cea640",
+   "bytes": 646732
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/gu.pak",
+   "sha256": "9af5364f7cbe7ef972c0fb9b62bf2c13cb1a9ff4dde1d6fd2ffcacd088adb987",
+   "bytes": 1255599
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/he.pak",
+   "sha256": "ad956cf0f663b25c19907bb8737b2342704223ac79f8a85b7a3038d52e9afa7a",
+   "bytes": 777593
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/hi.pak",
+   "sha256": "6b2629ccdc38a3c14ee5de4eba558527bbc4c590c87cc9393f9b7e337b8e5efa",
+   "bytes": 1330999
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/hr.pak",
+   "sha256": "d2d55568886ef5bb2a073e619f8dbf98a3ff341ce5ba6f3f362224081cc0cdc8",
+   "bytes": 600581
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/hu.pak",
+   "sha256": "d3f6a1560e893042b92f40a56b5761790e94a78efda73a26a640dd21997443ae",
+   "bytes": 646489
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/id.pak",
+   "sha256": "8f84ac460c88e44518e2c5165d0758e8d0f2c6223cfb5ca6ad5507aae79f67bd",
+   "bytes": 535422
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/it.pak",
+   "sha256": "fd236c934edfae7fe10176f9d7a2293838d2cd59f54beb7af689cd61014a51c9",
+   "bytes": 594371
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ja.pak",
+   "sha256": "539e2195c7e7bbf7b2976e9b3b4950bc4a6616a590cf85678bd264387382de1c",
+   "bytes": 719063
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/kn.pak",
+   "sha256": "70d9698ad1cb9d78e1eab70e7e1161ca4216399969991922abd0edeae0ecbb01",
+   "bytes": 1424332
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ko.pak",
+   "sha256": "a21b8cb55ed43abd51fb2f97d40208be637b3cb2dae2f55b3abd210722e67951",
+   "bytes": 606589
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/lt.pak",
+   "sha256": "160b2da4626a0ce7570460ed48326352f25624753dcc6a6aa90c6906eca15eb5",
+   "bytes": 652194
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/lv.pak",
+   "sha256": "70e1736c8d1406513ccf47ad85eec64f46f2ada1a7aab1ddddeb049170152f14",
+   "bytes": 651016
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ml.pak",
+   "sha256": "7f42ec438ff13b97b775146033fce3ee33a73d0806e89b61f6f284a80e1c350b",
+   "bytes": 1479560
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/mr.pak",
+   "sha256": "7277f688e1773d68088ce48efabf2dde4386c7cc5cfc579a8e16806eb0e37989",
+   "bytes": 1223735
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ms.pak",
+   "sha256": "95d27fc7023e763c546bf19d9d214b1d1eaef1ea01dab23391fe5fba7361a674",
+   "bytes": 560048
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/nb.pak",
+   "sha256": "c135a7f5f35a3533a2da5666768cb78402580ecb41e1309eee580816a8a0ac28",
+   "bytes": 543051
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/nl.pak",
+   "sha256": "39bbe7e945c5cedf6a53f88fbc5c298a65e48192fe46c4e6a66c289b0869de1c",
+   "bytes": 562204
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/pl.pak",
+   "sha256": "9ad6f0c5b4c3f335b155251b07261f5241a29892667fa607817e48abeae19462",
+   "bytes": 627081
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/pt-BR.pak",
+   "sha256": "8e5466e2acbe6e350dc3b0752495dfa44eaf1da8e6054ffba9c320c4277c96d1",
+   "bytes": 587941
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/pt-PT.pak",
+   "sha256": "f193c222cfd9cd723dbd7839cf45c14b7749cde5527b552160df819c72b442c1",
+   "bytes": 592511
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ro.pak",
+   "sha256": "31c2568ba713ce7d9b2a784b8bce09b116408a5943171b2baf84b83a2cdd2801",
+   "bytes": 612678
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ru.pak",
+   "sha256": "8badbaff9761b5cfa26a409524c2c85f252ec2166449edb32246a2bee5f914b0",
+   "bytes": 1003077
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/sk.pak",
+   "sha256": "6491c4f1c9e8ad0a498cf2a5fe11467fd419fa105622977105915639341f1c27",
+   "bytes": 632482
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/sl.pak",
+   "sha256": "97b5ab48cc42512a693fa7887acc7d4f3ea5cdd9e6bbf334fa2940c922e121af",
+   "bytes": 607050
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/sr.pak",
+   "sha256": "d53039029b8b60ffca583896abe66e860016bf8b250df689bece5e17c2d86abc",
+   "bytes": 929699
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/sv.pak",
+   "sha256": "669fbcc98ccb78259f497e965efbf2ba38e5c0e5ad6d50c588f013c018e03d7a",
+   "bytes": 547471
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/sw.pak",
+   "sha256": "c8a7fe1af281b73985da58b66570150c4df27b0425f81068df6949799ada2769",
+   "bytes": 576117
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ta.pak",
+   "sha256": "4019bcfd216e224924e34cb879b8cec6d91fde49d4a362aede9120bc9355543e",
+   "bytes": 1475609
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/te.pak",
+   "sha256": "cd3a666d5f0091ac4c6f065b45ab21a30a9fe2a1073f8c6bf6192f123ad8156c",
+   "bytes": 1361935
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/th.pak",
+   "sha256": "114d7a817a0c73f2d0bff438eb6a076ad76a8bfb2c561e542aeb699cbf1298ef",
+   "bytes": 1144623
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/tr.pak",
+   "sha256": "982728b531abdb1c2e33fc65203bb20e3abac226674b4611d8d609a82a483cb2",
+   "bytes": 587129
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/uk.pak",
+   "sha256": "54e5c7d4cb654c880c54051b35ec108dff28621afcc896a7d227d3b01a98c60b",
+   "bytes": 1001189
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/ur.pak",
+   "sha256": "04a50bcbedd0760bb9c6e0628d8e520d58e8f9e9655c76349bceea5a891783d5",
+   "bytes": 872334
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/vi.pak",
+   "sha256": "f87b6a8530ffa5760367c62260b6bceaeb9148f58ad4041222dbd9592488299e",
+   "bytes": 695768
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/zh-CN.pak",
+   "sha256": "dc5703f8267b4343a9d8e6acf5b82a4a52559f494c4555aded02f29cf20ed631",
+   "bytes": 503346
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/Resources/locales/zh-TW.pak",
+   "sha256": "ccaf09ef99e6feda260aee9cd073bd7513223f770422d799d7490a6f16f44fc5",
+   "bytes": 500142
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/snapshot_blob.bin",
+   "sha256": "e8a4351c04b18aef318612989c147e2878082306094e39349fb0fea8711a19a0",
+   "bytes": 313526
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/v8_context_snapshot.bin",
+   "sha256": "b443db3a84c0c020e1ceeeb355018d6589eb8ef5b48e110ef6e02fd723781d78",
+   "bytes": 665981
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/vk_swiftshader.dll",
+   "sha256": "428f1d14000efbc18048c65223385efc7ba85e9a1816814ce2b31c48cab2419f",
+   "bytes": 5572584
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/CEF3/Win64/128.4.13+ge76af7e+chromium-128.0.6613.138+v2/vulkan-1.dll",
+   "sha256": "7eac2bbf5297d39fe523418763686d9ace2c1976559229cdcfe1cd40d5e90c7b",
+   "bytes": 930792
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll",
+   "sha256": "4b803d0bfa5d360cfcb3237d260226743d2255eacf6a98615334fb55deb7cf88",
+   "bytes": 2221984
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/MsQuic/v220/win64/msquic.dll",
+   "sha256": "150963f4a05ffddc9a8498ae0ec4ddf5bed762a83b6ad089d2fd8d499101c7ea",
+   "bytes": 2536368
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll",
+   "sha256": "4177e09de4bbcc168deeb4f2d88f8961fe98009fae8046d08b418e725414de42",
+   "bytes": 5788312
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll",
+   "sha256": "d43a837452f4cd8ed4d54a57b239eff28c3e184a4266b76eca57fdaf0549f2b4",
+   "bytes": 59880
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/Steamworks/Steamv164/Win64/steam_api64.dll",
+   "sha256": "eb17909a76668cf9ae0b92a618a34a50f6c73d3a6787cb4dd8ce36a8b10bfb75",
+   "bytes": 317080
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll",
+   "sha256": "486c09c4c67f13e2666dd134be06df9b9ceaa03995626ec77f92e3ba674e9c69",
+   "bytes": 1724904
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll",
+   "sha256": "c8eb1c124e2230af40149dbd70cff05bff061c0c20fd5f588898e9840bac1723",
+   "bytes": 48616
+  },
+  {
+   "path": "Client/Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll",
+   "sha256": "0e01f400baa09694cacfd2cfbff0d721c17b56785d2d6e29b6fdd117f70ccc1e",
+   "bytes": 847440
+  },
+  {
+   "path": "Client/Engine/Binaries/Win64/CrashReportClient.exe",
+   "sha256": "813825ab3563c6102b1500adb4dc2d3c174771285f6f301e40282c6330e34cec",
+   "bytes": 25978344
+  },
+  {
+   "path": "Client/Engine/Binaries/Win64/D3D12/x64/D3D12Core.dll",
+   "sha256": "560f9574372a52ab66ad95ee1222f1eb4c9f6161d8f6b7b025d89f684b07246c",
+   "bytes": 4821064
+  },
+  {
+   "path": "Client/Engine/Binaries/Win64/D3D12/x64/d3d12SDKLayers.dll",
+   "sha256": "bcec9e1315fb4dbc767371926fb5eb8281de1b3ab1fb530a636b3c193a9a2bbd",
+   "bytes": 4932640
+  },
+  {
+   "path": "Client/Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll",
+   "sha256": "9c498fe31c8df1d9085dfa9c71c6d50ec6b569acdb29f1decb97be105b6341dc",
+   "bytes": 19531704
+  },
+  {
+   "path": "Client/Engine/Binaries/Win64/EpicWebHelper.exe",
+   "sha256": "c431a22b4c0eee525439228e2b41f999d5769c76662c9dd66836a4b590976f9f",
+   "bytes": 4808680
+  },
+  {
+   "path": "Client/Engine/Binaries/Win64/tbb12.dll",
+   "sha256": "facf865d48af524f3e05241790247bd170cf83b502e633ed10ac2ae0a520f094",
+   "bytes": 342504
+  },
+  {
+   "path": "Client/Engine/Binaries/Win64/tbbmalloc.dll",
+   "sha256": "d83e90bbe547e01085bb0feced613fab0b420d3f3587e456f89b6162ca2fb6e9",
+   "bytes": 117224
+  },
+  {
+   "path": "Client/Engine/Config/StagedBuild_DungeonCrawler.ini",
+   "sha256": "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5",
+   "bytes": 3
+  },
+  {
+   "path": "Client/Engine/Content/Renderer/TessellationTable.bin",
+   "sha256": "edc4f3b628a139c5e185bbaeca661c95c1f427368d3b92892c5cff36c56dd941",
+   "bytes": 259568
+  },
+  {
+   "path": "Client/Engine/Content/Slate/Cursor/invisible.cur",
+   "sha256": "fef3980fa567e9c45d5d8dcaa432a2c1a3f3bb17fe67d7ab198164f56c142aa1",
+   "bytes": 326
+  },
+  {
+   "path": "Client/Engine/Content/SlateDebug/Fonts/LastResort.tps",
+   "sha256": "1a89a055e643272d999b80b89e7ae84083bd2bbd5fdd5c131b386fb1056be0d9",
+   "bytes": 916
+  },
+  {
+   "path": "Client/Engine/Content/SlateDebug/Fonts/LastResort.ttf",
+   "sha256": "fff0f8de0b868b964950fe97c9b60f893e9bc85a4f90b3629c5693db058b97b9",
+   "bytes": 5395052
+  },
+  {
+   "path": "Client/Engine/Programs/CrashReportClient/Content/Paks/CrashReportClient.pak",
+   "sha256": "da7788393e92ee9b485ad76f604b30e857de41de0f81cc3a742e422a72352d6d",
+   "bytes": 32966375
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3723-Windows_3_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3723-Windows_3_P.ucas",
+   "sha256": "3d2773945f729a3d7f6d3286d0ce70aa02b7d2b13b8f336f6d67de45ae193d23",
+   "bytes": 310976
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3723-Windows_3_P.utoc",
+   "sha256": "e718cea8edd4e985f2ace0dcf9187045ef2f2bf494611e4493d49ad1965522e0",
+   "bytes": 1185
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3724-Windows_4_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3724-Windows_4_P.ucas",
+   "sha256": "c0c063b55a2bc1e80f90a38c5007c15f0bbaec25aa146ce7863f1f6c8f88bd58",
+   "bytes": 22752
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3724-Windows_4_P.utoc",
+   "sha256": "8527b89dad32e2b2f33dc1dc3266446676115bb9ab49d21f2da7fbf8c471bdaf",
+   "bytes": 390
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk4726-Windows_5_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk4726-Windows_5_P.ucas",
+   "sha256": "8a94e4585b8cad4ceaf621399f00d39f03b8b48074025f524b62f09f4ab165d6",
+   "bytes": 12048
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk4726-Windows_5_P.utoc",
+   "sha256": "9cbbec010aab185abbfc9b02c6f17724c277d71a9392c01c807377e0af97b6b8",
+   "bytes": 520
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3728-Windows_6_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3728-Windows_6_P.ucas",
+   "sha256": "f5d0b293419d706f42f73ba95625f07194a877b83774a2cd3a53843513f37994",
+   "bytes": 55088
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3728-Windows_6_P.utoc",
+   "sha256": "6437b172f8f2bb8c73f94ceb97da7d9d29f346ac5e23561a3b311ba5d46fb961",
+   "bytes": 609
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3731-Windows_9_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3731-Windows_9_P.ucas",
+   "sha256": "debe4ac4671e080ba177de214a4da03c020b2bbf9b4841bc59cadd6097ddb64c",
+   "bytes": 144176
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3731-Windows_9_P.utoc",
+   "sha256": "943dc86345d32dddbf702185e5fe31e3a81173c414883ba0d51de9cb1ed5fd53",
+   "bytes": 701
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3744-Windows_22_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3744-Windows_22_P.ucas",
+   "sha256": "1c76f5d7b2db1a7d2835d90fe9146e130360f9abbb2521894e41967e03a6f161",
+   "bytes": 49301919
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3744-Windows_22_P.utoc",
+   "sha256": "56ce7a51cdb7c8217ff27f9690710f2cca87721bcd20f377497d8c09c2575b58",
+   "bytes": 263776
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3716-Windows_3_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3716-Windows_3_P.ucas",
+   "sha256": "70f679701cc1ab954973cb03cbd29eabca877f05c63646d6ee2cd767fec0db7e",
+   "bytes": 116863
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3716-Windows_3_P.utoc",
+   "sha256": "ec01a6d358602fd72f6be8c7dc6990937535310a906e71d134575b15c2bd5ad9",
+   "bytes": 582
+  },
+  {
+   "path": "Client/DungeonCrawler/Binaries/Win64/DungeonCrawler.exe",
+   "sha256": "77e546488467f97aa6995cf83563b0b59eb303308085f67e6be2bb2bcce4650e",
+   "bytes": 285827072
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3722-Windows_3_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3722-Windows_3_P.ucas",
+   "sha256": "d6553fa4fd03f9e332a447bc94587bf3bdb850b6be87650544a7c893b60947cd",
+   "bytes": 62153
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3722-Windows_3_P.utoc",
+   "sha256": "8174a0b0110a9d6ecb57c7b88160e9414f801ac1342cf9c941a2cd3a5af1c010",
+   "bytes": 653
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2810-Windows.ucas",
+   "sha256": "0b862a275719e60709c7d17875e1452a8cf036c0d0729fdb240b114f606ba2f6",
+   "bytes": 836724
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2810-Windows.utoc",
+   "sha256": "aa1dad5ecef81f79d490534014d1c3f15298e1e1c0a569e372b41b598d25d409",
+   "bytes": 987
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2893-Windows_0_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2893-Windows_0_P.ucas",
+   "sha256": "0b606e605206536ee116e158e2a288c61f9523c1b1ca529d4ed67da4f103be8f",
+   "bytes": 1118
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2893-Windows_0_P.utoc",
+   "sha256": "4f7492a63967a941a12b5303bbd45036628f3e39cf371f513d8360cf5ee2bf8f",
+   "bytes": 562
+  },
+  {
+   "path": "Client/DungeonCrawler/Config/Tags/DndCraftStones3712.ini",
+   "sha256": "24ce02160d8b3fcbe6166476765ca136b5a99bccac60ea46319ef32f712162b4",
+   "bytes": 284
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2895-Windows_1_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2895-Windows_1_P.ucas",
+   "sha256": "231cf1825216548701767778fd035f7e7013bb7536d3c0fd9fcdd9c2d563a112",
+   "bytes": 12043
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk2895-Windows_1_P.utoc",
+   "sha256": "d3bba989f744a98d22574d2cea4bc4457583e0a131f031973aeddfbf9853770d",
+   "bytes": 520
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3671-Windows_1_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3671-Windows_1_P.ucas",
+   "sha256": "9d0cf7d3b00c8cda644942e73c1f84ea98040d6e71fe494224483dfcf08eb073",
+   "bytes": 9931
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3671-Windows_1_P.utoc",
+   "sha256": "f0ed3320c96f7fbf3aa9499b82614c46f477e9509472d8fc5cb5564a8779d62b",
+   "bytes": 476
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3692-Windows_2_P.pak",
+   "sha256": "ef29eaf11272d9526b3975edb8492270079f641c8b9c254178350d2cdda987f7",
+   "bytes": 365
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3692-Windows_2_P.ucas",
+   "sha256": "3e997be3652f8fc63475489d0db055db7c20772c34c62220decea93f67f1939a",
+   "bytes": 116372
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3692-Windows_2_P.utoc",
+   "sha256": "0e156f6e4d5557c1db543511270918afab7c07eaba66029715bf6be1a252eb1f",
+   "bytes": 582
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3709-Windows_0_P.pak",
+   "sha256": "de504da7095b6d0e007b9abece3b12f07147fdba6852cdd81c400445ec1ccc8c",
+   "bytes": 339
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3709-Windows_0_P.ucas",
+   "sha256": "3668ae718f084624c51f1fca8e5f56e052bbc1e5a6ac40704a982458b8b1642b",
+   "bytes": 952
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3709-Windows_0_P.utoc",
+   "sha256": "c3da8793043ed37ae847e908d5c635f65ada51a99e3f98ed9b67674ae7ad70d2",
+   "bytes": 549
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3712-Windows_0_P.pak",
+   "sha256": "de504da7095b6d0e007b9abece3b12f07147fdba6852cdd81c400445ec1ccc8c",
+   "bytes": 339
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3712-Windows_0_P.ucas",
+   "sha256": "e9cbb6b3bf432cbf2566401021a6e2ccd3a42bbc4dfd37f3e0788260fb268f5f",
+   "bytes": 234207
+  },
+  {
+   "path": "Client/DungeonCrawler/Content/Paks/pakchunk3712-Windows_0_P.utoc",
+   "sha256": "64297cb52f02dac47034b7ff4d1365bf0b52c33e5dcb2404f28e1ce72c929261",
+   "bytes": 2508
+  },
+  {
+   "path": "Core/World.bin",
+   "sha256": "109182193b0d5decb50b6b8f156a85cd1bbc30257eac78b44eedf043f38b6c94",
+   "bytes": 2119235
+  },
+  {
+   "path": "Core/node.exe",
+   "sha256": "c817b866ab733d09e1a996acda3ce713fb6aa57cb950a276f94da5836998bd62",
+   "bytes": 94278448
+  }
+ ],
+ "required": {
+  "DarkRg.exe": "630297bb0c83cf2ce6c1c4361408a9e1b357938a177d617cfb1b7f1fb1bed14a",
+  "Core/Adventure.dll": "869ec52d676d7eb301df94b452ffd8d556259a066b375001283a76fcb43091b9",
+  "Core/Node-LICENSE.txt": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+ },
+ "modules": [
+  "runtime/lower-floor-3744/backend/src/server.cjs",
+  "runtime/lower-floor-3744/backend/src/protocol/schema.cjs",
+  "runtime/lower-floor-3744/backend/src/protocol/wire.cjs",
+  "runtime/lower-floor-3744/backend/src/store/store.cjs",
+  "runtime/lower-floor-3744/backend/src/store/passives/index.cjs",
+  "runtime/lower-floor-3744/backend/src/store/loadout-rules.cjs",
+  "runtime/lower-floor-3744/backend/src/store/native-perk-catalog.cjs",
+  "runtime/lower-floor-3744/backend/src/store/native-skill-catalog.cjs",
+  "runtime/lower-floor-3744/backend/src/store/native-class-preparations.cjs",
+  "runtime/lower-floor-3744/backend/src/store/inventory-rules.cjs",
+  "runtime/lower-floor-3744/backend/src/store/native-item-materialization.cjs",
+  "runtime/lower-floor-3744/backend/src/store/healing-materialization.cjs",
+  "runtime/lower-floor-3744/backend/src/store/native-affixes.cjs",
+  "runtime/lower-floor-3744/backend/src/store/native-supplies.cjs",
+  "runtime/lower-floor-3744/backend/src/store/jeweler-affixes.cjs",
+  "runtime/lower-floor-3744/backend/src/store/stash-pages.cjs",
+  "runtime/lower-floor-3744/backend/src/store/local-gold.cjs",
+  "runtime/lower-floor-3744/backend/src/store/stash-sort.cjs",
+  "runtime/lower-floor-3744/backend/src/store/gold-container.cjs",
+  "runtime/lower-floor-3744/backend/src/store/collector-sale.cjs",
+  "runtime/lower-floor-3744/backend/src/store/collector-prices.cjs",
+  "runtime/lower-floor-3744/backend/src/store/collector-related-stock.cjs",
+  "runtime/lower-floor-3744/backend/src/store/match-inventory-capture.cjs",
+  "runtime/lower-floor-3744/backend/src/store/merchant-courier-checkout.cjs",
+  "runtime/lower-floor-3744/backend/src/store/native-item-identity.cjs",
+  "runtime/lower-floor-3744/backend/src/store/courier-room.cjs",
+  "runtime/lower-floor-3744/backend/src/store/courier-journal.cjs",
+  "runtime/lower-floor-3744/backend/src/store/courier-visit.cjs",
+  "rglike/entry/barbarian-entry.cjs",
+  "framework/layout/slot.cjs",
+  "runtime/lower-floor-3744/backend/src/store/merchant-courier-presentation.cjs",
+  "runtime/lower-floor-3744/backend/src/app/application.cjs",
+  "runtime/lower-floor-3744/backend/src/app/lobby-pages.cjs",
+  "runtime/lower-floor-3744/backend/src/app/pages-merchant.cjs",
+  "runtime/lower-floor-3744/backend/src/app/pages-market.cjs",
+  "runtime/lower-floor-3744/backend/src/app/pages-season.cjs",
+  "runtime/lower-floor-3744/backend/src/app/pages-social.cjs",
+  "runtime/lower-floor-3744/backend/src/app/pages-shop.cjs",
+  "runtime/lower-floor-3744/backend/src/app/pages-stats.cjs",
+  "runtime/lower-floor-3744/backend/src/app/stash-pages.cjs",
+  "runtime/lower-floor-3744/backend/src/protocol/frame.cjs",
+  "runtime/lower-floor-3744/backend/src/app/collector-sale.cjs",
+  "runtime/lower-floor-3744/backend/src/app/gold-container.cjs",
+  "runtime/lower-floor-3744/backend/src/app/custom-room.cjs",
+  "runtime/lower-floor-3744/backend/src/app/dungeon-directory.cjs",
+  "runtime/lower-floor-3744/backend/src/protocol/codec.cjs",
+  "runtime/lower-floor-3744/backend/src/app/native-handoff.cjs",
+  "runtime/lower-floor-3744/backend/src/app/world-endpoint.cjs",
+  "runtime/lower-floor-3744/backend/src/app/character-defaults.cjs",
+  "runtime/lower-floor-3744/backend/src/net/lobby.cjs",
+  "runtime/lower-floor-3744/backend/src/app/local-account-name.cjs",
+  "runtime/lower-floor-3744/backend/src/app/world-service.cjs",
+  "runtime/lower-floor-3744/backend/src/app/tutorial-inventory-control.cjs",
+  "runtime/lower-floor-3744/backend/src/app/tutorial-live-input.cjs",
+  "backend/src/app/tutorial-live-input.cjs",
+  "tools/map-ui-3701-publish-layout.cjs",
+  "tools/ruins-layout-generator/index.cjs",
+  "runtime/lower-floor-3744/backend/src/app/class-preparations.cjs",
+  "framework/layout/publish.cjs",
+  "framework/layout/index.cjs",
+  "framework/layout/catalog.cjs",
+  "framework/layout/campaign.cjs",
+  "framework/generation/grades.cjs",
+  "rglike/ruins/layout.cjs",
+  "framework/core/bridge.cjs",
+  "framework/core/session.cjs",
+  "framework/core/spatial.cjs",
+  "framework/generation/index.cjs",
+  "framework/core/protocol3744.cjs",
+  "framework/layout/stair-points.cjs",
+  "framework/layout/portal-points.cjs",
+  "framework/core/diagnostics.cjs",
+  "rglike/core/plan.cjs",
+  "rglike/traits/catalog.cjs",
+  "rglike/gear_pool/offers.cjs",
+  "rglike/gear_pool/consumables.cjs",
+  "rglike/gear_pool/plan.cjs",
+  "rglike/gear_pool/rolls/index.cjs",
+  "rglike/gear_pool/rolled_card.cjs",
+  "rglike/gear_pool/affix_text.cjs",
+  "runtime/lower-floor-3744/backend/src/app/tutorial-abandon.cjs",
+  "runtime/lower-floor-3744/backend/src/app/lobby-start.cjs",
+  "rglike/entry/gear-prepare.cjs",
+  "rglike/ue_gear/prepare.cjs",
+  "rglike/server/terminal.cjs",
+  "rglike/controller/archive-evidence.cjs",
+  "rglike/ue_exit/read-result.cjs",
+  "rglike/controller/Read-RglikeSettlement3745.cjs",
+  "runtime/lower-floor-3744/backend/src/store/rglike-settle-run.cjs",
+  "runtime/lower-floor-3744/backend/src/app/tutorial-death.cjs",
+  "rglike/server/restart/recover.cjs",
+  "rglike/server/restart/evidence.cjs",
+  "rglike/server/restart/decide.cjs",
+  "rglike/server/restart/terminal.cjs",
+  "framework/server/Read-Death3744.cjs",
+  "framework/server/candidate-controller-3744/Read-Abandon3745.cjs",
+  "tools/Build-TutorialInventoryEnvelope3744.cjs",
+  "framework/server/Read-BoundCourierJournal3744.cjs",
+  "framework/server/Publish-CourierSeal3744.cjs",
+  "runtime/Read-CourierJournal3740.cjs",
+  "runtime/Read-CourierExport3740.cjs",
+  "runtime/courier-inventory-text.cjs",
+  "player/controller.cjs",
+  "player/round.cjs",
+  "player/courier.cjs",
+  "player/finish.cjs",
+  "player/main.cjs"
+ ],
+ "data": [
+  "runtime/lower-floor-3744/backend/src/store/passives/rules.json",
+  "runtime/lower-floor-3744/backend/config/jeweler-affix-crystal.v1.json",
+  "runtime/lower-floor-3744/backend/config/courier-fees.v1.json",
+  "runtime/lower-floor-3744/backend/config/native-goldsmith-directory.v1.json",
+  "research/evidence/ruins-5x5-20261108/generator/catalog.json",
+  "framework/layout/door-owners-3744.json",
+  "framework/generation/spawner-grades.json",
+  "framework/generation/loot-grades.json",
+  "framework/layout/sources.json",
+  "framework/generation/active-grades.json",
+  "framework/layout/campaign.json",
+  "framework/layout/campaign-three.json",
+  "framework/core/grid.json",
+  "rglike/core/format.json",
+  "rglike/rooms/preview/room-previews.json",
+  "rglike/traits/barbarian.json",
+  "rglike/rooms/rooms.json",
+  "rglike/gear_pool/catalog.json",
+  "rglike/gear_pool/rolls/native-rolls.json",
+  "framework/layout/empty-plan.gvas",
+  "framework/layout/crypt-markers.json",
+  "framework/layout/inferno-markers.json",
+  "research/evidence/3094-native-all-item-catalog.json",
+  "research/evidence/asset-index.tsv",
+  "research/evidence/lower-floors-3722/stair-placed-ruins.json",
+  "research/evidence/map-generation-audit-20261107/Module-assets.json",
+  "research/evidence/ruins-3x3-20261108/assets/asset-exports.json",
+  "runtime/lower-floor-3744/backend/src/store/native-attributes.json",
+  "runtime/lower-floor-3744/backend/config/affix-rework-3711-operations.v1.json",
+  "runtime/lower-floor-3744/backend/config/native-class-perks.v1.json",
+  "runtime/lower-floor-3744/backend/config/native-class-preparations.v1.json",
+  "runtime/lower-floor-3744/backend/config/native-class-skills.v1.json",
+  "runtime/lower-floor-3744/backend/config/native-craft-quality.v1.json",
+  "runtime/lower-floor-3744/backend/config/native-inventory-shapes.v5.json",
+  "runtime/lower-floor-3744/backend/config/native-item-materialization.v3.json",
+  "runtime/lower-floor-3744/backend/config/native-jeweler-affixes.v1.json",
+  "runtime/lower-floor-3744/backend/config/native-socket-enchant.v1.json",
+  "runtime/lower-floor-3744/backend/config/new-character-defaults.v2.json",
+  "research/evidence/descriptors/Account.proto.descriptor.bin",
+  "research/evidence/descriptors/Achievement.proto.descriptor.bin",
+  "research/evidence/descriptors/Agent.proto.descriptor.bin",
+  "research/evidence/descriptors/CharacterClass.proto.descriptor.bin",
+  "research/evidence/descriptors/Common.proto.descriptor.bin",
+  "research/evidence/descriptors/CustomMatch.proto.descriptor.bin",
+  "research/evidence/descriptors/Customize.proto.descriptor.bin",
+  "research/evidence/descriptors/DediServer.proto.descriptor.bin",
+  "research/evidence/descriptors/Friend.proto.descriptor.bin",
+  "research/evidence/descriptors/GatheringHall.proto.descriptor.bin",
+  "research/evidence/descriptors/Gm.proto.descriptor.bin",
+  "research/evidence/descriptors/InGame.proto.descriptor.bin",
+  "research/evidence/descriptors/Inventory.proto.descriptor.bin",
+  "research/evidence/descriptors/IronMace.proto.descriptor.bin",
+  "research/evidence/descriptors/Karma.proto.descriptor.bin",
+  "research/evidence/descriptors/Lobby.proto.descriptor.bin",
+  "research/evidence/descriptors/MarketPlace.proto.descriptor.bin",
+  "research/evidence/descriptors/Merchant.proto.descriptor.bin",
+  "research/evidence/descriptors/Operate.proto.descriptor.bin",
+  "research/evidence/descriptors/Party.proto.descriptor.bin",
+  "research/evidence/descriptors/PartyFinder.proto.descriptor.bin",
+  "research/evidence/descriptors/Ranking.proto.descriptor.bin",
+  "research/evidence/descriptors/Religion.proto.descriptor.bin",
+  "research/evidence/descriptors/S_GatheringHall.proto.descriptor.bin",
+  "research/evidence/descriptors/S_Session.proto.descriptor.bin",
+  "research/evidence/descriptors/Shop.proto.descriptor.bin",
+  "research/evidence/descriptors/Trade.proto.descriptor.bin",
+  "research/evidence/descriptors/Workshop.proto.descriptor.bin",
+  "research/evidence/descriptors/_Character.proto.descriptor.bin",
+  "research/evidence/descriptors/_Chat.proto.descriptor.bin",
+  "research/evidence/descriptors/_Item.proto.descriptor.bin",
+  "research/evidence/descriptors/_PacketCommand.proto.descriptor.bin",
+  "research/evidence/descriptors/_Reward.proto.descriptor.bin"
+ ],
+ "graphs": {
+  "room_graph_3745_ordinary.py": "c846e17d2c95344a45cf25425c2a6a65e098131ccb5006735f32bae074b6d855",
+  "rgl_graph.py": "d7e2942d66592c2e1843f7d3930a47e5462596b249767e73895a86ab18192229"
+ }
+}

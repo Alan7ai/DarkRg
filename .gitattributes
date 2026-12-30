@@ -1,0 +1,3 @@
+# Preserve the byte-level inputs checked by UE and the local gameplay manifests.
+* -text
+*.png binary

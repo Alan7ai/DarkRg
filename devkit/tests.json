@@ -1,0 +1,12 @@
+[
+  "rglike/core/plan.test.cjs",
+  "rglike/gear_pool/offers.test.cjs",
+  "rglike/gear_pool/rolls/rolls.test.cjs",
+  "rglike/traits/catalog.test.cjs",
+  "rglike/shop/catalog.test.cjs",
+  "rglike/shop/offer_rows.test.cjs",
+  "rglike/settlement/settle-run.test.cjs",
+  "rglike/ruins/layout.test.cjs",
+  "rglike/entry/barbarian-entry.test.cjs",
+  "rglike/server/tier-route.test.cjs"
+]

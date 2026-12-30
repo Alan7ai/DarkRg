@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "operations": [
+    {
+      "operationId": "divine",
+      "wireToken": "DndLocalAffixRework:Divine",
+      "effectId": "reroll_secondary_values",
+      "displayName": "神圣石",
+      "assetName": "Id_Item_AffixDivineStone",
+      "donorAssetName": "Id_Item_Diamond_1001",
+      "nativeGroupKey": 371101,
+      "materialCount": 1,
+      "goldCost": 0
+    },
+    {
+      "operationId": "chaos",
+      "wireToken": "DndLocalAffixRework:Chaos",
+      "effectId": "replace_one_secondary",
+      "displayName": "混沌石",
+      "assetName": "Id_Item_AffixChaosStone",
+      "donorAssetName": "Id_Item_Ruby_1001",
+      "nativeGroupKey": 371102,
+      "materialCount": 1,
+      "goldCost": 0
+    },
+    {
+      "operationId": "exalt",
+      "wireToken": "DndLocalAffixRework:Exalt",
+      "effectId": "raise_quality",
+      "displayName": "崇高石",
+      "flavorText": "珠宝商可消耗此石提升装备一个品质，重掷主属性并新增一条副词缀。",
+      "assetName": "Id_Item_AffixExaltStone",
+      "donorAssetName": "Id_Item_Emerald_1001",
+      "nativeGroupKey": 371103,
+      "minimumSecondaryCount": 0,
+      "materialCount": 1,
+      "goldCost": 0
+    },
+    {
+      "operationId": "annul",
+      "wireToken": "DndLocalAffixRework:Annul",
+      "effectId": "lower_quality",
+      "displayName": "无效石",
+      "flavorText": "珠宝商可消耗此石降低装备一个品质，重掷主属性并移除一条副词缀。",
+      "assetName": "Id_Item_AffixAnnulStone",
+      "donorAssetName": "Id_Item_Ruby_1001",
+      "nativeGroupKey": 371104,
+      "materialCount": 1,
+      "goldCost": 0
+    },
+    {
+      "operationId": "fracture",
+      "wireToken": "DndLocalAffixRework:Fracture",
+      "effectId": "lock_one_secondary",
+      "displayName": "破裂石",
+      "flavorText": "珠宝商可消耗此石永久锁定一条副词缀的类型与数值。",
+      "assetName": "Id_Item_AffixFractureStone",
+      "donorAssetName": "Id_Item_BlueSapphire_1001",
+      "nativeGroupKey": 371105,
+      "minimumSecondaryCount": 4,
+      "materialCount": 1,
+      "goldCost": 0
+    }
+  ]
+}

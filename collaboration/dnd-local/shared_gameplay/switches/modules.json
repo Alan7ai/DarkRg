@@ -1,0 +1,542 @@
+{
+  "floors": {
+    "ruins": {
+      "normal": [
+        {
+          "id": "Id_DungeonModule_Ruins_Armory",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Armory/Ruins_Armory_S"
+          },
+          "layerSha256": {
+            "A": "12C6E4DBDC16F79A9368F0E0C371C4C4C61CE80B488C5B5C93D035FBB6BBA454",
+            "D": "643ADB6718937CF98FAB485A0BF6A6323A97875A1FC05DDA611945920985D0E0",
+            "S": "C847C045F2A936A274CF0E2D62117FD1906741073B24BBAC81787220939311C1"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_BanditCamp",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_BanditCamp/Ruins_BanditCamp_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_BanditCamp/Ruins_BanditCamp_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_BanditCamp/Ruins_BanditCamp_S"
+          },
+          "layerSha256": {
+            "A": "A9CB053911C6F1DFCB64A0B456D471B0C680252DDFCBDCD48FF4C2C08AD29D6D",
+            "D": "B4D88724F9BA74E46D4069255E6774F2A0AE01A8FB78F70AA245363EFE6521A0",
+            "S": "063735D0061BF82E2548ABB9A4C4651FDB431407C0F1C41B57F4CBD1683BAA8A"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Bath",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Bath/Ruins_Bath_S"
+          },
+          "layerSha256": {
+            "A": "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5",
+            "D": "95F908646B595194631DB149412641D247466AE7279AC7B7474CE301D5746F93",
+            "S": "2406D76ACCB185AE1C69E3C07D3573415B4CE09C3F0E0B94D3D97E3076BEC487"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Cemetery_01",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Cemetery_01/Ruins_Cemetery_01_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Cemetery_01/Ruins_Cemetery_01_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Cemetery_01/Ruins_Cemetery_01_S"
+          },
+          "layerSha256": {
+            "A": "E2B5692B98714549B5490318DD7824B61CE78B27A463AD72642F774A14666DF0",
+            "D": "4E05CC75A68E33113B6601E155B18485CB352CDEC94459483E3E3351ECA9CBBF",
+            "S": "9DF93ED47EA50DFDED557E0C30A57801E7BC2F68ED9085402964897494CC3DCB"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Chapel",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Chaple/Ruins_Chapel_S"
+          },
+          "layerSha256": {
+            "A": "F3F5701048D699D040C87362145D8BDCF4608234A8ECF8D023D3B4111AF6E0A8",
+            "D": "F0A7A051DB79FF71DB73BC1BC4F2B4767160E937A3B1E6640096C31281E42453",
+            "S": "D17B2FD2E4DFA2CF7AC9BED1B6742E8815D337F0EA0E308BD9B06A26DA748D77"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Forest_01",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Forest_01/Ruins_Forest_01_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Forest_01/Ruins_Forest_01_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Forest_01/Ruins_Forest_01_S"
+          },
+          "layerSha256": {
+            "A": "03DA83FB1D052B9B35B757530F9C3D0C1DC2165E44AB3378138CF84A96763F35",
+            "D": "DA112E14763E994ED6755DD409EC9A62AF65EA2C975BDD31B0D8542F186D96E5",
+            "S": "76A4B0FE1BCA9E5B6B3790C8B65210E0BBB342D9A32AD30260AEDDAECB95DB52"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Forest_02",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Forest_02/Ruins_Forest_02_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Forest_02/Ruins_Forest_02_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Forest_02/Ruins_Forest_02_S"
+          },
+          "layerSha256": {
+            "A": "4C14BC6768C2A5516FDD80B6744C066E7F359610B1CD2E3CCF06BEB89380D710",
+            "D": "5F9871B0DDD396E45CFF5A2458F573DB312295AEA7D577E55FF51207CA3828DC",
+            "S": "1C41D8DD8688831D058DAE47EB6EB25C34CFB72241E4774C0488734C6D402617"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_GreatHall_02_Destroyed",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_02_Destroyed/Ruins_GreatHall_02_Destroyed_S"
+          },
+          "layerSha256": {
+            "A": "BB1B9B14C4BBF9EA490075AD14689B6C0991E6558377B5E6E3A982264B930537",
+            "D": "27DE9F4F9A131A84DB53CE381AB541CCB1C7C5780AC4FD889FA4EB36ED82D501",
+            "S": "D7020D4512B7969CED3FB27952701ADA3304DE7D7F311075E2C8ACD1547BEFA7"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Refectory",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Refectory/Ruins_Refectory_S"
+          },
+          "layerSha256": {
+            "A": "9CB6DF0BF5261FEAB08ADB63A4666C938ABC2EA64752AFDBADA381D72790866C",
+            "D": "FB08394B4697231DE4166BC8C1672BB52D9E304537BE43C445DD3E9819D3C830",
+            "S": "21EA4D8965DA45016CC31D901D183CC8B333729B6956B0492971A7AACD9C294B"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Square_01",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Square_01/Ruins_Square_01_S"
+          },
+          "layerSha256": {
+            "A": "605D4DEE261D27532C26DAA96D9F138802B22DA43DE902DE258991C157EB8FEC",
+            "D": "586E11B25013BF68306C46B0E7B46B2749570836D3934E829979A542BC7D010C",
+            "S": "3D3198EE5A328D337F80E9BC8FE11B18BFE4DCDD4137277D028C13AE0B989B16"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_Stables_02",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Stables_02/Ruins_Stables_02_S"
+          },
+          "layerSha256": {
+            "A": "7C1514742962E9A8EB957BB288B71C92217E7A790F4C1ADECA919EAA8DEDE393",
+            "D": "65A66E4E49B5A0864784B5E11ACBBC3EAB9BBD0B9A05097076B4D05DE0B097C9",
+            "S": "C8AA3BED3C4C6E3EFDD92A9D809F6D367FA6487DD7DC71CE1CDE07C8D82922B9"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_WollfColony",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_WollfColony/Ruins_WollfColony_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_WollfColony/Ruins_WollfColony_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_WollfColony/Ruins_WollfColony_S"
+          },
+          "layerSha256": {
+            "A": "A0723E2BE4CD7CCFEC0449B4CCC4BCC9D5F79FA5C0699B1AFEDD205E6B29789F",
+            "D": "297229D4152E6B1B11F3C027D0DD94DE645AA7268423E0C639B2F789531BFB7C",
+            "S": "693BE3648CA920DFC1A193D758A8A3F74ABE0D5F91776DC5476069C50F39BD2B"
+          }
+        }
+      ],
+      "boss": [
+        {
+          "id": "Id_DungeonModule_Ruins_Barbican_01",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Barbican_01/Ruins_Barbican_01_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Barbican_01/Ruins_Barbican_01_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_Barbican_01/Ruins_Barbican_01_S"
+          },
+          "layerSha256": {
+            "A": "5A2CD3658B99203B63EB23E5B41DAE32CC5EF64B751546CC73857C71B44CFF43",
+            "D": "DA55734E0D5C62BF0B3EB7BA83355C739C685CE2C6590EBA0BEBCDAA89B0B706",
+            "S": "D14DDD818A393A72178485F0BB4DAD3C2DE387CB1A4F4407E097591F65CD1560"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Ruins_GreatHall_01_Destroyed",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_01_Destroyed/Ruins_GreatHall_01_Destroyed_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_01_Destroyed/Ruins_GreatHall_01_Destroyed_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Ruins/Ruins_GreatHall_01_Destroyed/Ruins_GreatHall_01_Destroyed_S"
+          },
+          "layerSha256": {
+            "A": "3B72600C41DA15D0BBEF76C4D6F51816670C567175F9C4532CDC68AF3D0755D8",
+            "D": "3BFFF22EA11DC39C869E43D187F03A4E513A9DB32541AF93893B91BCEA818DF4",
+            "S": "10AC550D1C0015AD79E5FE3BC18765C4785BC38097C9B9DFBA2DB37A8E4B77AB"
+          }
+        }
+      ]
+    },
+    "crypt": {
+      "normal": [
+        {
+          "id": "Id_DungeonModule_AdmirerRoom",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/AdmirerRoom/AdmirerRoom_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/AdmirerRoom/AdmirerRoom_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/AdmirerRoom/AdmirerRoom_S"
+          },
+          "layerSha256": {
+            "A": "7A05A2E35AD25BABBA3229C7011C7415BB31B7F8A6FF3C1FC34C452E5E4A521C",
+            "D": "3F655E96128FC52EBB9E03E323738F4CCD34653F3088B1DBFA21A17A965FF4BB",
+            "S": "62DBD3E7C01ECB41388637567EF6C973B6F86C56B5A475C9CEC9B9135E0E6413"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Armory",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Armory/Armory_S"
+          },
+          "layerSha256": {
+            "A": "D6B923B2BCFA561660EF7BF69732BB41CF2FE0FF1EE9529DCE150C6BC72AFED5",
+            "D": "E3FB2F6F7BE39597DC63EC056C4271B3AAB62A58C08F413EC00452E483094A9C",
+            "S": "6091E91553A282CE878E5B98CBE192C8B9432A0C25FB1EF639964A28D044D464"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Barracks",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Barracks/Barracks_S"
+          },
+          "layerSha256": {
+            "A": "7897506A682589F0BC305D1E5D8E3E814DAA814356F5C2AE5A34B4CB16F2B1D6",
+            "D": "A4CC487059C7872471B11A06328D0CC6483180547B27131ADF0CE965865F192F",
+            "S": "943F165B135B73F499AA274099625FCAA0263613AD8EC2458476B0281F8F9DD0"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Catacomb",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Catacomb/Catacomb_S"
+          },
+          "layerSha256": {
+            "A": "8344E7D76AE5168900475A8ECCA8C5311E0679126AF478F7664963CFD35B1C4B",
+            "D": "33D94247B0948C41BFE8DD7F02894D49E9C2A7FE1CF9EBD609CA5BE407EEC501",
+            "S": "E57AC3D8A7B9171602EF04FC763D2D820469844CEB885C03AEFCCE0350BF969D"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Cemetery_01",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Cemetery_01/Cemetery_01_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Cemetery_01/Cemetery_01_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Cemetery_01/Cemetery_01_S"
+          },
+          "layerSha256": {
+            "A": "E5457C95F15E2304FD77EF9854A80852B8971FCBBFF1C405650BE8C25098459C",
+            "D": "86728B225852A9B46EBEAEC42BD4BA6BF5FBD56E2E5B1EAF25C5E0738D03142E",
+            "S": "B84D5A909FEB597987ED31481B822689CA2D6637FD7BCA9F4DDBFAA7B58C2B4E"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Cemetery_02",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Cemetery_02/Cemetery_02_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Cemetery_02/Cemetery_02_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Cemetery_02/Cemetery_02_S"
+          },
+          "layerSha256": {
+            "A": "FE829F3D598E38A1551AEA7D674757058CC18D15F8D696FA778EB9ECA758F028",
+            "D": "CD7B727CC49A5A4DD5D0A273988AE427D914125969C86EA051102FD9F9F1CEFF",
+            "S": "AC8BCA01595A2DA84AF7BCE67CD3AC4AF4A368BFF71A89F3F92D829B74590C88"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_ComplexHall",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/ComplexHalls/ComplexHall_S"
+          },
+          "layerSha256": {
+            "A": "921545AFA64D0641816CA9B6D59143654BD4591A7C82C112BEA97D895BE3E6B4",
+            "D": "33FFFB569C5CB2283DE30B23BE78BD2477E4D417175D6857A9D2384E9E4E0136",
+            "S": "F571B943369305029B4E56ED65E18364B95B064467A7EACE48388C96805015DF"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Crypt_Atrium",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Atrium/Crypt_Atrium_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Atrium/Crypt_Atrium_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/Atrium/Crypt_Atrium_S"
+          },
+          "layerSha256": {
+            "A": "C7260FC5A3DE6C629F89FE505AE91FC864E0E4EE006B6F202CE92CE4243E0533",
+            "D": "48672A186EC87E2772165EAAE77662BC394B88D617DF06F5D6F5A5D254879393",
+            "S": "E3F35355B4F3AFD0691F1765CE546BED63470F2BAA53E463D2B567F1DFAB00EE"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Crypt_Chapel",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Chapel/Crypt_Chapel_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Chapel/Crypt_Chapel_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Chapel/Crypt_Chapel_S"
+          },
+          "layerSha256": {
+            "A": "D9761AD3204337C76E26D9DF0D99D7D33E83388E73680DF281EDF72E23542774",
+            "D": "393133BDB0AD034C1B8E2B1EE1DB2B63C614ED14AFF37BD82BAE72C77164E6CE",
+            "S": "62E6CF505B33B8E44C4FB3B8B35C585B0A44F0C30D5DDBC47DE2E587480EB441"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Crypt_FourRooms",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/FourRooms/Crypt_FourRooms_S"
+          },
+          "layerSha256": {
+            "A": "CED06DF7CFDE0D9CCFC7798FEFD1E09CEE07C72BEF0D53AF4D9E5140D39417A2",
+            "D": "31FDD179FCEFCC294B4D07E878C9BE9A7EF6CEB5D94A6E1B1951E08DC72E45E6",
+            "S": "58BCF0F2F557D6F79B583F7D572E1FC054C29532EC88736ED2385AD9D45F3BBF"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_GuardPost",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/GuardPost/GuardPost_S"
+          },
+          "layerSha256": {
+            "A": "93597B9F7EF9BF0F6BF76F1450A7BAA4F007E54D63350577C5E4FADFCB11AFDD",
+            "D": "48BAA60C165EED88B9D995A5CA50E374C3B64AD5F507FA2099B48D07BB3A6C9A",
+            "S": "5AFA4956546E1C91FDA790B33CEA2ED4AA257CBD3A2E4D5B4709183587C769A3"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Storeroom",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Edge/Storeroom/Storeroom_S"
+          },
+          "layerSha256": {
+            "A": "E1D27A7C30F6DC14329D363111F6F37FCA8B74DABC8D2FF713D7D02EBFDDCC4F",
+            "D": "F7E897DDFED2106109817B37DC73A34EEFBA90BAA1C179FC907ECAEC974D353D",
+            "S": "E3297F6A5CE6DF417B1CAD604FB76C9284F4AF912F8D6F48D0340379C8FD41A6"
+          }
+        }
+      ],
+      "boss": [
+        {
+          "id": "Id_DungeonModule_Crypt_DarkRitualRoom_01",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/DarkRitualRoom_01/Crypt_DarkRitualRoom_01_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/DarkRitualRoom_01/Crypt_DarkRitualRoom_01_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Crypt/Center/DarkRitualRoom_01/Crypt_DarkRitualRoom_01_S"
+          },
+          "layerSha256": {
+            "A": "C725305D10E2BF3E7B4A5D9AE653EC89A5D6AD26E737A8790AF2E57CF0CAB775",
+            "D": "AA14B4A5351A300AF936AB37CA80D069732CB98824C8AE834458E6CC66F17554",
+            "S": "4420113D8AB86AED0AC39CCFA02470CB28F27D60ED73271A8AC59E4A9D09DA15"
+          }
+        }
+      ]
+    },
+    "inferno": {
+      "normal": [
+        {
+          "id": "Id_DungeonModule_Batroost",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Batroost/Inferno_Batroost_S"
+          },
+          "layerSha256": {
+            "A": "FD8E4212D1EA7AF126EF1D74C2B50626FBBF69B17EE6F7FFAD5D3524551F1AC7",
+            "D": "49A40F8D32E24E27C7F1FC41D0A60190F8708133617B4F1AED1D8BEC4E7528BA",
+            "S": "CD3A52B2849CCC9FC40E71FE18B158D1B2C6044A66887ED0507B300E7A50AA45"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Bloodyfalls",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Bloodyfalls/Inferno_Bloodyfalls_S"
+          },
+          "layerSha256": {
+            "A": "52DFACA71A16FD51C82DFB35876F20C89BC9116282E434E54DBE70D307C5C522",
+            "D": "488845DFA913FEE067F52C3536BCA953FC5CE2FD6670095F1605035558F7B355",
+            "S": "E552957B4D04DA037607A62420912AD16F52431A27BCF3EBA6286DF53E8850B9"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_DemonDen",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/DemonDen/DemonDen_S"
+          },
+          "layerSha256": {
+            "A": "E4BB0D0F60E55608AA11163BFC08050FC4A33B76EF172546CB5BCEA98FD3039D",
+            "D": "6508E7017816625032F87196A769F4AC0C7FEB4FE082420810AF9054845415D3",
+            "S": "701CA646B734A7400ED310D1C08C3F559D7D287C57F4ED908AB49DCECE06F12C"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Doomcage",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Doomcage/Inferno_Doomcage_S"
+          },
+          "layerSha256": {
+            "A": "A0DB4BC73372C9A7956513EF0B54F79DDC8E954E596607B4E3BBC80ECE1B2D0B",
+            "D": "92A9345B0D7820766B8E5ACBBA3CEEAF2BF95A49F2B4658C07ABD2A73CC6B68D",
+            "S": "4B23AEE40653FD12FB89C9A8DC3073CEA01283AB09858AE671F67BCBE89E01DA"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Drain",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Drain/Inferno_Drain_S"
+          },
+          "layerSha256": {
+            "A": "6EF6BFF4AA042A090E82FC77BE78A3FE3EBBE2C66B690ED9B3A7169112BDE3D6",
+            "D": "CB55145E3AB2E55BC62EDF709B23A7F1F6B82A4DD6C98D8AC0BAC2FF5B7FF2E7",
+            "S": "1665D2DF4CF12A9607859D1794945D79AF7D0A37A4012186C854E6BD8BAE2986"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_InfernoCastleConner",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoCastleConner/InfernoCastleConner_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoCastleConner/InfernoCastleConner_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoCastleConner/InfernoCastleConner_S"
+          },
+          "layerSha256": {
+            "A": "C6B4B1C681F2907ECFF78724FE5BC1AD2B7F0E20E3B889D13690798E23D43623",
+            "D": "7F99274C7B0B0497A7281F9D372F70B92D1571FC6A7E1CA381152D98500E2196",
+            "S": "C0F92D67877971269B4920F4D784A3C730FB96E4865CF5203ED23FA0CE587D8A"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_InfernoColumns",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoColumns/InfernoColumns_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoColumns/InfernoColumns_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoColumns/InfernoColumns_S"
+          },
+          "layerSha256": {
+            "A": "59FA4F9FC580E6C02352060DF02819A63E9277017278699772A98F6DEEF04080",
+            "D": "451959B952836FC184D2A5C9AB4199BC7B88F954AA88B6FFD2FC3B0B6B51FD47",
+            "S": "3CEFEEAE92C0757AEEE61975D7CC45A5DE372BFC39CBED59C04A0A9392A1A993"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_InfernoGate",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoGate/InfernoGate_S"
+          },
+          "layerSha256": {
+            "A": "A8567C127A5E25AFBC61392F9366EC91BA9E4E0F4F1E7C12A6F3CE51CB6A28A2",
+            "D": "76B4E48F2480ACCF9A5540F79E2523F961AF7081868D717B2AED04D9268C238C",
+            "S": "7AB73FAC584CDB22DF2F84C257EDF4AEA6319B309D56F51FDEBE8896FE151E7D"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_InfernoRooms",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/InfernoRooms/InfernoRooms_S"
+          },
+          "layerSha256": {
+            "A": "95117D9224B41E8AD067EBD92F44CCC1D2EA6B0621FCE407A2DD89A2DCE4587D",
+            "D": "1895A43A5E8058AE2EEAC01237FB0653420B4AC1A8FBB988D8570B66C51A7037",
+            "S": "7173680F74C0F864530489A5EF687CA8C8506BE2AA7701BC80F531A43DD93066"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Obelisk",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Obelisk/Inferno_Obelisk_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Obelisk/Inferno_Obelisk_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_Obelisk/Inferno_Obelisk_S"
+          },
+          "layerSha256": {
+            "A": "323A3809E97C8356DF17233C9D120E3CBCB4E7AC11E69B3CE8434D893F400CA5",
+            "D": "A1C3A108ADA5A09105D01891C568108397C8F97AB754E8EDE51355E590E3D73E",
+            "S": "36B1BA2D66C20DE8628E3EDC585D80D3C6E06E31AF1A71CC0DFD9FDCDCA83C2A"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_Skull",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/Skull/Skull_S"
+          },
+          "layerSha256": {
+            "A": "FED4161B07CEF74FAAE03741D1F8B10A7E9D9BB241CB86C8BF09A810F15A0916",
+            "D": "A375F8A99ACF806F457576D8ACCA5C971D018E095496395A348CA834E7BC2183",
+            "S": "6ECCCB7D24FF5CE7F923387BEAC025274303C3665D7A66300AB75D49C8A4746E"
+          }
+        },
+        {
+          "id": "Id_DungeonModule_ThroneRoom_02",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/ThroneRoom_02/ThroneRoom_02_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/ThroneRoom_02/ThroneRoom_02_HR_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Edge/ThroneRoom_02/ThroneRoom_02_S"
+          },
+          "layerSha256": {
+            "A": "57F9541A9861C1B1932D1D27EF6F0CA36991AF4A49CC7BD6A4437F3F48522D9F",
+            "D": "2C8C184649927AEA50DF162B3DA37839D06A9642F761643722E8E17B7D843823",
+            "S": "E08656BD2A0D25D7528C84561156BE5745063F4EA8D72EC20BFCCA467A6587C1"
+          }
+        }
+      ],
+      "boss": [
+        {
+          "id": "Id_DungeonModule_DemonOverseersDominion",
+          "layers": {
+            "A": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_DemonOverseersDominion/Inferno_DemonOverseersDominion_A",
+            "D": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_DemonOverseersDominion/Inferno_DemonOverseersDominion_D",
+            "S": "/Game/DungeonCrawler/Maps/Dungeon/Modules/Inferno/Center/Inferno_DemonOverseersDominion/Inferno_DemonOverseersDominion_S"
+          },
+          "layerSha256": {
+            "A": "E16306C78991F8E774ADCCA97635013EB34379B8497ECDDB359CFFF610B96C59",
+            "D": "91808C4A37B4ECFF915F876073AE2C95FD144A2191F1A74D97F964B08DC71412",
+            "S": "C59A54A5ABA9DB320D5CCF0B6AE407233EF5B5DA2E2DB27D9492D2D49CFDF1FF"
+          }
+        }
+      ]
+    }
+  }
+}

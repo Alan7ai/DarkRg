@@ -1,0 +1,55 @@
+'use strict';
+const {turn} = require('./campaign.cjs');
+
+// Catalog stair locations can be absent or belong to an adjacent export.
+// qa/stair-points/collect.ps1 verifies the A-layer hash and reads the actor's
+// own RootScene. Each row holds [export index, kind, local XYZ in cm].
+const roots = {
+    "12C6E4DBDC16F79A9368F0E0C371C4C4C61CE80B488C5B5C93D035FBB6BBA454": [35,"escape",1108,2.5,-6.5], // Ruins_Armory_A
+    "407F4B89BA07E1D233A787243633F247B64B4EB8B4EC88C02D7B664A3F2737A5": [21,"down",-1.2,1135.6,6], // Ruins_Bath_A
+    "E2B5692B98714549B5490318DD7824B61CE78B27A463AD72642F774A14666DF0": [21,"escape",650,640,-650], // Ruins_Cemetery_01_A
+    "4C14BC6768C2A5516FDD80B6744C066E7F359610B1CD2E3CCF06BEB89380D710": [35,"escape",1167,-1298.1,0], // Ruins_Forest_02_A
+    "BB1B9B14C4BBF9EA490075AD14689B6C0991E6558377B5E6E3A982264B930537": [3,"down",-231,1082,2], // Ruins_GreatHall_02_Destroyed_A
+    "18CB3403285D7F443C5CDDE0F5D6DBE163F6FFDFF3929DCA599089517E85043C": [30,"down",-674,-556,-595], // Ruins_GreatHall_03_Destroyed_A
+    "A1828BF367C5EE644543237B0A4F562C57BAAF0B93B0CB8EEA135347FE93D20E": [48,"escape",-979,-1102,1], // Ruins_Keep_A
+    "39AD44769D1CB87C5F1B0EF22BD774B9275BC2BC43B972FF6D68702C0D57CD84": [52,"escape",989.5,1306,-6.5], // Ruins_Stonehenge_A
+    "2B0166E9063E3F3711D8ECD3D146E32D68B7AA6BE32DE191E7E7DD8A7ADA8C4A": [29,"down",-3581,-989,-900], // Ruins_TowerBridge_Destroyed_A
+    "4E41379C006214682CDC1EB42B23DF7CD270C50D6623575DEAC0FEC3C70A9FE4": [20,"down",-1077,-1281,-4], // Ruins_UndergroundAltar_01_A
+    "9EAAAB791A5FF8D4637181815DDECAE7A44010259A6AC14B09828AF77F36EA3C": [21,"escape",1191,1179.5,-6.5], // Ruins_WaterHole_A
+    "74A791CAB87E1317319C6048F82BB9883652D27237C2285C2F5486B69CD6848E": [24,"escape",1148,-237,-400], // Ruins_Wells_02_A
+    "7A05A2E35AD25BABBA3229C7011C7415BB31B7F8A6FF3C1FC34C452E5E4A521C": [118,"escape",832,287,2], // AdmirerRoom_A
+    "7897506A682589F0BC305D1E5D8E3E814DAA814356F5C2AE5A34B4CB16F2B1D6": [33,"escape",-1306,1124,-400], // Barracks_A
+    "8344E7D76AE5168900475A8ECCA8C5311E0679126AF478F7664963CFD35B1C4B": [78,"down",528,-963.674,4], // Catacomb_A
+    "93F96AD270CE62D5A0F474472F3205A31D9AA86ABED32592B133ABD6870F6CC0": [162,"down",-3183.468,-630.895,-1428.503], // CenterTower_A
+    "B1B83A6C95614EC37AC733044019F9879FCD3BE9A2A7624E9B17EB0A94C91ADE": [78,"escape",1297,-448,-400], // Cistern_A
+    "7DFC09191B83D6836076831C13E1C0B079E6E610310B0A69A657CDA799B1A05C": [36,"down",-1271,504,-958], // CliffBridge_A
+    "35CE0B7A415ABB63B56A932EA8D717DB1EE5DD26A8A2F369EC8177CFAA58317B": [17,"escape",620.244,0,4], // Connector_Trap_01_A
+    "8210AC7B21C5F17A1BBFB461A1C1DADA3D82B09B42E851EE2A4DDF9D3A980F64": [15,"down",116,1274.9,5], // CorridorofDarkPriests_A
+    "D9761AD3204337C76E26D9DF0D99D7D33E83388E73680DF281EDF72E23542774": [37,"down",-1409,1241,4], // Crypt_Chapel_A
+    "9E41AAC7F01E45AD3D34204A92259B543EB546F05D5539477D436CA9AE57F1EA": [15,"escape",-1144,645,-405], // Crypt_Dungeon_A
+    "CEBAF4320EBCA5575439EE47BB2F5F6BE0F190C711F9CAA57EF9519F28B86AC1": [133,"down",1227.094,-1275,16.514], // Crypt_LargeRoomPit_A
+    "7022EC7F4A830B0914959F0AE72830F469B8CD995B7C7A3FE5947938F84999B3": [81,"down",-1185,-1037.078,-52.92], // Crypt_Vault_A
+    "7EDC9584336D2FBCB386B8C56374243F71E9A151F5AE3BAE9F83C255489FF214": [17,"escape",526,-335,-320], // FishingGround_A
+    "D71168E052BC230E0AF48EFB440667E9F2D77A4196E5DF770872F893907E8AD9": [19,"down",1055.831,-469,111.381], // FourWayConnect_A
+    "C7C19FBBD58BB1AD47A1F18D558E26423BBAB89366653468D91DC77F877CA202": [21,"down",-1163,-633.6,2.089], // Prison_01_A
+    "EBA4F95431048ABF6441A504B1642EFA43CC1564A379857F497AB0CAC94B130A": [74,"escape",-1295,-54,-354], // Sewers_A
+    "E1D27A7C30F6DC14329D363111F6F37FCA8B74DABC8D2FF713D7D02EBFDDCC4F": [91,"escape",-1058.456,1063.156,-100], // Storeroom_A
+};
+
+function resolveStairPoint(placement, exit) {
+    const hash = placement?.layerSha256?.A;
+    if (!Object.hasOwn(roots, hash) || exit?.layer !== 'A' ||
+        exit.sourcePackage !== placement.layers?.A ||
+        exit.instanceId !== placement.instanceId) return null;
+    const [index, kind, x, y, z] = roots[hash];
+    const {location, yaw} = placement.world ?? {};
+    if (index !== exit.exportIndex || kind !== exit.kind ||
+        !Array.isArray(location) || location.length !== 3 || !location.every(Number.isFinite) ||
+        ![0, 90, 180, 270].includes(yaw)) return null;
+    // Multi-cell rooms rotate about their streaming anchor, even when
+    // RootScene is more than a cell away from it.
+    const [dx, dy] = turn([x, y], yaw);
+    return {x: location[0] + dx, y: location[1] + dy, z: location[2] + z};
+}
+
+module.exports = {resolveStairPoint};

@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "baselineSHA256": "04c2426f1d3d3cde5e4e637f034b26fc7894ad6db07ea7491010c22f1e5a5ed3",
+  "modules": {
+    "highroller-entry": {
+      "source": "reference/tools/highroller-entry-3713-r2.cpp",
+      "hooks": [
+        {
+          "rva": "0x63b70c5",
+          "expected": "e9f6dc640f",
+          "symbol": "DndFixedStartHighRoller3713R2",
+          "opcode": 233
+        }
+      ]
+    },
+    "highroller-exit": {
+      "source": "reference/tools/highroller-entry-3713-r4-exit.cpp",
+      "hooks": [
+        {
+          "rva": "0x66b5ddf",
+          "expected": "e8acf5340f",
+          "symbol": "DndFixedHighRollerExitMode3713R4",
+          "opcode": 232
+        }
+      ]
+    },
+    "crafting": {
+      "source": "reference/tools/craft-stones-3712-native.cpp",
+      "hooks": [
+        {
+          "rva": "0x2c9e570",
+          "expected": "e8db30d61290",
+          "symbol": "DndFixedAffixRegister",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6cbc425",
+          "expected": "e84650d40e",
+          "symbol": "DndFixedAffixTargetEligible",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6cbc44a",
+          "expected": "e8c15bd40e",
+          "symbol": "DndFixedAffixPlaced",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6cbb180",
+          "expected": "e99b6ed40e",
+          "symbol": "DndFixedIgnoreOldSocket",
+          "opcode": 233
+        },
+        {
+          "rva": "0x6c85c0f",
+          "expected": "e81cc4d70e",
+          "symbol": "DndFixedAffixLabel",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6cc652d",
+          "expected": "e8cec1d30e",
+          "symbol": "DndFixedAffixRequirements",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6cb8ca3",
+          "expected": "e8f89cd40e",
+          "symbol": "DndFixedAffixConfirmGate",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6cb8d66",
+          "expected": "e8a59dd40e",
+          "symbol": "DndFixedAffixDispatch",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6771179",
+          "expected": "e8121a290f",
+          "symbol": "DndFixedAffixValidate",
+          "opcode": 232
+        },
+        {
+          "rva": "0x67711d7",
+          "expected": "e8b41b290f",
+          "symbol": "DndFixedAffixWire",
+          "opcode": 232
+        }
+      ]
+    },
+    "crafting-equipment": {
+      "source": "reference/tools/affix-rework-3711-equipped.cpp",
+      "hooks": [
+        {
+          "rva": "0x61d7cc5",
+          "expected": "e92669820f",
+          "symbol": "DndFixedAffixEquipment",
+          "opcode": 233
+        }
+      ]
+    },
+    "crafting-message": {
+      "source": "reference/tools/craft-stones-3712-popup.cpp",
+      "hooks": [
+        {
+          "rva": "0x6d9b4d6",
+          "expected": "e89597c60e",
+          "symbol": "DndFixedCraftConstraintText",
+          "opcode": 232
+        }
+      ]
+    },
+    "map-construction": {
+      "source": "reference/tools/map-ui-3701-hud-construct.cpp",
+      "hooks": [
+        {
+          "rva": "0x6b3f7d8",
+          "expected": "e8e3b6eb0e",
+          "symbol": "DndFixedMapConstructTutorial",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6829ec9",
+          "expected": "e8a2101d0f",
+          "symbol": "DndFixedMapActionTutorial",
+          "opcode": 232
+        }
+      ]
+    },
+    "map-materials": {
+      "source": "reference/tools/map-ui-3701-material-parameters.cpp",
+      "hooks": [
+        {
+          "rva": "0x6b4ab41",
+          "expected": "e81a05eb0e",
+          "symbol": "DndFixedMapLayoutMaterialParameters",
+          "opcode": 232
+        }
+      ]
+    },
+    "highroller-grade": {
+      "source": "reference/tools/ruins-sky-hr-grade-3686.cpp",
+      "hooks": [
+        {
+          "rva": "0x666f9cf",
+          "expected": "e84c2b370f",
+          "symbol": "DndFixedHrGradeSet",
+          "opcode": 232
+        },
+        {
+          "rva": "0x666df9d",
+          "expected": "e88e46370f",
+          "symbol": "DndFixedHrGradeDirectA",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6661073",
+          "expected": "e8e816380f",
+          "symbol": "DndFixedHrGradeDirectB",
+          "opcode": 232
+        }
+      ]
+    },
+    "world-map": {
+      "source": "reference/tools/map-ui-3701-repeat.cpp",
+      "hooks": [
+        {
+          "rva": "0x6b559b4",
+          "expected": "e8f77be90e",
+          "symbol": "DndFixedMapInitialSource",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6b4a365",
+          "expected": "e87632ea0e",
+          "symbol": "DndFixedMapRetrySource",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6b55aba",
+          "expected": "e8517be90e",
+          "symbol": "DndFixedMapWaitForLayout",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6b4aad0",
+          "expected": "e8ab2bea0e",
+          "symbol": "DndFixedMapUseRandomLayout",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6b4ab0e",
+          "expected": "e8dd2bea0e",
+          "symbol": "DndFixedMapCopyInit",
+          "opcode": 232
+        },
+        {
+          "rva": "0x6b4a250",
+          "expected": "e8fb3bea0e",
+          "symbol": "DndFixedMapCopyUpdated",
+          "opcode": 232
+        },
+        {
+          "rva": "0x63da5cb",
+          "expected": "e85000620f",
+          "symbol": "DndFixedPreTravel",
+          "opcode": 232
+        },
+        {
+          "rva": "0x3980e21",
+          "expected": "e81adc0612",
+          "symbol": "DndFixedFirstFlush",
+          "opcode": 232
+        },
+        {
+          "rva": "0x3980eb8",
+          "expected": "e873e10612",
+          "symbol": "DndFixedSecondFlush",
+          "opcode": 232
+        },
+        {
+          "rva": "0x666eda0",
+          "expected": "e81b17380f",
+          "symbol": "DndFixedPortalCopy",
+          "opcode": 232
+        },
+        {
+          "rva": "0x5976ddb",
+          "expected": "e8109b0710",
+          "symbol": "DndFixedNavTileBudget",
+          "opcode": 232
+        },
+        {
+          "rva": "0x3980ec7",
+          "expected": "e8d4fd0612",
+          "symbol": "DndFixedCullAfterSecondFlush",
+          "opcode": 232
+        }
+      ]
+    }
+  }
+}

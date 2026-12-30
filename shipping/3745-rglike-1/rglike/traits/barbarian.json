@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "builds": [
+    {"id": "pressure", "label": "重击"},
+    {"id": "guard", "label": "坚守"},
+    {"id": "tempo", "label": "疾攻"}
+  ],
+  "traits": [
+    {
+      "id": "physical-power",
+      "buildId": "pressure",
+      "label": "强击",
+      "description": "物理强度 +4",
+      "minStage": 1,
+      "maxPicks": 7,
+      "weight": 6,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "PhysicalPower",
+        "delta": 4,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_PhysicalPower.GE_Inf_PhysicalPower_C",
+        "magnitudeTag": "Data.SetByCaller.PhysicalPower"
+      }
+    },
+    {
+      "id": "strength",
+      "buildId": "pressure",
+      "label": "蛮力",
+      "description": "力量 +3",
+      "minStage": 1,
+      "maxPicks": 6,
+      "weight": 5,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "StrengthBase",
+        "delta": 3,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_Strength.GE_Inf_Strength_C",
+        "magnitudeTag": "Data.SetByCaller.StrengthBase"
+      }
+    },
+    {
+      "id": "armor-penetration",
+      "buildId": "pressure",
+      "label": "穿甲",
+      "description": "护甲穿透 +4%",
+      "minStage": 4,
+      "maxPicks": 5,
+      "weight": 4,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "ArmorPenetration",
+        "delta": 0.04,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_ArmorPenetration.GE_Inf_ArmorPenetration_C",
+        "magnitudeTag": "Data.SetByCaller.ArmorPenetration"
+      }
+    },
+    {
+      "id": "armor-rating",
+      "buildId": "guard",
+      "label": "硬甲",
+      "description": "护甲值 +12",
+      "minStage": 1,
+      "maxPicks": 6,
+      "weight": 6,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "ArmorRating",
+        "delta": 12,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_ArmorRating.GE_Inf_ArmorRating_C",
+        "magnitudeTag": "Data.SetByCaller.ArmorRating"
+      }
+    },
+    {
+      "id": "magic-resistance",
+      "buildId": "guard",
+      "label": "魔抗",
+      "description": "魔法抗性 +12",
+      "minStage": 1,
+      "maxPicks": 6,
+      "weight": 5,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "MagicResistance",
+        "delta": 12,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_MagicResistanceAdd.GE_Inf_MagicResistanceAdd_C",
+        "magnitudeTag": "Data.SetByCaller.MagicResistance"
+      }
+    },
+    {
+      "id": "max-health",
+      "buildId": "guard",
+      "label": "强韧",
+      "description": "生命上限加成 +4%",
+      "minStage": 1,
+      "maxPicks": 6,
+      "weight": 6,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "MaxHealthMod",
+        "delta": 0.04,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_MaxHealthMod.GE_Inf_MaxHealthMod_C",
+        "magnitudeTag": "Data.SetByCaller.MaxHealthMod"
+      }
+    },
+    {
+      "id": "fighter-defense-mastery",
+      "buildId": "guard",
+      "label": "防御专精",
+      "description": "装备护甲加成 +10%",
+      "minStage": 6,
+      "maxPicks": 1,
+      "weight": 7,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "ItemArmorRatingMod",
+        "delta": 0.10,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_ItemArmorRatingMod.GE_Inf_ItemArmorRatingMod_C",
+        "magnitudeTag": "Data.SetByCaller.ItemArmorRatingMod"
+      }
+    },
+    {
+      "id": "move-speed",
+      "buildId": "tempo",
+      "label": "快步",
+      "description": "移动速度 +4",
+      "minStage": 1,
+      "maxPicks": 7,
+      "weight": 6,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "MoveSpeedAdd",
+        "delta": 4,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_MoveSpeedAdd.GE_Inf_MoveSpeedAdd_C",
+        "magnitudeTag": "Data.SetByCaller.MoveSpeedAdd"
+      }
+    },
+    {
+      "id": "action-speed",
+      "buildId": "tempo",
+      "label": "快手",
+      "description": "动作速度 +4%",
+      "minStage": 1,
+      "maxPicks": 6,
+      "weight": 6,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "ActionSpeed",
+        "delta": 0.04,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_ActionSpeed.GE_Inf_ActionSpeed_C",
+        "magnitudeTag": "Data.SetByCaller.ActionSpeed"
+      }
+    },
+    {
+      "id": "cooldown-reduction",
+      "buildId": "tempo",
+      "label": "再战",
+      "description": "技能冷却缩减 +4%",
+      "minStage": 4,
+      "maxPicks": 5,
+      "weight": 4,
+      "effect": {
+        "kind": "attribute",
+        "attribute": "CooldownReductionMod",
+        "delta": 0.04,
+        "classPath": "/Game/DungeonCrawler/Core/GameplayAbilitySystem/GameplayEffect/Attribute/Infinite/GE_Inf_CooldownReductionMod.GE_Inf_CooldownReductionMod_C",
+        "magnitudeTag": "Data.SetByCaller.CooldownReductionMod"
+      }
+    }
+  ]
+}

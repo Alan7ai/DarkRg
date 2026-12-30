@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Description": "Local crafting-stone Texture2D cook",
+  "Plugins": [
+    { "Name": "PythonScriptPlugin", "Enabled": true },
+    { "Name": "StudioTelemetry", "Enabled": false },
+    { "Name": "AndroidFileServer", "Enabled": false }
+  ]
+}

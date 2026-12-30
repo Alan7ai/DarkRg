@@ -1,0 +1,27 @@
+[
+  {
+    "size": 2196,
+    "development": "0fbd940f8ee468a71e778c96bb7c9e40d2413479e546eb85434793761638fc19",
+    "portable": "429a1c897f596f7c092538d4b1610eb99e6e5a8b015ad5293a16b184eff15ce2"
+  },
+  {
+    "size": 8692,
+    "development": "e3b10f170f11b5fbc664ae562ed633665e3aa01a50f524f4bb7008e364b16850",
+    "portable": "67b1b8cbc408ab90052fc6dd1478d44df2b7f062f0480980f7b4b8758e82322d"
+  },
+  {
+    "size": 9044,
+    "development": "77ecf9a204766eec5d5f6e2b3b0c947650f5884b7228f046cebab9e184ce0094",
+    "portable": "f1b1931f7b3f6b22decd7b9430be91a8b3029dc4b9f87120740b890011be2d56"
+  },
+  {
+    "size": 14324,
+    "development": "f75d782f938c43d27530f0a3426751be68299532bca0c76962314b5c3daa3e21",
+    "portable": "dbbe6f7cb08cce3d93e3a63ebefa9c5e9d023f2ea389ed23de767b2dc9a41cae"
+  },
+  {
+    "size": 2836,
+    "development": "05f4ec166f6c8abdc80604502af2d78828a6429eee825cb0897d2b49f91404a1",
+    "portable": "8d25f489f1a9c54273d2d080f8f070331fb2a53859308bce5402da59e8100d93"
+  }
+]

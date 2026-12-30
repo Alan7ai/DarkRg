@@ -1,0 +1,296 @@
+{
+  "scopes": {
+    "Merchant/StockBuy/": {
+      "packages": 530,
+      "rows": 14584
+    },
+    "InGameMerchant/InGameMerchantStockBuy/": {
+      "packages": 123,
+      "rows": 4512
+    }
+  },
+  "goldQuotes": {
+    "Id_Item_Ale_1001": {
+      "asset": "Id_StockBuy_TavernMaster_01",
+      "rowId": "38",
+      "itemCount": 1,
+      "price": 8
+    },
+    "Id_Item_Ale_2001": {
+      "asset": "Id_StockBuy_TavernMaster_02",
+      "rowId": "39",
+      "itemCount": 1,
+      "price": 10
+    },
+    "Id_Item_Ale_3001": {
+      "asset": "Id_StockBuy_TavernMaster_03",
+      "rowId": "40",
+      "itemCount": 1,
+      "price": 12
+    },
+    "Id_Item_Arrow_2001": {
+      "asset": "Id_StockBuy_Arrows_01",
+      "rowId": "1352",
+      "itemCount": 10,
+      "price": 10
+    },
+    "Id_Item_Ball_2001": {
+      "asset": "Id_StockBuy_Ball_01",
+      "rowId": "1356",
+      "itemCount": 1,
+      "price": 1
+    },
+    "Id_Item_Bandage_1001": {
+      "asset": "Id_StockBuy_Surgeon_01",
+      "rowId": "7",
+      "itemCount": 1,
+      "price": 5
+    },
+    "Id_Item_Bandage_2001": {
+      "asset": "Id_StockBuy_Surgeon_02",
+      "rowId": "8",
+      "itemCount": 1,
+      "price": 12
+    },
+    "Id_Item_Bandage_3001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_02",
+      "rowId": "359",
+      "itemCount": 3,
+      "price": 90
+    },
+    "Id_Item_Bandage_4001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_02",
+      "rowId": "360",
+      "itemCount": 3,
+      "price": 180
+    },
+    "Id_Item_Bolt_2001": {
+      "asset": "Id_StockBuy_Bolts_01",
+      "rowId": "1353",
+      "itemCount": 10,
+      "price": 10
+    },
+    "Id_Item_CampfireKit_1001": {
+      "asset": "Id_StockBuy_Campfire",
+      "rowId": "53",
+      "itemCount": 1,
+      "price": 20
+    },
+    "Id_Item_CampfireKit_2001": {
+      "asset": "Id_StockBuy_Campfire_02",
+      "rowId": "54",
+      "itemCount": 1,
+      "price": 40
+    },
+    "Id_Item_CampfireKit_3001": {
+      "asset": "Id_StockBuy_Campfire_03",
+      "rowId": "55",
+      "itemCount": 1,
+      "price": 80
+    },
+    "Id_Item_CampfireKit_4001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_06",
+      "rowId": "369",
+      "itemCount": 1,
+      "price": 100
+    },
+    "Id_Item_CampfireKit_5001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_06",
+      "rowId": "370",
+      "itemCount": 1,
+      "price": 150
+    },
+    "Id_Item_CampfireKit_6001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_06",
+      "rowId": "371",
+      "itemCount": 1,
+      "price": 200
+    },
+    "Id_Item_CursedWater": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_04",
+      "rowId": "365",
+      "itemCount": 1,
+      "price": 100
+    },
+    "Id_Item_EmberGem": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Goblin_N_10",
+      "rowId": "88",
+      "itemCount": 1,
+      "price": 500
+    },
+    "Id_Item_FranciscaAxe_1001": {
+      "asset": "Id_StockBuy_UtilitySupplies_02",
+      "rowId": "57",
+      "itemCount": 3,
+      "price": 20
+    },
+    "Id_Item_FranciscaAxe_2001": {
+      "asset": "Id_StockBuy_UtilitySupplies_03",
+      "rowId": "58",
+      "itemCount": 3,
+      "price": 40
+    },
+    "Id_Item_FrozenIronKey": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_IceCavern_N_10",
+      "rowId": "266",
+      "itemCount": 1,
+      "price": 500
+    },
+    "Id_Item_GoldenKey": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_10",
+      "rowId": "464",
+      "itemCount": 1,
+      "price": 500
+    },
+    "Id_Item_HealingPotion_1001": {
+      "asset": "Id_StockBuy_Alchemist_01",
+      "rowId": "1",
+      "itemCount": 1,
+      "price": 6
+    },
+    "Id_Item_HealingPotion_2001": {
+      "asset": "Id_StockBuy_Alchemist_02",
+      "rowId": "2",
+      "itemCount": 1,
+      "price": 12
+    },
+    "Id_Item_HealingPotion_3001": {
+      "asset": "Id_StockBuy_Alchemist_03",
+      "rowId": "3",
+      "itemCount": 1,
+      "price": 30
+    },
+    "Id_Item_HealingPotion_4001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_01",
+      "rowId": "357",
+      "itemCount": 3,
+      "price": 100
+    },
+    "Id_Item_HealingPotion_5001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_01",
+      "rowId": "358",
+      "itemCount": 3,
+      "price": 200
+    },
+    "Id_Item_HuntingTrap_1001": {
+      "asset": "Id_StockBuy_UtilitySupplies_01",
+      "rowId": "56",
+      "itemCount": 1,
+      "price": 20
+    },
+    "Id_Item_Lockpick": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_10",
+      "rowId": "462",
+      "itemCount": 3,
+      "price": 75
+    },
+    "Id_Item_LuckPotion_3001": {
+      "asset": "Id_StockBuy_FortuneTeller_02",
+      "rowId": "42",
+      "itemCount": 1,
+      "price": 50
+    },
+    "Id_Item_LuckPotion_4001": {
+      "asset": "Id_StockBuy_FortuneTeller_01",
+      "rowId": "41",
+      "itemCount": 1,
+      "price": 150
+    },
+    "Id_Item_LuckPotion_5001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_03",
+      "rowId": "363",
+      "itemCount": 1,
+      "price": 100
+    },
+    "Id_Item_LuckPotion_6001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_03",
+      "rowId": "364",
+      "itemCount": 1,
+      "price": 200
+    },
+    "Id_Item_MysticalGem": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Goblin_N_10",
+      "rowId": "87",
+      "itemCount": 1,
+      "price": 500
+    },
+    "Id_Item_OldRustyKey": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_10",
+      "rowId": "463",
+      "itemCount": 1,
+      "price": 300
+    },
+    "Id_Item_PotionofWaterBreathing_1001": {
+      "asset": "Id_StockBuy_Navigator_01",
+      "rowId": "14391",
+      "itemCount": 1,
+      "price": 15
+    },
+    "Id_Item_PotionofWaterBreathing_2001": {
+      "asset": "Id_StockBuy_Navigator_02",
+      "rowId": "14392",
+      "itemCount": 1,
+      "price": 30
+    },
+    "Id_Item_PotionofWaterBreathing_3001": {
+      "asset": "Id_StockBuy_Navigator_03",
+      "rowId": "14393",
+      "itemCount": 1,
+      "price": 60
+    },
+    "Id_Item_SkullKey": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_10",
+      "rowId": "465",
+      "itemCount": 1,
+      "price": 500
+    },
+    "Id_Item_SlingStone_2001": {
+      "asset": "Id_StockBuy_SlingStone_01",
+      "rowId": "1357",
+      "itemCount": 1,
+      "price": 1
+    },
+    "Id_Item_SurgicalKit_1001": {
+      "asset": "Id_StockBuy_Surgeon_07",
+      "rowId": "14389",
+      "itemCount": 1,
+      "price": 65
+    },
+    "Id_Item_SurgicalKit_2001": {
+      "asset": "Id_StockBuy_Surgeon_08",
+      "rowId": "14390",
+      "itemCount": 1,
+      "price": 100
+    },
+    "Id_Item_SurgicalKit_3001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_02",
+      "rowId": "361",
+      "itemCount": 1,
+      "price": 100
+    },
+    "Id_Item_SurgicalKit_4001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_N_02",
+      "rowId": "362",
+      "itemCount": 1,
+      "price": 200
+    },
+    "Id_Item_ThrowingKnife_1001": {
+      "asset": "Id_StockBuy_UtilitySupplies_04",
+      "rowId": "59",
+      "itemCount": 3,
+      "price": 20
+    },
+    "Id_Item_ThrowingKnife_2001": {
+      "asset": "Id_StockBuy_UtilitySupplies_05",
+      "rowId": "60",
+      "itemCount": 3,
+      "price": 40
+    },
+    "Id_Item_TrollBlood_5001": {
+      "asset": "Id_InGameMerchantStockBuy_GoblinSmuggler_Crypts_HR_01",
+      "rowId": "470",
+      "itemCount": 1,
+      "price": 500
+    }
+  }
+}
